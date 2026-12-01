@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeonGame · 大厅</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .layout { display: grid; grid-template-columns: 1fr 280px; gap: 20px; }
+  .games { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+  .game { border-radius: 10px; padding: 20px; color: #fff; cursor: pointer; border: 3px solid transparent; position: relative; }
+  .game.xq { background: linear-gradient(135deg, #a8452c, #7a2c19); }
+  .game.pk { background: linear-gradient(135deg, #2f5d50, #1b3a31); }
+  .game.on { border-color: #f0c14b; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
+  .game h2 { margin: 0 0 4px; font-size: 20px; }
+  .game p { margin: 0 0 14px; opacity: .85; font-size: 13px; }
+  .game .btn { background: rgba(255,255,255,.95); border: 0; color: #333; margin-right: 8px; }
+  .game .btn.ghost { background: transparent; border: 1px solid rgba(255,255,255,.7); color: #fff; }
+  .game .online { position: absolute; right: 16px; top: 16px; font-size: 12px; opacity: .8; }
+  .head { display: flex; align-items: center; margin-bottom: 12px; gap: 12px; }
+  .head h3 { margin: 0; font-size: 16px; }
+  .filter a { font-size: 13px; color: #888; margin-right: 10px; }
+  .filter a.on { color: #b3412b; font-weight: 600; }
+  .side h4 { margin: 0 0 12px; font-size: 14px; }
+  .rk { display: flex; align-items: center; padding: 6px 0; gap: 8px; font-size: 13px; }
+  .rk .n { width: 20px; color: #999; text-align: center; }
+  .rk .n.top { color: #d48806; font-weight: bold; }
+  .rk .nm { flex: 1; }
+  .toast { position: fixed; top: 90px; left: 50%; transform: translateX(-50%); background: #333; color: #fff;
+    padding: 10px 20px; border-radius: 6px; z-index: 60; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
+</style>
+</head>
+<body>
+<div id="topbar"></div>
+
+<div class="toast" data-show="join-full">该房间刚刚满员，无法加入。请选择其他房间或自己开一个。</div>
+
+<div class="page">
+  <div class="alert warn" data-show="in-room">
+    你正在「李华的房间」（象棋盲棋）中对局，同一时间只能在一个房间。<a href="xiangqi.html?state=playing">回到对局</a>
+    <span class="tbd" title="R3 一名玩家同一时间只能在一个房间（含人机对局）">R3</span>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div class="games">
+        <div class="game xq" id="g-xq" onclick="pick('xq')">
+          <span class="online">12 桌对局中</span>
+          <h2>♜ 中国象棋 · 盲棋</h2>
+          <p>除将帅外棋子随机盖上，走一步翻一枚；翻开的象、士可以过河。每步限时 60 秒。</p>
+          <a class="btn" href="javascript:openCreate('xq')">开房间</a>
+          <a class="btn ghost" href="xiangqi.html?state=ai">和电脑下一局</a>
+          <span class="tbd" title="R7 人机对局直接开始，不占用房间、不出现在房间列表">R7</span>
+        </div>
+        <div class="game pk" id="g-pk" onclick="pick('pk')">
+          <span class="online">5 桌进行中</span>
+          <h2>♠ 德州扑克</h2>
+          <p>无限注，2～9 人一桌。每次入座带入 1000 筹码，余额可以为负，随时可继续玩。每次行动限时 30 秒。</p>
+          <a class="btn" href="javascript:openCreate('pk')">开房间</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="head">
+          <h3 id="list-title">象棋盲棋 · 房间列表</h3>
+          <span class="filter"><a class="on" href="javascript:void 0">全部</a><a href="javascript:void 0">只看可加入</a></span>
+          <span class="spacer"></span>
+          <span class="muted small">列表自动刷新 · 按创建时间从新到旧 <span class="tbd" title="R4 房间名自动生成、排序方式、满员房间灰显">R4</span></span>
+        </div>
+        <div id="rooms"></div>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="card" style="margin-bottom:16px">
+        <h4>我的信息</h4>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px"><span class="avatar">李</span><div><b>李华</b><div class="small muted">排行榜第 37 名</div></div></div>
+        <div style="display:flex;justify-content:space-between" class="small"><span class="muted">象棋积分</span><b style="font-size:16px">120</b></div>
+        <div style="display:flex;justify-content:space-between;margin-top:6px" class="small"><span class="muted">德州筹码余额</span><b class="neg" style="font-size:16px">-2,350</b></div>
+        <p class="small muted" style="margin:8px 0 0">余额为负也可以照常入座德州扑克。</p>
+      </div>
+      <div class="card">
+        <h4>积分排行榜 <a href="leaderboard.html" class="small" style="float:right;font-weight:normal">全部 ›</a></h4>
+        <div class="rk"><span class="n top">1</span><span class="avatar sm">棋</span><span class="nm">棋圣</span><b>860</b></div>
+        <div class="rk"><span class="n top">2</span><span class="avatar sm" style="background:#2f5d50">老</span><span class="nm">老炮儿</span><b>740</b></div>
+        <div class="rk"><span class="n top">3</span><span class="avatar sm" style="background:#6b4fa0">揭</span><span class="nm">揭棋小王子</span><b>655</b></div>
+        <div class="rk"><span class="n">4</span><span class="avatar sm" style="background:#888">楚</span><span class="nm">楚河</span><b>530</b></div>
+        <div class="rk"><span class="n">5</span><span class="avatar sm" style="background:#888">汉</span><span class="nm">汉界</span><b>510</b></div>
+        <div class="rk" style="border-top:1px dashed #eee;margin-top:6px;padding-top:10px"><span class="n">37</span><span class="avatar sm">李</span><span class="nm">李华（我）</span><b>120</b></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 开房间弹窗 -->
+<div class="mask" id="create">
+  <div class="modal">
+    <h3 id="c-title">开一个象棋盲棋房间</h3>
+    <div class="field"><label>游戏</label>
+      <div><label style="display:inline;margin-right:16px"><input type="radio" name="g" id="r-xq" checked> 中国象棋 · 盲棋（2 人）</label>
+      <label style="display:inline"><input type="radio" name="g" id="r-pk"> 德州扑克（2～9 人）</label></div>
+    </div>
+    <div class="field"><label>房间名称</label><input value="李华的房间" disabled>
+      <div class="hint">自动生成，不需填写 <span class="tbd" title="R4">R4</span></div></div>
+    <div id="c-xq" class="alert info small">开房后等待另一位玩家加入；两人都点「准备」后开局，执红执黑随机决定。 <span class="tbd" title="R6 两人到齐后都点准备才开局">R6</span></div>
+    <div id="c-pk" class="alert info small" style="display:none">开房后你自动入座并带入 1000 筹码；盲注 小盲 5 / 大盲 10；至少 2 人入座即自动开始。 <span class="tbd" title="R10 盲注数值；R11 开局条件">R10 R11</span></div>
+    <div class="actions"><a class="btn" href="javascript:Proto.close('create')">取消</a><a class="btn primary" id="c-go" href="xiangqi.html?state=waiting">开房间</a></div>
+  </div>
+</div>
+
+<script src="proto.js"></script>
+<script>
+var state = Proto.init({ topbar: 'lobby', states: [
+  ['normal', '正常'], ['empty', '没有房间'], ['many', '房间很多'], ['join-full', '加入时已满员'], ['in-room', '已在其他房间']
+]});
+
+var NAMES = ['棋圣','老炮儿','揭棋小王子','楚河','汉界','小卒过河','车马炮','翻翻乐','红方必胜','黑马','象走田','一步一翻','闲云野鹤','夜猫子','路人甲','阿强','大白','安静的士'];
+var XQ = [
+  { name: '小卒过河的房间', host: '小卒过河', score: 210, n: 1, st: 'wait' },
+  { name: '老炮儿的房间', host: '老炮儿', score: 740, n: 1, st: 'wait' },
+  { name: '楚河的房间', host: '楚河', score: 530, n: 2, st: 'play', ago: '对局中 · 第 23 步' },
+  { name: '翻翻乐的房间', host: '翻翻乐', score: -40, n: 2, st: 'play', ago: '对局中 · 第 8 步' }
+];
+var PK = [
+  { name: '大白的房间', host: '大白', n: 4, st: 'play' },
+  { name: '夜猫子的房间', host: '夜猫子', n: 2, st: 'wait' },
+  { name: '阿强的房间', host: '阿强', n: 9, st: 'play' }
+];
+function manyList(game) {
+  var a = [];
+  for (var i = 0; i < 36; i++) {
+    var h = NAMES[i % NAMES.length] + (i >= NAMES.length ? (i - NAMES.length + 2) : '');
+    if (game === 'xq') a.push({ name: h + '的房间', host: h, score: (i * 37) % 600 - 80, n: i % 3 === 0 ? 2 : 1, st: i % 3 === 0 ? 'play' : 'wait', ago: '对局中' });
+    else { var n = (i * 5) % 9 + 1; a.push({ name: h + '的房间', host: h, n: n, st: n >= 2 ? 'play' : 'wait' }); }
+  }
+  return a;
+}
+
+var cur = Proto.param('game') || 'xq';
+function pick(g) { cur = g; render(); }
+function render() {
+  document.getElementById('g-xq').classList.toggle('on', cur === 'xq');
+  document.getElementById('g-pk').classList.toggle('on', cur === 'pk');
+  document.getElementById('list-title').textContent = (cur === 'xq' ? '象棋盲棋' : '德州扑克') + ' · 房间列表';
+  var list = state === 'empty' ? [] : state === 'many' ? manyList(cur) : (cur === 'xq' ? XQ : PK);
+  var box = document.getElementById('rooms');
+  if (!list.length) {
+    box.innerHTML = '<div class="empty"><div class="icon">' + (cur === 'xq' ? '♜' : '♠') + '</div>现在还没有可加入的房间<br><br>' +
+      '<a class="btn primary" href="javascript:openCreate(\'' + cur + '\')">开一个房间</a>' +
+      (cur === 'xq' ? ' &nbsp;<a class="btn" href="xiangqi.html?state=ai">先和电脑下一局</a>' : '') + '</div>';
+    return;
+  }
+  var cap = cur === 'xq' ? 2 : 9;
+  var h = '<table class="list"><tr><th>房间</th><th>' + (cur === 'xq' ? '房主（积分）' : '房主') + '</th><th>人数</th><th>状态</th><th></th></tr>';
+  list.forEach(function (r) {
+    var full = r.n >= cap;
+    var stTag = cur === 'xq'
+      ? (r.st === 'wait' ? '<span class="tag green">等待对手</span>' : '<span class="tag gray">' + (r.ago || '对局中') + '</span>')
+      : (full ? '<span class="tag gray">已满 · 进行中</span>' : r.st === 'wait' ? '<span class="tag green">等待开局</span>' : '<span class="tag blue">进行中 · 下一手可加入</span>');
+    var link = cur === 'xq' ? 'xiangqi.html?state=ready' : 'poker.html?state=seat';
+    var btn = full ? '<span class="btn disabled">已满</span>' : '<a class="btn primary" href="' + (state === 'join-full' ? '?state=join-full&game=' + cur : link) + '">加入</a>';
+    h += '<tr class="' + (full ? 'full' : '') + '"><td><b>' + r.name + '</b></td><td>' + r.host + (r.score !== undefined ? ' <span class="muted">(' + r.score + ')</span>' : '') +
+      '</td><td>' + r.n + ' / ' + cap + '</td><td>' + stTag + '</td><td style="text-align:right">' + btn + '</td></tr>';
+  });
+  h += '</table>';
+  if (state === 'many') h += '<div class="small muted" style="text-align:center;padding:12px">共 36 个房间 · 向下滚动查看更多</div>';
+  box.innerHTML = h;
+}
+function openCreate(g) {
+  document.getElementById('r-' + g).checked = true; syncCreate();
+  if (state === 'in-room') { alert('你正在其他房间对局中，请先回到对局或结束后再开新房间。（R3 待定）'); return; }
+  Proto.open('create');
+}
+function syncCreate() {
+  var pk = document.getElementById('r-pk').checked;
+  document.getElementById('c-title').textContent = pk ? '开一个德州扑克房间' : '开一个象棋盲棋房间';
+  document.getElementById('c-xq').style.display = pk ? 'none' : '';
+  document.getElementById('c-pk').style.display = pk ? '' : 'none';
+  document.getElementById('c-go').href = pk ? 'poker.html?state=waiting' : 'xiangqi.html?state=waiting';
+}
+document.getElementById('r-xq').onchange = syncCreate;
+document.getElementById('r-pk').onchange = syncCreate;
+render();
+</script>
+</body>
+</html>

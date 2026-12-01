@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeonGame 对战游戏大厅 · 登录</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .auth-wrap { min-height: calc(100vh - 32px); display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #f6efe2 0%, #ead9c0 100%); }
+  .auth { display: flex; width: 860px; max-width: 96vw; background: #fff; border-radius: 12px; overflow: hidden;
+    box-shadow: 0 12px 40px rgba(80,50,20,.18); }
+  .auth .hero { flex: 1; background: #2f5d50; color: #fff; padding: 40px; }
+  .auth .hero h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: 2px; }
+  .auth .hero p { opacity: .85; }
+  .auth .hero .games { margin-top: 32px; display: grid; gap: 14px; }
+  .auth .hero .g { background: rgba(255,255,255,.1); border-radius: 8px; padding: 14px 16px; }
+  .auth .hero .g b { font-size: 16px; }
+  .auth .form { width: 380px; padding: 40px 36px; }
+  .tabs { display: flex; margin-bottom: 24px; border-bottom: 1px solid #eee; }
+  .tabs a { flex: 1; text-align: center; padding: 10px 0; color: #888; font-size: 16px; border-bottom: 2px solid transparent; }
+  .tabs a.on { color: #b3412b; border-bottom-color: #b3412b; font-weight: 600; }
+  .tabs a:hover { text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="auth-wrap">
+  <div class="auth">
+    <div class="hero">
+      <h1>DeonGame</h1>
+      <p>对战游戏大厅 · 联机对战，赢积分上排行榜</p>
+      <div class="games">
+        <div class="g"><b>♜ 中国象棋 · 盲棋</b><div class="small" style="opacity:.8">除将帅外棋子随机盖上，走一步翻一枚。可联机对战，也可和电脑下。</div></div>
+        <div class="g"><b>♠ 德州扑克</b><div class="small" style="opacity:.8">2～9 人一桌，无限注。筹码可以输成负数，随时都能继续玩。</div></div>
+      </div>
+      <p class="small" style="margin-top:32px;opacity:.6">积分与筹码均为娱乐用虚拟数值，不能充值或兑换。</p>
+    </div>
+
+    <!-- 登录 -->
+    <div class="form" data-show="login login-error">
+      <div class="tabs"><a class="on" href="?state=login">登录</a><a href="?state=register">注册</a></div>
+      <div class="alert error" data-show="login-error">用户名或密码错误，请重新输入。</div>
+      <form action="lobby.html" onsubmit="return true">
+        <div class="field"><label>用户名</label><input name="u" value="李华" autocomplete="off"></div>
+        <div class="field"><label>密码</label><input type="password" value="12345678" class="" id="pw"></div>
+        <button class="btn primary block lg" type="submit">登录</button>
+      </form>
+      <p class="muted small" style="margin-top:16px">还没有账号？<a href="?state=register">立即注册</a></p>
+      <p class="muted small">本期不提供找回密码与第三方登录。</p>
+    </div>
+
+    <!-- 注册 -->
+    <div class="form" data-show="register register-taken register-invalid">
+      <div class="tabs"><a href="?state=login">登录</a><a class="on" href="?state=register">注册</a></div>
+      <form action="lobby.html">
+        <div class="field">
+          <label>用户名</label>
+          <input value="李华" data-hide="register-taken register-invalid">
+          <input value="棋圣" class="err" data-show="register-taken">
+          <input value="a" class="err" data-show="register-invalid">
+          <div class="hint" data-show="register">2～16 位，可用中英文、数字、下划线 <span class="tbd" title="R1 用户名与密码的格式要求，意图未规定">R1</span></div>
+          <div class="error" data-show="register-taken">该用户名已被注册，请换一个。</div>
+          <div class="error" data-show="register-invalid">用户名需为 2～16 位中英文、数字或下划线。 <span class="tbd" title="R1">R1</span></div>
+        </div>
+        <div class="field">
+          <label>密码</label><input type="password" value="12345678">
+          <div class="hint">6～20 位 <span class="tbd" title="R1 用户名与密码的格式要求，意图未规定">R1</span></div>
+        </div>
+        <div class="field"><label>确认密码</label><input type="password" value="12345678"></div>
+        <button class="btn primary block lg" type="submit">注册并进入大厅</button>
+        <p class="muted small" style="margin-top:8px">注册成功后自动登录进入大厅 <span class="tbd" title="R2 注册后自动登录，还是回到登录页手动登录">R2</span></p>
+      </form>
+      <div class="alert info small" style="margin-top:12px">新账号：象棋积分 <b>0</b>，德州筹码余额 <b>1000</b>。</div>
+    </div>
+  </div>
+</div>
+<script src="proto.js"></script>
+<script>
+Proto.init({ states: [
+  ['login', '登录'], ['login-error', '密码错误'],
+  ['register', '注册'], ['register-taken', '用户名已被注册'], ['register-invalid', '格式不符']
+]});
+</script>
+</body>
+</html>
