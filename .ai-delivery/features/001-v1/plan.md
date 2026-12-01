@@ -555,3 +555,14 @@ type PokerView = {
 - 规格“辅助性的显示与操作按惯例”的具体做法（加载中、空状态文案、按钮禁用样式等）由实现在实现报告中列出。
 
 没有需要人决定的事项。
+
+## 15. 实现时的非实质调整（实现会话补记）
+
+不改变范围、接口契约、数据模型、依赖与部署声明、风险判断与证明方式，只调整文件拆分与工具配置：
+
+- 文件拆分：象棋的快照裁剪与结算并入 `xiangqi/room.ts`（结算 SQL 在 `users/repo.ts`），德州的快照与结算并入 `poker/table.ts`；新增 `server/src/context.ts`（请求上下文与造数队列）、`xiangqi/routes.ts`、`poker/routes.ts`；前端倒计时放在 `web/src/ws.ts` 的 `useCountdown`，棋子字形在 `web/src/components/pieces.ts`，牌面与棋子组件写在各页面内，未单独建 `Banner/Countdown/Card/Piece` 文件。
+- 类型检查：新增 `tsconfig.test.json`（服务端测试）与 `tsconfig.e2e.json`（端到端用例，Bundler 解析）；`npm run lint` 同时检查这两份。
+- 端到端：德州用例的共用步骤放在 `e2e/poker-helpers.ts`（Playwright 不允许用例文件互相引用）。
+- 依赖版本：实现时取 `vite` 7、`vitest` 3（与 `@vitejs/plugin-react` 5 配套的稳定版），`@playwright/test` 按计划锁定 1.65.1。
+- 截图视口：按实现规则用 1366×900 与 390×844。
+- 可见文字：注册按钮沿用原型的“注册并进入大厅”（可访问名称包含“注册”）；入座确认按钮为“确认入座（带入 1000）”（包含 8.2 节的“确认入座”）；离开确认弹窗标题为原型的“离开房间？”“离开牌桌？”，可访问名称为 8.2 节的“离开房间”“离开牌桌”。

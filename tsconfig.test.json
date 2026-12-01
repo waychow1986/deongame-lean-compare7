@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.server.json",
+  "compilerOptions": { "noEmit": true, "rootDir": ".", "lib": ["ES2022", "DOM"] },
+  "include": ["server/src", "server/test", "vitest.config.ts"]
+}
