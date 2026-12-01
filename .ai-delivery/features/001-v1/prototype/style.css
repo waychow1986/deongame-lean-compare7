@@ -20,13 +20,13 @@ button { font: inherit; cursor: pointer; }
 .proto-bar .states a.on { background: #ffd666; color: #222; }
 .proto-bar .sep { color: #666; }
 
-/* ---------- 待定标记 ---------- */
+/* ---------- 规则标记（意图未写、已由产品负责人确定的规则） ---------- */
 .tbd {
-  display: inline-block; background: #fff4c2; color: #7a5a00; border: 1px dashed #d4a800;
+  display: inline-block; background: #e6f4ec; color: #22663f; border: 1px solid #9fd0b2;
   font-size: 12px; padding: 0 6px; border-radius: 3px; margin-left: 4px; cursor: help;
   vertical-align: middle; font-weight: normal; line-height: 18px;
 }
-.tbd::before { content: "待定 "; font-weight: bold; }
+.tbd::before { content: "已定 "; font-weight: bold; }
 
 /* ---------- 顶栏 ---------- */
 .topbar {

@@ -168,7 +168,7 @@ function render() {
 }
 function openCreate(g) {
   document.getElementById('r-' + g).checked = true; syncCreate();
-  if (state === 'in-room') { alert('你正在其他房间对局中，请先回到对局或结束后再开新房间。（R3 待定）'); return; }
+  if (state === 'in-room') { alert('你正在其他房间对局中，请先回到对局或结束后再开新房间。（R3）'); return; }
   Proto.open('create');
 }
 function syncCreate() {

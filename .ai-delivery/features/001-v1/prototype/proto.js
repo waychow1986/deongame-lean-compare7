@@ -7,7 +7,7 @@ var Proto = (function () {
     ['poker.html', '德州扑克牌桌'],
     ['leaderboard.html', '排行榜'],
     ['profile.html', '我的信息'],
-    ['rules.html', '待定规则清单']
+    ['rules.html', '补充规则清单']
   ];
 
   function param(name) {
@@ -23,7 +23,7 @@ var Proto = (function () {
 
     var bar = document.createElement('div');
     bar.className = 'proto-bar';
-    var html = '<span><b>原型 · 第 1 轮</b>（静态演示，数据为示例）</span><span class="sep">|</span><span>页面：';
+    var html = '<span><b>原型 · 第 2 轮</b>（静态演示，数据为示例）</span><span class="sep">|</span><span>页面：';
     PAGES.forEach(function (p) {
       html += '<a href="' + p[0] + '"' + (p[0] === file ? ' style="color:#ffd666"' : '') + '>' + p[1] + '</a> ';
     });
