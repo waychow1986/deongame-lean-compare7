@@ -1,0 +1,24 @@
+{
+  "blackOutOfTurn": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "NOT_YOUR_TURN",
+        "message": "还没轮到你",
+        "details": {}
+      }
+    }
+  },
+  "redMovesBlackPiece": {
+    "status": 422,
+    "data": {
+      "error": {
+        "code": "ILLEGAL_MOVE",
+        "message": "不能这样走：这不是你的棋子",
+        "details": {
+          "reason": "not-own-piece"
+        }
+      }
+    }
+  }
+}

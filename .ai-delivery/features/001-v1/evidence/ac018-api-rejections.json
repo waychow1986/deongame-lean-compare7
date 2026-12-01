@@ -1,0 +1,53 @@
+{
+  "openRoom": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "ALREADY_IN_ROOM",
+        "message": "你正在「vth4plpm9hv的房间」（德州扑克）中，同一时间只能在一个房间",
+        "details": {
+          "currentRoom": {
+            "id": "RjMkgnC2Jj",
+            "game": "poker",
+            "kind": "online",
+            "name": "vth4plpm9hv的房间"
+          }
+        }
+      }
+    }
+  },
+  "computer": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "ALREADY_IN_ROOM",
+        "message": "你正在「vth4plpm9hv的房间」（德州扑克）中，同一时间只能在一个房间",
+        "details": {
+          "currentRoom": {
+            "id": "RjMkgnC2Jj",
+            "game": "poker",
+            "kind": "online",
+            "name": "vth4plpm9hv的房间"
+          }
+        }
+      }
+    }
+  },
+  "joinOther": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "ALREADY_IN_ROOM",
+        "message": "你正在「vth4plpm9hv的房间」（德州扑克）中，同一时间只能在一个房间",
+        "details": {
+          "currentRoom": {
+            "id": "RjMkgnC2Jj",
+            "game": "poker",
+            "kind": "online",
+            "name": "vth4plpm9hv的房间"
+          }
+        }
+      }
+    }
+  }
+}

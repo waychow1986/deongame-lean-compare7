@@ -1,0 +1,156 @@
+{
+  "startStacks": {
+    "vtxkzporai8": 990,
+    "vtdyf5w0pd3": 1010,
+    "vtlvv10eocp": 1000
+  },
+  "positions": [
+    {
+      "u": "vtxkzporai8",
+      "seat": 1,
+      "stackAfterBlinds": 985,
+      "bet": 5,
+      "D": false,
+      "SB": true,
+      "BB": false,
+      "status": "active"
+    },
+    {
+      "u": "vtdyf5w0pd3",
+      "seat": 3,
+      "stackAfterBlinds": 1000,
+      "bet": 10,
+      "D": false,
+      "SB": false,
+      "BB": true,
+      "status": "active"
+    },
+    {
+      "u": "vtlvv10eocp",
+      "seat": 6,
+      "stackAfterBlinds": 1000,
+      "bet": 0,
+      "D": true,
+      "SB": false,
+      "BB": false,
+      "status": "active"
+    }
+  ],
+  "result": {
+    "handNo": 2,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "vtxkzporai8",
+        "amount": 2970,
+        "handName": "四条 A"
+      },
+      {
+        "seat": 3,
+        "username": "vtdyf5w0pd3",
+        "amount": 10,
+        "handName": "两对 A、K"
+      },
+      {
+        "seat": 6,
+        "username": "vtlvv10eocp",
+        "amount": 20,
+        "handName": "葫芦 7 带 A"
+      }
+    ],
+    "myDelta": 1980,
+    "balanceBefore": null,
+    "balanceAfter": null,
+    "refillNextHand": false,
+    "nextHandAt": 1796103426603
+  },
+  "seats": [
+    {
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "stack": 2970,
+      "bet": 0,
+      "status": "waiting",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": true,
+      "isBigBlind": false,
+      "holeCards": [
+        "As",
+        "Ah"
+      ],
+      "handName": "四条 A",
+      "lastAction": null
+    },
+    {
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "stack": 10,
+      "bet": 0,
+      "status": "waiting",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": true,
+      "holeCards": [
+        "Ks",
+        "Kh"
+      ],
+      "handName": "两对 A、K",
+      "lastAction": null
+    },
+    {
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "stack": 20,
+      "bet": 0,
+      "status": "waiting",
+      "connected": true,
+      "isDealer": true,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": [
+        "7h",
+        "7d"
+      ],
+      "handName": "葫芦 7 带 A",
+      "lastAction": null
+    }
+  ],
+  "expectedPots": [
+    {
+      "amount": 2970,
+      "eligible": [
+        "vtxkzporai8",
+        "vtdyf5w0pd3",
+        "vtlvv10eocp"
+      ],
+      "winner": "vtxkzporai8"
+    },
+    {
+      "amount": 20,
+      "eligible": [
+        "vtdyf5w0pd3",
+        "vtlvv10eocp"
+      ],
+      "winner": "vtlvv10eocp"
+    },
+    {
+      "amount": 10,
+      "eligible": [
+        "vtdyf5w0pd3"
+      ],
+      "winner": "vtdyf5w0pd3"
+    }
+  ],
+  "expectedDeltas": {
+    "vtxkzporai8": 1980,
+    "vtdyf5w0pd3": -1000,
+    "vtlvv10eocp": -980
+  },
+  "actualDeltas": {
+    "vtxkzporai8": 1980,
+    "vtdyf5w0pd3": -1000,
+    "vtlvv10eocp": -980
+  }
+}

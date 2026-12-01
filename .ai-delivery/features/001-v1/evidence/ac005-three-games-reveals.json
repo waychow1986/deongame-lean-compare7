@@ -1,0 +1,80 @@
+{
+  "games": [
+    {
+      "game": 1,
+      "roomId": "FtqyrEj5LV",
+      "opening": {
+        "kings": [
+          "red:king@e0",
+          "black:king@e9"
+        ],
+        "covered": {
+          "red": 15,
+          "black": 15
+        },
+        "coveredTypeNonNull": 0
+      },
+      "revealed": [
+        "red a3=pawn",
+        "black a6=pawn",
+        "red c3=pawn",
+        "black c6=rook",
+        "red g3=cannon",
+        "black g6=pawn",
+        "red i3=horse",
+        "black i6=elephant"
+      ]
+    },
+    {
+      "game": 2,
+      "roomId": "c6g7MB5yQB",
+      "opening": {
+        "kings": [
+          "red:king@e0",
+          "black:king@e9"
+        ],
+        "covered": {
+          "red": 15,
+          "black": 15
+        },
+        "coveredTypeNonNull": 0
+      },
+      "revealed": [
+        "red a3=elephant",
+        "black a6=advisor",
+        "red c3=pawn",
+        "black c6=pawn",
+        "red g3=horse",
+        "black g6=advisor",
+        "red i3=pawn",
+        "black i6=rook"
+      ]
+    },
+    {
+      "game": 3,
+      "roomId": "efmX5cP7IO",
+      "opening": {
+        "kings": [
+          "red:king@e0",
+          "black:king@e9"
+        ],
+        "covered": {
+          "red": 15,
+          "black": 15
+        },
+        "coveredTypeNonNull": 0
+      },
+      "revealed": [
+        "red a3=rook",
+        "black a6=cannon",
+        "red c3=elephant",
+        "black c6=advisor",
+        "red g3=cannon",
+        "black g6=elephant",
+        "red i3=horse",
+        "black i6=pawn"
+      ]
+    }
+  ],
+  "allDistinct": true
+}

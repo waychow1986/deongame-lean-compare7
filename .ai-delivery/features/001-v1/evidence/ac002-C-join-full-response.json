@@ -1,0 +1,10 @@
+{
+  "status": 409,
+  "data": {
+    "error": {
+      "code": "ROOM_FULL",
+      "message": "该房间刚刚满员，无法加入",
+      "details": {}
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "roomId": "0tb2WQ0fLp",
+  "game": "poker",
+  "name": "vtxkzporai8的房间",
+  "version": 6,
+  "serverNow": 1796103414776,
+  "smallBlind": 5,
+  "bigBlind": 10,
+  "actionSeconds": 30,
+  "handNo": 1,
+  "stage": "preflop",
+  "seats": [
+    {
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "stack": 990,
+      "bet": 10,
+      "status": "active",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": true,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": {
+        "type": "blind",
+        "amount": 10,
+        "auto": false
+      }
+    },
+    {
+      "seat": 2,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "stack": 995,
+      "bet": 5,
+      "status": "active",
+      "connected": false,
+      "isDealer": true,
+      "isSmallBlind": true,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": {
+        "type": "blind",
+        "amount": 5,
+        "auto": false
+      }
+    },
+    {
+      "seat": 4,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 5,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 6,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 7,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 8,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 9,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    }
+  ],
+  "board": [],
+  "pots": [
+    {
+      "amount": 15,
+      "eligibleSeats": [
+        1,
+        3
+      ]
+    }
+  ],
+  "totalPot": 15,
+  "toActSeat": 3,
+  "actDeadline": 1796103443112,
+  "me": {
+    "seat": null,
+    "stack": null,
+    "chipBalance": 1000,
+    "options": null
+  },
+  "log": [
+    {
+      "at": 1796103413105,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 1000,
+      "text": "vtxkzporai8 入座 1 号座，带入 1000"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 1000,
+      "text": "vtdyf5w0pd3 入座 3 号座，带入 1000"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 1 手开始，庄家 3 号座"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 5,
+      "text": "vtdyf5w0pd3 下小盲 5"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 10,
+      "text": "vtxkzporai8 下大盲 10"
+    }
+  ],
+  "lastResult": null
+}

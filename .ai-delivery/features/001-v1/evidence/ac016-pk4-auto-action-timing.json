@@ -1,0 +1,408 @@
+{
+  "rows": [
+    {
+      "handNo": 3,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌",
+      "secondsSincePrevEvent": "0.0",
+      "prev": "翻牌：方块6 方块7 黑桃9"
+    },
+    {
+      "handNo": 3,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌",
+      "secondsSincePrevEvent": "30.0",
+      "prev": "系统自动：vtlvv10eocp 超时，自动过牌"
+    },
+    {
+      "handNo": 3,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌",
+      "secondsSincePrevEvent": "30.0",
+      "prev": "转牌：红桃4"
+    },
+    {
+      "handNo": 3,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌",
+      "secondsSincePrevEvent": "30.0",
+      "prev": "河牌：红桃K"
+    }
+  ],
+  "log": [
+    {
+      "at": 1796103413105,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 1000,
+      "text": "vtxkzporai8 入座 1 号座，带入 1000"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 1000,
+      "text": "vtdyf5w0pd3 入座 3 号座，带入 1000"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 1 手开始，庄家 3 号座"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 5,
+      "text": "vtdyf5w0pd3 下小盲 5"
+    },
+    {
+      "at": 1796103413112,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 10,
+      "text": "vtxkzporai8 下大盲 10"
+    },
+    {
+      "at": 1796103415525,
+      "handNo": 1,
+      "kind": "join",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": 1000,
+      "text": "vtlvv10eocp 入座 6 号座，带入 1000"
+    },
+    {
+      "at": 1796103416430,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 45,
+      "text": "vtdyf5w0pd3 加注到 50"
+    },
+    {
+      "at": 1796103416435,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 0,
+      "text": "vtxkzporai8 弃牌"
+    },
+    {
+      "at": 1796103416435,
+      "handNo": 1,
+      "kind": "win",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 60,
+      "text": "vtdyf5w0pd3 赢得底池 60（其他人都已弃牌）"
+    },
+    {
+      "at": 1796103421435,
+      "handNo": 2,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 2 手开始，庄家 6 号座"
+    },
+    {
+      "at": 1796103421435,
+      "handNo": 2,
+      "kind": "blind",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 5,
+      "text": "vtxkzporai8 下小盲 5"
+    },
+    {
+      "at": 1796103421435,
+      "handNo": 2,
+      "kind": "blind",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 10,
+      "text": "vtdyf5w0pd3 下大盲 10"
+    },
+    {
+      "at": 1796103421590,
+      "handNo": 2,
+      "kind": "action",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": 1000,
+      "text": "vtlvv10eocp 全下 1000"
+    },
+    {
+      "at": 1796103421595,
+      "handNo": 2,
+      "kind": "action",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 985,
+      "text": "vtxkzporai8 全下 990"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "action",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 1000,
+      "text": "vtdyf5w0pd3 全下 1010"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "翻牌：方块A 梅花A 黑桃7"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "转牌：方块8"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "河牌：梅花2"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "摊牌"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "win",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 2970,
+      "text": "vtxkzporai8 以「四条 A」赢得 2970"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "win",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 10,
+      "text": "vtdyf5w0pd3 以「两对 A、K」赢得 10"
+    },
+    {
+      "at": 1796103421603,
+      "handNo": 2,
+      "kind": "win",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": 20,
+      "text": "vtlvv10eocp 以「葫芦 7 带 A」赢得 20"
+    },
+    {
+      "at": 1796103426603,
+      "handNo": 3,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 3 手开始，庄家 1 号座"
+    },
+    {
+      "at": 1796103426603,
+      "handNo": 3,
+      "kind": "blind",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 5,
+      "text": "vtdyf5w0pd3 下小盲 5"
+    },
+    {
+      "at": 1796103426603,
+      "handNo": 3,
+      "kind": "blind",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": 10,
+      "text": "vtlvv10eocp 下大盲 10"
+    },
+    {
+      "at": 1796103428309,
+      "handNo": 3,
+      "kind": "action",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 10,
+      "text": "vtxkzporai8 跟注 10"
+    },
+    {
+      "at": 1796103428316,
+      "handNo": 3,
+      "kind": "action",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 5,
+      "text": "vtdyf5w0pd3 跟注 5"
+    },
+    {
+      "at": 1796103458316,
+      "handNo": 3,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "翻牌：方块6 方块7 黑桃9"
+    },
+    {
+      "at": 1796103458316,
+      "handNo": 3,
+      "kind": "auto-check",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": null,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌"
+    },
+    {
+      "at": 1796103488316,
+      "handNo": 3,
+      "kind": "auto-check",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": null,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌"
+    },
+    {
+      "at": 1796103488394,
+      "handNo": 3,
+      "kind": "action",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 0,
+      "text": "vtxkzporai8 过牌"
+    },
+    {
+      "at": 1796103488394,
+      "handNo": 3,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "转牌：红桃4"
+    },
+    {
+      "at": 1796103518395,
+      "handNo": 3,
+      "kind": "auto-check",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": null,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌"
+    },
+    {
+      "at": 1796103518466,
+      "handNo": 3,
+      "kind": "action",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 0,
+      "text": "vtxkzporai8 过牌"
+    },
+    {
+      "at": 1796103518466,
+      "handNo": 3,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "河牌：红桃K"
+    },
+    {
+      "at": 1796103548466,
+      "handNo": 3,
+      "kind": "auto-check",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": null,
+      "text": "系统自动：vtlvv10eocp 超时，自动过牌"
+    },
+    {
+      "at": 1796103548482,
+      "handNo": 3,
+      "kind": "action",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 0,
+      "text": "vtxkzporai8 过牌"
+    },
+    {
+      "at": 1796103548482,
+      "handNo": 3,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "摊牌"
+    },
+    {
+      "at": 1796103548482,
+      "handNo": 3,
+      "kind": "win",
+      "seat": 3,
+      "username": "vtdyf5w0pd3",
+      "amount": 30,
+      "text": "vtdyf5w0pd3 以「一对 4」赢得 30"
+    },
+    {
+      "at": 1796103553483,
+      "handNo": 4,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 4 手开始，庄家 3 号座"
+    },
+    {
+      "at": 1796103553483,
+      "handNo": 4,
+      "kind": "blind",
+      "seat": 6,
+      "username": "vtlvv10eocp",
+      "amount": 5,
+      "text": "vtlvv10eocp 下小盲 5"
+    },
+    {
+      "at": 1796103553483,
+      "handNo": 4,
+      "kind": "blind",
+      "seat": 1,
+      "username": "vtxkzporai8",
+      "amount": 10,
+      "text": "vtxkzporai8 下大盲 10"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+造数排列 next-layout 返回 204
+红方 vt07fl1tloy  黑方 vtkeuamik1g
+UI 选中 b0 马位盖子 提示: 这枚棋子还盖着，第一步按它所在位置的「马」走，走完翻开
+UI b0→b1（按车走）后 提示: 不能这样走：不符合这枚棋子的走法
+  棋盘 b0 仍为盖子: {"at":"b0","color":"red","covered":true,"type":null,"positionType":"horse"}  b1: null  轮到 red  moves 0
+{"from":"b0","to":"b1","case":"马位按车直走","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"b0","to":"d1","case":"马位 蹩马腿（c0 有子）","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"b2","to":"c4","case":"炮位斜走","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"b2","to":"b7","case":"炮位无炮架吃子","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"a3","to":"b3","case":"兵位未过河横走","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"a3","to":"a5","case":"兵位一次走两格","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"a0","to":"b1","case":"车位斜走","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"a0","to":"a4","case":"车位越过己方棋子","status":422,"code":"ILLEGAL_MOVE","reason":"blocked","message":"不能这样走：路线被挡住了"}
+{"from":"c0","to":"c1","case":"相位直走","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"c0","to":"e2","case":"相位走田（合法，不执行，仅对照）","inLegalMoves":true}
+{"from":"d0","to":"c1","case":"仕位第一步斜出九宫","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"d0","to":"d1","case":"仕位直走","status":422,"code":"ILLEGAL_MOVE","reason":"pattern","message":"不能这样走：不符合这枚棋子的走法"}
+{"from":"e0","to":"d0","case":"帅走到己方棋子上","status":422,"code":"ILLEGAL_MOVE","reason":"own-piece-at-target","message":"不能这样走：落点有自己的棋子"}
+{"after":"all rejected","version":"5→5","turn":"red","moves":0,"boardUnchanged":true}
+黑方不轮到时走棋: 409 {"error":{"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}}
+红方走黑方棋子: 422 {"error":{"code":"ILLEGAL_MOVE","message":"不能这样走：这不是你的棋子","details":{"reason":"not-own-piece"}}}
+UI 选中 b2 提示: 这枚棋子还盖着，第一步按它所在位置的「炮」走，走完翻开
+黑方页面（未刷新）显示 b4 的棋子，用时 24 ms： b4 红马
+红方提示: 翻开了：「马」，此后按「马」的走法走  | 黑方提示: 轮到你走棋
+黑方看到 b4: ["b4 红马"]  b2: ["b2 空"]
+黑方走棋记录: 第 1 步 红：盖子（炮位）b2→b4，翻开为「马」
+{"by":"black","from":"a9","to":"a8","note":"","status":200,"err":null,"lastMove":{"n":2,"color":"black","from":"a9","to":"a8","piece":"rook","revealed":"horse","captured":null},"captured":{"red":[],"black":[]}}
+{"by":"red","from":"a3","to":"a4","note":"","status":200,"err":null,"lastMove":{"n":3,"color":"red","from":"a3","to":"a4","piece":"pawn","revealed":"elephant","captured":null},"captured":{"red":[],"black":[]}}
+{"by":"black","from":"i9","to":"i8","note":"","status":200,"err":null,"lastMove":{"n":4,"color":"black","from":"i9","to":"i8","piece":"rook","revealed":"rook","captured":null},"captured":{"red":[],"black":[]}}
+{"by":"red","from":"b4","to":"b5","note":"EXPECT_REJECT 翻开为马后按炮/车直走一格","status":422,"err":"ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法","lastMove":null}
+{"by":"red","from":"a4","to":"c6","note":"相过河吃黑方 c6 盖子","status":200,"err":null,"lastMove":{"n":5,"color":"red","from":"a4","to":"c6","piece":"elephant","revealed":null,"captured":{"type":"elephant","wasCovered":true}},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+红方页面 黑方被吃: 象（盖）  黑方页面 黑方被吃: 象（盖）
+{"by":"black","from":"i8","to":"i9","note":"","status":200,"err":null,"lastMove":{"n":6,"color":"black","from":"i8","to":"i9","piece":"rook","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"red","from":"c6","to":"e8","note":"相在对方半场继续走田","status":200,"err":null,"lastMove":{"n":7,"color":"red","from":"c6","to":"e8","piece":"elephant","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"black","from":"i9","to":"i8","note":"","status":200,"err":null,"lastMove":{"n":8,"color":"black","from":"i9","to":"i8","piece":"rook","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"red","from":"e3","to":"e4","note":"","status":200,"err":null,"lastMove":{"n":9,"color":"red","from":"e3","to":"e4","piece":"pawn","revealed":"advisor","captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"black","from":"i8","to":"i9","note":"","status":200,"err":null,"lastMove":{"n":10,"color":"black","from":"i8","to":"i9","piece":"rook","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"red","from":"e4","to":"d5","note":"仕斜走过河","status":200,"err":null,"lastMove":{"n":11,"color":"red","from":"e4","to":"d5","piece":"advisor","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"black","from":"i9","to":"i8","note":"","status":200,"err":null,"lastMove":{"n":12,"color":"black","from":"i9","to":"i8","piece":"rook","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"red","from":"d5","to":"c6","note":"仕在对方半场继续斜走","status":200,"err":null,"lastMove":{"n":13,"color":"red","from":"d5","to":"c6","piece":"advisor","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"black","from":"i8","to":"i9","note":"","status":200,"err":null,"lastMove":{"n":14,"color":"black","from":"i8","to":"i9","piece":"rook","revealed":null,"captured":null},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true}]}}
+{"by":"red","from":"b4","to":"a6","note":"翻开为马后按马走吃 a6 盖子","status":200,"err":null,"lastMove":{"n":15,"color":"red","from":"b4","to":"a6","piece":"horse","revealed":null,"captured":{"type":"pawn","wasCovered":true}},"captured":{"red":[],"black":[{"type":"elephant","wasCovered":true},{"type":"pawn","wasCovered":true}]}}
+手机宽 scrollWidth: 390
+WS room 帧数 39  盖子带 type 的次数 0  棋子字段 at,color,covered,type,positionType

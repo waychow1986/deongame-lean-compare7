@@ -1,0 +1,251 @@
+[
+  {
+    "case": "用户名1字符",
+    "username": "v",
+    "len": 1,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "用户名2字符",
+    "username": "vr",
+    "len": 2,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 79,
+      "username": "vr",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  },
+  {
+    "case": "用户名16字符",
+    "username": "vtrkp5lxxxxxxxxx",
+    "len": 16,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 80,
+      "username": "vtrkp5lxxxxxxxxx",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  },
+  {
+    "case": "用户名17字符",
+    "username": "vurkp5lxxxxxxxxxx",
+    "len": 17,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "中文用户名",
+    "username": "测试rkp5l",
+    "len": 7,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 81,
+      "username": "测试rkp5l",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  },
+  {
+    "case": "含下划线",
+    "username": "vt_rkp5l",
+    "len": 8,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 82,
+      "username": "vt_rkp5l",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  },
+  {
+    "case": "含连字符",
+    "username": "vt-rkp5l",
+    "len": 8,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "含空格",
+    "username": "vt rkp5l",
+    "len": 8,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "含emoji",
+    "username": "vt😀rkp5l",
+    "len": 8,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "密码5位",
+    "username": "vp5rkp5l",
+    "len": 8,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "password": "密码需为 6～20 位"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "密码6位",
+    "username": "vp6rkp5l",
+    "len": 8,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 83,
+      "username": "vp6rkp5l",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  },
+  {
+    "case": "密码20位",
+    "username": "vp20rkp5l",
+    "len": 9,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 84,
+      "username": "vp20rkp5l",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  },
+  {
+    "case": "密码21位",
+    "username": "vp21rkp5l",
+    "len": 9,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "password": "密码需为 6～20 位"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "确认不一致",
+    "username": "vpcrkp5l",
+    "len": 8,
+    "registerStatus": 400,
+    "registerBody": {
+      "error": {
+        "code": "VALIDATION_FAILED",
+        "message": "注册信息不符合要求",
+        "details": {
+          "fields": {
+            "confirmPassword": "两次输入的密码不一致"
+          }
+        }
+      }
+    },
+    "loginAfterStatus": 401
+  },
+  {
+    "case": "大小写不同视为不同(A-01)",
+    "username": "VTRKP5LXXXXXXXXX",
+    "len": 16,
+    "registerStatus": 201,
+    "registerBody": {
+      "id": 85,
+      "username": "VTRKP5LXXXXXXXXX",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 1,
+      "currentRoom": null
+    },
+    "loginAfterStatus": 200
+  }
+]

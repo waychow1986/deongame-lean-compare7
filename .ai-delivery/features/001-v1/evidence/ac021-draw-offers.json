@@ -1,0 +1,23 @@
+[
+  [
+    "offer1",
+    204,
+    "reject",
+    204
+  ],
+  [
+    "offer2",
+    204,
+    "reject",
+    204
+  ],
+  [
+    "offer3",
+    204
+  ],
+  [
+    "offer4",
+    409,
+    "{\"error\":{\"code\":\"DRAW_LIMIT\",\"message\":\"本局提和次数已用完\",\"details\":{}}}"
+  ]
+]

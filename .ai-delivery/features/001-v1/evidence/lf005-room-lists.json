@@ -1,0 +1,38 @@
+{
+  "xiangqi": [
+    {
+      "name": "vts6zbpaak5的房间",
+      "status": "waiting",
+      "createdAt": 1796104265717,
+      "joinable": true
+    },
+    {
+      "name": "vthtsjtj4bb的房间",
+      "status": "playing",
+      "createdAt": 1796104264546,
+      "joinable": false
+    },
+    {
+      "name": "vteodu3xr9r的房间",
+      "status": "waiting",
+      "createdAt": 1796104263336,
+      "joinable": true
+    }
+  ],
+  "poker": [
+    {
+      "name": "vtqc91q1wl1的房间",
+      "status": "poker-playing",
+      "players": 2,
+      "createdAt": 1796104266981,
+      "joinable": true
+    },
+    {
+      "name": "vtc5axcvs64的房间",
+      "status": "poker-waiting",
+      "players": 1,
+      "createdAt": 1796104265770,
+      "joinable": true
+    }
+  ]
+}

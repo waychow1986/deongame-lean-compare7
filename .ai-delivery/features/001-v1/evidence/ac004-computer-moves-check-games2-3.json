@@ -1,0 +1,359 @@
+{
+  "checks": [
+    {
+      "game": 2,
+      "n": 2,
+      "from": "b7",
+      "to": "b0",
+      "piece": "cannon",
+      "revealed": "pawn",
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 4,
+      "from": "b0",
+      "to": "a0",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "rook",
+        "wasCovered": true
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 6,
+      "from": "h7",
+      "to": "h3",
+      "piece": "cannon",
+      "revealed": "elephant",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 8,
+      "from": "a9",
+      "to": "a6",
+      "piece": "rook",
+      "revealed": "horse",
+      "captured": {
+        "type": "cannon",
+        "wasCovered": false
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 10,
+      "from": "a6",
+      "to": "c5",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 12,
+      "from": "c5",
+      "to": "b3",
+      "piece": "horse",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": false
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 14,
+      "from": "b3",
+      "to": "c1",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 16,
+      "from": "c1",
+      "to": "d3",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 18,
+      "from": "d3",
+      "to": "c1",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 20,
+      "from": "c1",
+      "to": "d3",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 22,
+      "from": "h3",
+      "to": "f1",
+      "piece": "elephant",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 24,
+      "from": "g9",
+      "to": "i7",
+      "piece": "elephant",
+      "revealed": "cannon",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 2,
+      "n": 26,
+      "from": "i7",
+      "to": "d7",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 3,
+      "from": "h2",
+      "to": "a2",
+      "piece": "cannon",
+      "revealed": "pawn",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 5,
+      "from": "a0",
+      "to": "a1",
+      "piece": "rook",
+      "revealed": "rook",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 7,
+      "from": "a1",
+      "to": "h1",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 9,
+      "from": "c0",
+      "to": "e2",
+      "piece": "elephant",
+      "revealed": "pawn",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 11,
+      "from": "e0",
+      "to": "e1",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 13,
+      "from": "e1",
+      "to": "e2",
+      "piece": "king",
+      "revealed": null,
+      "captured": {
+        "type": "cannon",
+        "wasCovered": false
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 15,
+      "from": "h1",
+      "to": "d1",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 17,
+      "from": "d1",
+      "to": "d8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 19,
+      "from": "d8",
+      "to": "c8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": false
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 21,
+      "from": "c8",
+      "to": "d8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 23,
+      "from": "b0",
+      "to": "d1",
+      "piece": "horse",
+      "revealed": "elephant",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 25,
+      "from": "d0",
+      "to": "e1",
+      "piece": "advisor",
+      "revealed": "rook",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 27,
+      "from": "d8",
+      "to": "d2",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 29,
+      "from": "d2",
+      "to": "d8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 31,
+      "from": "g0",
+      "to": "i2",
+      "piece": "elephant",
+      "revealed": "cannon",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 33,
+      "from": "i2",
+      "to": "i5",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 35,
+      "from": "i5",
+      "to": "i4",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 37,
+      "from": "i4",
+      "to": "e4",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 39,
+      "from": "a3",
+      "to": "a4",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": null,
+      "inIndependentLegalSet": true
+    },
+    {
+      "game": 3,
+      "n": 41,
+      "from": "d8",
+      "to": "d7",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": false
+      },
+      "inIndependentLegalSet": true
+    }
+  ],
+  "generatorVsServerMismatch": 0
+}

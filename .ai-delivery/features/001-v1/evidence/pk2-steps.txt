@@ -1,0 +1,13 @@
+hand 9 SB vtnoxd213oq BB vt7e18zoh7r  X 余额 -1000
+SB 跟注 200
+BB 计时器: ⏱ 27 秒
+BB 不行动， 30 秒后进入 flop  自动记录: ["系统自动：vt7e18zoh7r 超时，自动过牌"]  BB lastAction {"type":"check","amount":0,"auto":true}
+A 页面牌局记录前 3 条: 系统自动：vt7e18zoh7r 超时，自动过牌 | 翻牌：方块5 梅花4 黑桃9 | vtnoxd213oq 跟注 5
+flop BB 过牌 200
+SB 下注 50 200
+手中离开弹窗: 离开牌桌？ | 你在本手中还没有弃牌。离开将视为本手弃牌，已下注的筹码计入本手输赢（结算到账号余额）。 | 留下 | 弃牌并离开
+点留下后仍在牌桌 URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/poker/dZoyy66qx1  X 状态 active
+X 弃牌并离开后: X URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby  桌面 stage between-hands  lastResult {"handNo":9,"winners":[{"seat":1,"username":"vtnoxd213oq","amount":70,"handName":null}],"myDelta":10,"balanceBefore":3000,"balanceAfter":3010,"refillNextHand":false,"nextHandAt":1796103312796}  记录 ["action vtnoxd213oq 加注到 50","action vt7e18zoh7r 弃牌","win vtnoxd213oq 赢得底池 70（其他人都已弃牌）","leave vt7e18zoh7r 离开牌桌"]
+X 余额 -1000 → -1010  A 余额 3010
+手机我的页 scrollWidth 390
+手机牌桌 scrollWidth 390

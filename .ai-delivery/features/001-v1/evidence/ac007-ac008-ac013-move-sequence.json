@@ -1,0 +1,370 @@
+[
+  {
+    "by": "black",
+    "from": "a9",
+    "to": "a8",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 2,
+      "color": "black",
+      "from": "a9",
+      "to": "a8",
+      "piece": "rook",
+      "revealed": "horse",
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": []
+    }
+  },
+  {
+    "by": "red",
+    "from": "a3",
+    "to": "a4",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 3,
+      "color": "red",
+      "from": "a3",
+      "to": "a4",
+      "piece": "pawn",
+      "revealed": "elephant",
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": []
+    }
+  },
+  {
+    "by": "black",
+    "from": "i9",
+    "to": "i8",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 4,
+      "color": "black",
+      "from": "i9",
+      "to": "i8",
+      "piece": "rook",
+      "revealed": "rook",
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": []
+    }
+  },
+  {
+    "by": "red",
+    "from": "b4",
+    "to": "b5",
+    "note": "EXPECT_REJECT 翻开为马后按炮/车直走一格",
+    "status": 422,
+    "err": "ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法",
+    "lastMove": null
+  },
+  {
+    "by": "red",
+    "from": "a4",
+    "to": "c6",
+    "note": "相过河吃黑方 c6 盖子",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 5,
+      "color": "red",
+      "from": "a4",
+      "to": "c6",
+      "piece": "elephant",
+      "revealed": null,
+      "captured": {
+        "type": "elephant",
+        "wasCovered": true
+      }
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "black",
+    "from": "i8",
+    "to": "i9",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 6,
+      "color": "black",
+      "from": "i8",
+      "to": "i9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "red",
+    "from": "c6",
+    "to": "e8",
+    "note": "相在对方半场继续走田",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 7,
+      "color": "red",
+      "from": "c6",
+      "to": "e8",
+      "piece": "elephant",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "black",
+    "from": "i9",
+    "to": "i8",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 8,
+      "color": "black",
+      "from": "i9",
+      "to": "i8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "red",
+    "from": "e3",
+    "to": "e4",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 9,
+      "color": "red",
+      "from": "e3",
+      "to": "e4",
+      "piece": "pawn",
+      "revealed": "advisor",
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "black",
+    "from": "i8",
+    "to": "i9",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 10,
+      "color": "black",
+      "from": "i8",
+      "to": "i9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "red",
+    "from": "e4",
+    "to": "d5",
+    "note": "仕斜走过河",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 11,
+      "color": "red",
+      "from": "e4",
+      "to": "d5",
+      "piece": "advisor",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "black",
+    "from": "i9",
+    "to": "i8",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 12,
+      "color": "black",
+      "from": "i9",
+      "to": "i8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "red",
+    "from": "d5",
+    "to": "c6",
+    "note": "仕在对方半场继续斜走",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 13,
+      "color": "red",
+      "from": "d5",
+      "to": "c6",
+      "piece": "advisor",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "black",
+    "from": "i8",
+    "to": "i9",
+    "note": "",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 14,
+      "color": "black",
+      "from": "i8",
+      "to": "i9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        }
+      ]
+    }
+  },
+  {
+    "by": "red",
+    "from": "b4",
+    "to": "a6",
+    "note": "翻开为马后按马走吃 a6 盖子",
+    "status": 200,
+    "err": null,
+    "lastMove": {
+      "n": 15,
+      "color": "red",
+      "from": "b4",
+      "to": "a6",
+      "piece": "horse",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      }
+    },
+    "captured": {
+      "red": [],
+      "black": [
+        {
+          "type": "elephant",
+          "wasCovered": true
+        },
+        {
+          "type": "pawn",
+          "wasCovered": true
+        }
+      ]
+    }
+  }
+]
