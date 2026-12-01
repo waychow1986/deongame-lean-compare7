@@ -1,0 +1,19 @@
+player vrkug6wkgwz me {"id":566,"username":"vrkug6wkgwz","score":0,"chipBalance":1000,"rank":17,"currentRoom":null}
+G1 start via lobby button: ms 67 room VSRfgml1tp kind computer status playing me.color black players [["vrkug6wkgwz",false,"black"],["电脑",true,"red"]]
+G1 appears in room list: false
+G1 resign 204
+G1 end: moves 37 result {"winner":"red","reason":"resign","scoreChanges":[{"username":"vrkug6wkgwz","before":0,"after":-10}]}
+G1 result dialog: 失败 黑方认输 积分 0 → -10（−10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+G1 me after [-10,130]
+G2 start via 再来一局: ms 1536 room VSRfgml1tp kind computer status playing me.color black players [["vrkug6wkgwz",false,"black"],["电脑",true,"red"]]
+G2 appears in room list: false
+G2 end: moves 81 result {"winner":"red","reason":"checkmate","scoreChanges":[{"username":"vrkug6wkgwz","before":-10,"after":-20}]}
+G2 result dialog: 失败 黑方被将死 积分 -10 → -20（−10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+G2 me after [-20,147]
+G3 start via 再来一局: ms 1537 room VSRfgml1tp kind computer status playing me.color red players [["vrkug6wkgwz",false,"red"],["电脑",true,"black"]]
+G3 appears in room list: false
+G3 end: moves 52 result {"winner":"black","reason":"checkmate","scoreChanges":[{"username":"vrkug6wkgwz","before":-20,"after":-30}]}
+G3 result dialog: 失败 红方被将死 积分 -20 → -30（−10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+G3 me after [-30,148]
+SUMMARY player turns compared 85 generator vs server mismatches 0 computer moves checked 85 illegal 0 reveals 19 captures 30
+topbar 象棋积分 -30

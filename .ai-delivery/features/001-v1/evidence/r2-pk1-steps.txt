@@ -1,0 +1,43 @@
+A vrL3h6w1yv23c9r5 16 chars; B vrM6toinlajv82lf 16 chars
+AC11 new account /api/me A: {"id":548,"username":"vrL3h6w1yv23c9r5","score":0,"chipBalance":1000,"rank":17,"currentRoom":null}
+room HVsBw5RYW6
+A auto seated: [[1,"vrL3h6w1yv23c9r5",1000]] me {"seat":1,"stack":1000,"chipBalance":1000,"options":null}
+LF-013 390 waiting hint vs 底池: {"pot":{"top":391.4375,"bottom":420.4375,"left":161.1484375,"right":228.8359375,"text":"底池 0"},"hints":[{"text":"等待其他玩家入座，至少 2 人入座自动开始","top":349.9375,"bottom":381.4375,"left":56.7578125,"right":333.2265625,"overlapsPot":false},{"text":"等待其他玩家入座…","top":698.5,"bottom":719.5,"left":32,"right":158,"overlapsPot":false}],"scrollW":390}
+sit dialog B: 入座 入座 5 号座，将带入 1000 筹码上桌。 你的账号筹码余额为 1,000。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 取消 确认入座（带入 1000）
+hand 1 blinds: SB vrL3h6w1yv23c9r5 seat 1 bet 5 dealer? true | BB vrM6toinlajv82lf bet 10 totalPot 15
+AC10 hole cards A view: [["vrL3h6w1yv23c9r5",["Kc","6d"]],["vrM6toinlajv82lf",null]] B view: [["vrL3h6w1yv23c9r5",null],["vrM6toinlajv82lf",["6c","5c"]]]
+balances after sit: A 1000 B 1000 stacks [["vrL3h6w1yv23c9r5",1000],["vrM6toinlajv82lf",1000]]
+LF-013 badges hand1: {"A-1440":{"vw":1440,"scrollW":1440,"seats":[{"seat":"座位 1","name":"vrL3h6w1yv23c9r5","text":"梅花K 方块6 vrL3h6w1yv23c9r5 （我） D 小盲 995 盲注 5 5","badges":[{"text":"D","w":17,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true},{"text":"小盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]},{"seat":"座位 5","name":"vrM6toinlajv82lf","text":"vrM6toinlajv82lf 大盲 990 盲注 10 10","badges":[{"text":"大盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]}]},"B-1440":{"vw":1440,"scrollW":1440,"seats":[{"seat":"座位 1","name":"vrL3h6w1yv23c9r5","text":"vrL3h6w1yv23c9r5 D 小盲 995 盲注 5 5","badges":[{"text":"D","w":17,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true},{"text":"小盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]},{"seat":"座位 5","name":"vrM6toinlajv82lf","text":"梅花6 梅花5 vrM6toinlajv82lf （我） 大盲 990 盲注 10 10","badges":[{"text":"大盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]}]},"A-390":{"vw":390,"scrollW":390,"seats":[{"seat":"座位 1","name":"vrL3h6w1yv23c9r5","text":"梅花K 方块6 vrL3h6w1yv23c9r5 （我） D 小盲 995 盲注 5 5","badges":[{"text":"D","w":17,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true},{"text":"小盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]},{"seat":"座位 5","name":"vrM6toinlajv82lf","text":"vrM6toinlajv82lf 大盲 990 盲注 10 10","badges":[{"text":"大盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]}]},"B-390":{"vw":390,"scrollW":390,"seats":[{"seat":"座位 1","name":"vrL3h6w1yv23c9r5","text":"vrL3h6w1yv23c9r5 D 小盲 995 盲注 5 5","badges":[{"text":"D","w":17,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true},{"text":"小盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]},{"seat":"座位 5","name":"vrM6toinlajv82lf","text":"梅花6 梅花5 vrM6toinlajv82lf （我） 大盲 990 盲注 10 10","badges":[{"text":"大盲","w":30,"h":14,"inViewport":true,"clipped":false,"hitOk":true,"visible":true}]}]},"api":[{"seat":1,"username":"vrL3h6w1yv23c9r5","isDealer":true,"isSmallBlind":true,"isBigBlind":false},{"seat":5,"username":"vrM6toinlajv82lf","isDealer":false,"isSmallBlind":false,"isBigBlind":true}]}
+deck hand2 204 next SB vrM6toinlajv82lf
+hand1 SB folded: lastResult {"handNo":1,"winners":[{"seat":5,"username":"vrM6toinlajv82lf","amount":15,"handName":null}],"pots":[{"kind":"main","amount":15,"winners":[{"seat":5,"username":"vrM6toinlajv82lf","amount":15,"handName":null}]}],"myDelta":-5,"balanceBefore":1000,"balanceAfter":995,"refillNextHand":false,"nextHandAt":1796114640803}
+balances after hand1: A 995 B 1005
+hand2 started: SB vrM6toinlajv82lf BB vrL3h6w1yv23c9r5 SB hole (own view) ["As","Ad"]
+SB action buttons: 弃牌 | 跟注 5 | 加注 | 全下 1000
+flop flop Kh 9s 4c pot 20 toAct 1 (BB first postflop: true )
+BB checks 200
+SB raise to 20 200
+BB call 200
+turn turn Kh 9s 4c 3h pot 60
+river river Kh 9s 4c 3h Jd
+hand2 showdown: stage showdown lastResult {"handNo":2,"winners":[{"seat":5,"username":"vrM6toinlajv82lf","amount":60,"handName":"一对 A"}],"pots":[{"kind":"main","amount":60,"winners":[{"seat":5,"username":"vrM6toinlajv82lf","amount":60,"handName":"一对 A"}]}],"myDelta":-30,"balanceBefore":995,"balanceAfter":965,"refillNextHand":false,"nextHandAt":1796114647453} handNames [["vrL3h6w1yv23c9r5",["7c","2d"],"高牌 K"],["vrM6toinlajv82lf",["As","Ad"],"一对 A"]]
+hand2 balances before {"A":995,"B":1005} after {"A":965,"B":1035} (expected SB +30, BB -30; pot 60)
+LF-016 single-winner: SB 本手结果: 本手你 +30，账号筹码余额 1,005 → 1,035 | BB 本手结果: 本手你 −30，账号筹码余额 995 → 965
+LF-016 table text (A): ["A」赢得底池 60 梅花7 方块2 vrL3h6w1yv23c9r5 （我） 大盲 965 高牌 K 空座 空座 空座 黑桃A 方块A vrM6toinlajv82lf D 小盲 1,035 一对 A 空座 空座 空座 空座 本手你 −30，账号筹","A」赢得 60 摊牌 vrM6toinlajv82lf 过牌 vrL3h6w1yv23c9r5 过牌 河牌：方块J vrM6toinlajv82lf 过牌 vrL3h6w1yv23c9r5 过牌 转牌：红桃3 vrL3h6w1yv23c9r5 跟注","赢得底池 15（其他人都已弃牌） vrL3h6w1yv23c9r5 弃牌 vrM6toinlajv82lf 下大盲 10 vrL3h6w1yv23c9r5 下小盲 5 第 1 手开始，庄家 1 号座 vrM6toinlajv82lf 入座 5 "]
+deck hand3 204
+hand3 split: lastResult {"handNo":3,"winners":[{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":10,"handName":"皇家同花顺"},{"seat":5,"username":"vrM6toinlajv82lf","amount":10,"handName":"皇家同花顺"}],"pots":[{"kind":"main","amount":20,"winners":[{"seat":5,"username":"vrM6toinlajv82lf","amount":10,"handName":"皇家同花顺"},{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":10,"handName":"皇家同花顺"}]}],"myDelta":0,"balanceBefore":965,"balanceAfter":965,"refillNextHand":false,"nextHandAt":1796114652569}
+hand3 balances before {"A":965,"B":1035} after {"A":965,"B":1035}
+LF-016 split table text (A): ["平分底池：vrM6toinlajv82lf 10（皇家同花顺）、vrL3h6w1yv23c9r5 10（皇家同花顺） 梅花2 方块3 vrL3h6w1yv23c9r5 （我） D 小盲 965 皇家同花顺 空座 空座 空座 红桃4 梅花5 vr","以「皇家同花顺」赢得 10 vrL3h6w1yv23c9r5 以「皇家同花顺」赢得 10 摊牌 vrL3h6w1yv23c9r5 过牌 vrM6toinlajv82lf 过牌 河牌：黑桃A vrL3h6w1yv23c9r5 过牌 vrM6toinlajv82l","A」赢得 60 摊牌 vrM6toinlajv82lf 过牌 vrL3h6w1yv23c9r5 过牌 河牌：方块J vrM6toinlajv82lf 过牌 vrL3h6w1yv23c9r5 过牌 转牌：红桃3 vrL3h6w1yv23c9r5 跟注","赢得底池 15（其他人都已弃牌） vrL3h6w1yv23c9r5 弃牌 vrM6toinlajv82lf 下大盲 10 vrL3h6w1yv23c9r5 下小盲 5 第 1 手开始，庄家 1 号座 vrM6toinlajv82lf 入座 5 "]
+deck hand4 204
+AC11 hand4 SB vrM6toinlajv82lf table stack 1030 options {"canCheck":false,"callAmount":5,"minRaiseTo":20,"maxRaiseTo":1035,"allInAmount":1030} button: 全下 1030
+after SB all-in: SB stack 0 status all-in BB options {"canCheck":false,"callAmount":955,"minRaiseTo":0,"maxRaiseTo":0,"allInAmount":955}
+BB call 200 
+hand4 result {"handNo":4,"winners":[{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":1930,"handName":"三条 A"},{"seat":5,"username":"vrM6toinlajv82lf","amount":70,"handName":"高牌 A"}],"pots":[{"kind":"main","amount":1930,"winners":[{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":1930,"handName":"三条 A"}]},{"kind":"refund","amount":70,"winners":[{"seat":5,"username":"vrM6toinlajv82lf","amount":70,"handName":"高牌 A"}]}],"myDelta":965,"balanceBefore":965,"balanceAfter":1930,"refillNextHand":false,"nextHandAt":1796114659044} balances before {"A":965,"B":1035} after {"A":1930,"B":70}
+B 本手结果: 本手你 −965，账号筹码余额 1,035 → 70
+deck hand5 204
+hand5: B stack+bet 70 B balance 70 refill log: 
+hand5 result [{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":140,"handName":"三条 A"}] B balance 0 A balance 2000
+B leave 204 B balance 0
+AC12 sit dialog with negative balance: 入座 入座 7 号座，将带入 1000 筹码上桌。 你的账号筹码余额为 0。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 取消 确认入座（带入 1000）
+B seated: {"seat":7,"username":"vrM6toinlajv82lf","stack":995,"bet":5,"status":"active","connected":true,"isDealer":true,"isSmallBlind":true,"isBigBlind":false,"holeCards":null,"handName":null,"lastAction":{"type":"blind","amount":5,"auto":false}} B balance 0
+AC12 after B loses again: B balance -5 lastResult {"handNo":6,"winners":[{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":15,"handName":null}],"pots":[{"kind":"main","amount":15,"winners":[{"seat":1,"username":"vrL3h6w1yv23c9r5","amount":15,"handName":null}]}],"myDelta":5,"balanceBefore":2000,"balanceAfter":2005,"refillNextHand":false,"nextHandAt":1796114671895}
+B me page: v vrM6toinlajv82lf 退出登录 象棋积分 0 排行榜第 17 名 · 查看排行榜 赢 +10 · 输 −10 · 和棋 0；和电脑对局同样计分；积分可以为负。 德州扑克筹码余额 -5 与象棋积分相互独立。每次入座带入 1000，每手输赢计入余额；余额为负也可以继续玩。

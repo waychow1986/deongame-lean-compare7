@@ -1,0 +1,20 @@
+T1 timeout room tcs1lLFnF9 red vrtgdfhca8n black vrtwxi9fuu0 status playing turnDeadline-serverNow ms 59496
+T2 disconnect room Kp00htFAki red vrtjql3ynx3 black vrtyy285ry8 status playing turnDeadline-serverNow ms 59495
+T2 black closed page
+T3 reconnect room jRsQqmA9qb red vrt9mvgkwgl black vrtnts2xedv status playing turnDeadline-serverNow ms 59492
+T3 black closed page after red move
+T3 +3s black connected false
+T2 +5s black connected false disconnectDeadline-serverNow 54996 red page 对手连接状态: ● 已掉线，60 秒内未回来判负 55
+T3 reopened at + 23144 ms; status playing black connected true disconnectDeadline null hint 轮到你走棋
+T3 black moves 200
+T2 red moves at +25s {"from":"a0","to":"a1"} 200
+T1 30s: red timer 30秒 status playing
+T1 57s status playing
+T2 +58s status playing
+T2 +63s status ended result {"winner":"red","reason":"disconnect","scoreChanges":[{"username":"vrtjql3ynx3","before":0,"after":10},{"username":"vrtyy285ry8","before":0,"after":-10}]}
+T1 63s status ended result {"winner":"black","reason":"timeout","scoreChanges":[{"username":"vrtgdfhca8n","before":0,"after":-10},{"username":"vrtwxi9fuu0","before":0,"after":10}]}
+T2 red dialog 胜利 黑方掉线超过 60 秒未回来，判负 积分 0 → 10（+10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+T1 dialog red 失败 红方超过 60 秒未走棋，超时判负 积分 0 → -10（−10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+T1 dialog black 胜利 红方超过 60 秒未走棋，超时判负 积分 0 → 10（+10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+T1 me ["vrtgdfhca8n",-10] ["vrtwxi9fuu0",10]
+T3 +70s status playing result null

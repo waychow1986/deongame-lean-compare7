@@ -1,0 +1,12 @@
+unauthenticated /lobby -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login
+register vrarp0mo7bz -> url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby topbar user: DeonGame对战游戏大厅 大厅排行榜我的 象棋积分0 德州筹码1,000 v vrarp0mo7bz ▾
+logout -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login
+after logout /lobby -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login
+wrong password -> url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login alert: 用户名或密码错误
+nonexistent user -> url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login alert: 用户名或密码错误
+duplicate register -> url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login page text has 该用户名已被注册: true
+login with the duplicate attempt password -> 401 (expect 401: account not overwritten)
+duplicate register API -> 409 {"error":{"code":"USERNAME_TAKEN","message":"该用户名已被注册","details":{"fields":{"username":"该用户名已被注册"}}}}
+correct login -> url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby
+wrong password API -> 401 {"error":{"code":"INVALID_CREDENTIALS","message":"用户名或密码错误","details":{}}}
+390 login page docScrollW 390

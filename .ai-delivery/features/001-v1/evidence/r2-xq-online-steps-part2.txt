@@ -1,0 +1,10 @@
+room state status ended result {"winner":"black","reason":"resign","scoreChanges":[{"username":"vrqgesf1d0b","before":0,"after":-10},{"username":"vrlbPzxwx51oc","before":0,"after":10}]}
+AC9 result dialog P 胜利 红方认输 积分 0 → 10（+10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+AC9 result dialog Q 失败 红方认输 积分 0 → -10（−10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+AC9 /api/me after: P {"id":534,"username":"vrlbPzxwx51oc","score":10,"chipBalance":1000,"rank":1,"currentRoom":{"id":"Zncikttb1P","game":"xiangqi","kind":"online","name":"vrlbPzxwx51oc的房间"}} Q {"id":535,"username":"vrqgesf1d0b","score":-10,"chipBalance":1000,"rank":107,"currentRoom":{"id":"Zncikttb1P","game":"xiangqi","kind":"online","name":"vrlbPzxwx51oc的房间"}}
+AC9 topbar 象棋积分 P: 10 Q: -10
+AC14 P leaderboard after win: {"mainTop":"积分排行榜 · 中国象棋（盲棋） 按象棋积分从高到低排列，每局结算后实时更新。显示前 100 名；积分相同名次并列。 🥈 v vrlbrj7nq27b 10 第 1 名 🥇 v vrlbsw6rwfbn 10 第 1 名 🥉 v vrlbmk8ma1hg 10 第 1 名 名次 玩家 象棋积分 1 vrlbsw6rwfbn 10 1 vrlbrj7nq27b 10 1 vrlbmk8ma1hg 10 1 vrlbngaejifu 10 1 vrlbvvlj8rwh 10 1 vrlbscidx8li 10","current":["1 vrlbPzxwx51oc（我） 10"],"mine":"1 vrlbPzxwx51oc（我） 10","pin":{"top":823,"bottom":871,"vh":900}}
+after: P {"rank":1,"username":"vrlbPzxwx51oc","score":10} Q {"rank":107,"username":"vrqgesf1d0b","score":-10} P in top rows: true
+Q me page text: v vrqgesf1d0b 退出登录 象棋积分 -10 排行榜第 107 名 · 查看排行榜 赢 +10 · 输 −10 · 和棋 0；和电脑对局同样计分；积分可以为负。 德州扑克筹码余额 1,000 与象棋积分相互独立。每次入座带入 1000，每手输赢计入余额；余额为负也可以继续玩。
+leave 403
+leave 204

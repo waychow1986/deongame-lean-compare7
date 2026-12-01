@@ -1,0 +1,206 @@
+{
+  "A-1440": {
+    "vw": 1440,
+    "scrollW": 1440,
+    "seats": [
+      {
+        "seat": "座位 1",
+        "name": "vrL3h6w1yv23c9r5",
+        "text": "梅花K 方块6 vrL3h6w1yv23c9r5 （我） D 小盲 995 盲注 5 5",
+        "badges": [
+          {
+            "text": "D",
+            "w": 17,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          },
+          {
+            "text": "小盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "seat": "座位 5",
+        "name": "vrM6toinlajv82lf",
+        "text": "vrM6toinlajv82lf 大盲 990 盲注 10 10",
+        "badges": [
+          {
+            "text": "大盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      }
+    ]
+  },
+  "B-1440": {
+    "vw": 1440,
+    "scrollW": 1440,
+    "seats": [
+      {
+        "seat": "座位 1",
+        "name": "vrL3h6w1yv23c9r5",
+        "text": "vrL3h6w1yv23c9r5 D 小盲 995 盲注 5 5",
+        "badges": [
+          {
+            "text": "D",
+            "w": 17,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          },
+          {
+            "text": "小盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "seat": "座位 5",
+        "name": "vrM6toinlajv82lf",
+        "text": "梅花6 梅花5 vrM6toinlajv82lf （我） 大盲 990 盲注 10 10",
+        "badges": [
+          {
+            "text": "大盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      }
+    ]
+  },
+  "A-390": {
+    "vw": 390,
+    "scrollW": 390,
+    "seats": [
+      {
+        "seat": "座位 1",
+        "name": "vrL3h6w1yv23c9r5",
+        "text": "梅花K 方块6 vrL3h6w1yv23c9r5 （我） D 小盲 995 盲注 5 5",
+        "badges": [
+          {
+            "text": "D",
+            "w": 17,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          },
+          {
+            "text": "小盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "seat": "座位 5",
+        "name": "vrM6toinlajv82lf",
+        "text": "vrM6toinlajv82lf 大盲 990 盲注 10 10",
+        "badges": [
+          {
+            "text": "大盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      }
+    ]
+  },
+  "B-390": {
+    "vw": 390,
+    "scrollW": 390,
+    "seats": [
+      {
+        "seat": "座位 1",
+        "name": "vrL3h6w1yv23c9r5",
+        "text": "vrL3h6w1yv23c9r5 D 小盲 995 盲注 5 5",
+        "badges": [
+          {
+            "text": "D",
+            "w": 17,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          },
+          {
+            "text": "小盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "seat": "座位 5",
+        "name": "vrM6toinlajv82lf",
+        "text": "梅花6 梅花5 vrM6toinlajv82lf （我） 大盲 990 盲注 10 10",
+        "badges": [
+          {
+            "text": "大盲",
+            "w": 30,
+            "h": 14,
+            "inViewport": true,
+            "clipped": false,
+            "hitOk": true,
+            "visible": true
+          }
+        ]
+      }
+    ]
+  },
+  "api": [
+    {
+      "seat": 1,
+      "username": "vrL3h6w1yv23c9r5",
+      "isDealer": true,
+      "isSmallBlind": true,
+      "isBigBlind": false
+    },
+    {
+      "seat": 5,
+      "username": "vrM6toinlajv82lf",
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": true
+    }
+  ]
+}

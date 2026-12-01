@@ -1,0 +1,44 @@
+[
+  {
+    "red": [
+      "cannon",
+      "advisor",
+      "pawn",
+      "advisor"
+    ],
+    "black": [
+      "cannon",
+      "elephant",
+      "cannon",
+      "pawn"
+    ]
+  },
+  {
+    "red": [
+      "rook",
+      "advisor",
+      "horse",
+      "elephant"
+    ],
+    "black": [
+      "elephant",
+      "pawn",
+      "pawn",
+      "rook"
+    ]
+  },
+  {
+    "red": [
+      "advisor",
+      "elephant",
+      "pawn",
+      "elephant"
+    ],
+    "black": [
+      "cannon",
+      "pawn",
+      "horse",
+      "pawn"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "1440-normal": {
+    "top": 908,
+    "bottom": 955,
+    "vh": 900,
+    "inViewport": false
+  },
+  "1440-after-game": {
+    "top": 966,
+    "bottom": 1012,
+    "vh": 900,
+    "inViewport": false
+  },
+  "390-normal": {
+    "top": 1001,
+    "bottom": 1048,
+    "vh": 844,
+    "inViewport": false
+  },
+  "390-after-game": {
+    "top": 1078,
+    "bottom": 1125,
+    "vh": 844,
+    "inViewport": false
+  }
+}

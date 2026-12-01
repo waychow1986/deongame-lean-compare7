@@ -1,0 +1,26 @@
+{
+  "duplicate": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "USERNAME_TAKEN",
+        "message": "该用户名已被注册",
+        "details": {
+          "fields": {
+            "username": "该用户名已被注册"
+          }
+        }
+      }
+    }
+  },
+  "wrongPassword": {
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "INVALID_CREDENTIALS",
+        "message": "用户名或密码错误",
+        "details": {}
+      }
+    }
+  }
+}

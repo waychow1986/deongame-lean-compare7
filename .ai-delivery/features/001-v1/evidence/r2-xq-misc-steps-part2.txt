@@ -1,0 +1,8 @@
+room c4pgOVusYl status ready
+game 5 status playing
+G leaderboard before game 5 {"rank":131,"username":"vrgrwww3qyj","score":-10}
+G result: 胜利 红方认输 积分 -10 → 0（+10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+G leaderboard after game 5 {"rank":17,"username":"vrgrwww3qyj","score":0}
+LF-017 page top text: 积分排行榜 · 中国象棋（盲棋） 按象棋积分从高到低排列，每局结算后实时更新。显示前 100 名；积分相同名次并列。 你刚赢了一局：积分 -10 → 0，名次 第 131 名 → 第 17 名 ↑114 🥈 v vrlbrj7nq27b 10 第 1 名 🥇 v vrlbsw6rwfbn 10 第 1 名 🥉 v vrlbmk8ma1hg 10 第 1 名 名次 玩家 象棋积分 1 vrlbsw6rwfbn 10 1 vrlbrj7nq27b 10 1 vrlbmk8ma1hg 10 1 vrlbngaejifu 10 1 vrlbvvlj8rwh 10 1 vrlbscidx8li 1
+my rank region: 17 vrgrwww3qyj（我） · 未进入前 100 名 ↑114 0
+390 scrollW 390

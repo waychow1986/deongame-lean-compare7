@@ -1,0 +1,42 @@
+# 控制台输出（/tmp/vt2/xq_online.mjs；脚本在“认输”后的确认步骤处中止——认输不弹确认，结果面板直接出现；之后的步骤见 r2-xq-online-steps-part2.txt）
+players P= vrlbPzxwx51oc Q= vrqgesf1d0b C= vrc053sopmj
+next-layout vrlbPzxwx51oc 204
+next-layout vrqgesf1d0b 204
+before: P {"rank":13,"username":"vrlbPzxwx51oc","score":0} Q {"rank":13,"username":"vrqgesf1d0b","score":0}
+P opened room Zncikttb1P url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/Zncikttb1P
+Q sees room in lobby without refresh after ms 25
+Q joined, url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/Zncikttb1P
+C row text: vrlbPzxwx51oc的房间 vrlbPzxwx51oc (0) 2 / 2 已满 已满 C button 已满 disabled: true
+C join via API -> 409 {"error":{"code":"ROOM_FULL","message":"该房间刚刚满员，无法加入","details":{}}}
+status playing red = Q black = P turn red
+AC5 opening (red view): kings red king@e0,black king@e9 covered red 15 covered black 15 covered with non-null type: 0
+AC5 red-view board button names (occupied): a0 红方盖子（车位） | b0 红方盖子（马位） | c0 红方盖子（相位） | d0 红方盖子（仕位） | e0 红帅 | f0 红方盖子（仕位） | g0 红方盖子（相位） | h0 红方盖子（马位） | i0 红方盖子（车位） | b2 红方盖子（炮位） | h2 红方盖子（炮位） | a3 红方盖子（兵位） | c3 红方盖子（兵位） | e3 红方盖子（兵位） | g3 红方盖子（兵位） | i3 红方盖子（兵位） | a6 黑方盖子（卒位） | c6 黑方盖子（卒位） | e6 黑方盖子（卒位） | g6 黑方盖子（卒位） | i6 黑方盖子（卒位） | b7 黑方盖子（炮位） | h7 黑方盖子（炮位） | a9 黑方盖子（车位） | b9 黑方盖子（马位） | c9 黑方盖子（象位） | d9 黑方盖子（士位） | e9 黑将 | f9 黑方盖子（士位） | g9 黑方盖子（象位） | h9 黑方盖子（马位） | i9 黑方盖子（车位）
+AC6 illegal Q b0->b1: hintAfterSelect="这枚棋子还盖着，第一步按它所在位置的「马」走，走完翻开" hintAfterMove="不能这样走：不符合这枚棋子的走法" version 5->5
+AC6 b0 still covered: {"at":"b0","color":"red","covered":true,"type":null,"positionType":"horse"} b1 occupied: false turn red moves 0
+AC6 API illegal first moves: 见 r2-ac6-illegal-first-moves.json
+AC7 Q b2->b4: hintAfterSelect="这枚棋子还盖着，第一步按它所在位置的「炮」走，走完翻开" hintAfterMove="翻开了：「马」，此后按「马」的走法走" version 5->6
+AC3 black page (no reload) b4 label: b4 红马 b2: b2 空 black hint: 轮到你走棋 elapsed ms 1002 (含脚本固定等待 700 ms)
+AC7 b4 piece: {"at":"b4","color":"red","covered":false,"type":"horse","positionType":null} last move {"n":1,"color":"red","from":"b2","to":"b4","piece":"cannon","revealed":"horse","captured":null}
+B API P g6->g5: 200 ok
+AC7 horse straight should fail API Q b4->b5: 422 {"error":{"code":"ILLEGAL_MOVE","message":"不能这样走：不符合这枚棋子的走法","details":{"reason":"pattern"}}}
+AC7/AC13 horse capture a6 cover Q b4->a6: version 7->8
+captured.black [{"type":"pawn","wasCovered":true}]
+B API P i6->i5: 200 ok
+AC8 reveal elephant Q a3->a4: hintAfterSelect="这枚棋子还盖着，第一步按它所在位置的「兵卒」走，走完翻开" hintAfterMove="翻开了：「相」，此后按「相」的走法走，可以过河" version 9->10
+a4: {"at":"a4","color":"red","covered":false,"type":"elephant","positionType":null}
+B API P e6->e5: 200 ok
+AC8/AC13 elephant crosses river capturing c6 cover Q a4->c6: version 11->12
+captured.black [{"type":"pawn","wasCovered":true},{"type":"elephant","wasCovered":true}]
+AC13 Q list 黑方被吃的棋子: 卒（盖） 象（盖）
+AC13 P list 黑方被吃的棋子: 卒（盖） 象（盖）
+B API P g5->g4: 200 ok
+AC8 elephant moves in enemy half Q c6->e8: version 13->14
+B API P i5->i4: 200 ok
+AC8 reveal advisor Q e3->e4: hintAfterMove="翻开了：「仕」，此后按「仕」的走法走，可以过河" version 15->16
+e4: {"at":"e4","color":"red","covered":false,"type":"advisor","positionType":null}
+B API P a9->a8: 200 ok
+AC8 advisor crosses river Q e4->d5: version 17->18
+B API P a8->a7: 200 ok
+AC8 advisor continues in enemy half Q d5->c6: version 19->20
+AC8 final red pieces in black half: horse@a6,advisor@c6,elephant@e8
+Q 点“认输”：无确认弹窗，直接出现结果面板“失败 红方认输 积分 0 → -10（−10） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局”

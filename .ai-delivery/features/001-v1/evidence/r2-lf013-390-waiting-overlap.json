@@ -1,0 +1,28 @@
+{
+  "pot": {
+    "top": 391.4375,
+    "bottom": 420.4375,
+    "left": 161.1484375,
+    "right": 228.8359375,
+    "text": "底池 0"
+  },
+  "hints": [
+    {
+      "text": "等待其他玩家入座，至少 2 人入座自动开始",
+      "top": 349.9375,
+      "bottom": 381.4375,
+      "left": 56.7578125,
+      "right": 333.2265625,
+      "overlapsPot": false
+    },
+    {
+      "text": "等待其他玩家入座…",
+      "top": 698.5,
+      "bottom": 719.5,
+      "left": 32,
+      "right": 158,
+      "overlapsPot": false
+    }
+  ],
+  "scrollW": 390
+}
