@@ -1,0 +1,51 @@
+A vtnoxd213oq B vt7e18zoh7r
+新账号 /api/me A: {"id":118,"username":"vtnoxd213oq","score":0,"chipBalance":1000,"rank":1,"currentRoom":null}
+hand1 deck set 204
+B 未入座时 A 的底牌对 B 可见? null
+入座弹窗: 入座 | 入座 2 号座，将带入 1000 筹码上桌。 | 你的账号筹码余额为 1,000。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 | 取消 | 确认入座（带入 1000）
+B 入座后自动开局用时 29 ms, handNo 1 stage preflop
+hand2 deck set 204
+hand1 庄/小盲 vtnoxd213oq  盲注: [{"u":"vtnoxd213oq","bet":5,"stack":995,"D":true,"SB":true,"BB":false},{"u":"vt7e18zoh7r","bet":10,"stack":990,"D":false,"SB":false,"BB":true}]
+A 视角底牌: ["vtnoxd213oq:[\"As\",\"Ad\"]","vt7e18zoh7r:null"]  B 视角底牌: ["vtnoxd213oq:null","vt7e18zoh7r:[\"7c\",\"2d\"]"]
+SB 操作栏: 弃牌 | 跟注 5 | 加注 | 全下 995  选项: {"canCheck":false,"callAmount":5,"minRaiseTo":20,"maxRaiseTo":1000,"allInAmount":995}
+不轮到时 BB check  → 409 {"error":{"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}}
+翻牌前面对大盲不能过牌 SB check  → 422 {"error":{"code":"ILLEGAL_ACTION","message":"现在不能过牌，需要跟注或弃牌","details":{"reason":"cannot-check"}}}
+ SB call  → 200 stage=preflop pot=20
+ BB check  → 200 stage=flop pot=20
+翻牌: ["Kh","9s","4c"]  stage flop
+翻牌后大盲先行动 SB check  → 409 {"error":{"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}}
+ BB check  → 200 stage=flop pot=20
+加注小于大盲 SB raise 15 → 200 stage=flop pot=35
+ SB raise 20 → 409 {"error":{"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}}
+再加注不足最小加注额 BB raise 30 → 200 stage=flop pot=65
+ BB raise 60 → 409 {"error":{"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}}
+ SB call  → 200 stage=turn pot=80
+转牌: ["Kh","9s","4c","3h"]
+ BB check  → 200 stage=turn pot=80
+ SB check  → 200 stage=river pot=80
+河牌: ["Kh","9s","4c","3h","Jd"]
+ BB check  → 200 stage=river pot=80
+ SB check  → 200 stage=showdown pot=80
+hand1 结果(A视角): {"handNo":1,"winners":[{"seat":1,"username":"vtnoxd213oq","amount":80,"handName":"一对 A"}],"myDelta":40,"balanceBefore":1000,"balanceAfter":1040,"refillNextHand":false,"nextHandAt":1796103116036}  stage showdown
+摊牌时座位: [{"u":"vtnoxd213oq","hole":["As","Ad"],"hand":"一对 A","stack":1040},{"u":"vt7e18zoh7r","hole":["7c","2d"],"hand":"高牌 K","stack":960}]
+A 本手结果: 本手你 +40，账号筹码余额 1,000 → 1,040  | B 本手结果: 本手你 −40，账号筹码余额 1,000 → 960
+结算后 /api/me A {"id":118,"username":"vtnoxd213oq","score":0,"chipBalance":1040,"rank":1,"currentRoom":{"id":"dZoyy66qx1","game":"poker","kind":"online","name":"vtnoxd213oq的房间"}}  B {"id":119,"username":"vt7e18zoh7r","score":0,"chipBalance":960,"rank":1,"currentRoom":{"id":"dZoyy66qx1","game":"poker","kind":"online","name":"vtnoxd213oq的房间"}}
+hand2 开始，距 hand1 结束 4996 ms
+hand2 小盲 vt7e18zoh7r
+hand2 结果: {"handNo":2,"winners":[{"seat":1,"username":"vtnoxd213oq","amount":100,"handName":"皇家同花顺"},{"seat":2,"username":"vt7e18zoh7r","amount":100,"handName":"皇家同花顺"}],"myDelta":0,"balanceBefore":null,"balanceAfter":null,"refillNextHand":false,"nextHandAt":1796103121089}  board ["Ts","Js","Qs","Ks","As"]  座位 [{"u":"vtnoxd213oq","hole":["2h","3c"],"hand":"皇家同花顺","stack":1040},{"u":"vt7e18zoh7r","hole":["2c","3d"],"hand":"皇家同花顺","stack":960}]
+A 本手结果: 本手你 0，账号筹码余额 1,040 → 1,040
+hand2 后 /api/me A 1040  B 960
+hand3 小盲(强牌) vtnoxd213oq  大盲(弱牌,X) vt7e18zoh7r  筹码 ["vtnoxd213oq:1035","vt7e18zoh7r:950"]  X 余额 960
+X 操作栏: 弃牌 | 过牌 | 加注 | 全下 950  options {"canCheck":true,"callAmount":0,"minRaiseTo":20,"maxRaiseTo":960,"allInAmount":950}
+X 全下 200  X 桌上 0
+hand3 结果(X视角): {"handNo":3,"winners":[{"seat":1,"username":"vtnoxd213oq","amount":1920,"handName":"一对 A"}],"myDelta":-960,"balanceBefore":960,"balanceAfter":0,"refillNextHand":true,"nextHandAt":1796103127183}
+X 本手结果: 本手你 −960，账号筹码余额 960 → 0。下一手自动带入 1000，余额不另扣
+hand3 后 X 余额 0  对手余额 2000
+hand4 X 桌上筹码(补码后): 995  X 余额 0  X 是小盲? true  记录: [{"at":1796103127183,"handNo":3,"kind":"refill","seat":2,"username":"vt7e18zoh7r","amount":1000,"text":"vt7e18zoh7r 桌上筹码输光，自动带入 1000（余额不另扣）"}]
+hand4 X 全下 200 ""
+hand4 结果(X视角): {"handNo":4,"winners":[{"seat":1,"username":"vtnoxd213oq","amount":2000,"handName":"一对 A"}],"myDelta":-1000,"balanceBefore":0,"balanceAfter":-1000,"refillNextHand":true,"nextHandAt":1796103132983}
+hand4 后 X 余额 -1000  对手余额 3000
+手间离开是否弹确认: 0
+X 离开后 URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby  余额 -1000
+余额为负时入座弹窗: 入座 | 入座 2 号座，将带入 1000 筹码上桌。 | 你的账号筹码余额为 -1,000。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 | 取消 | 确认入座（带入 1000）
+再入座后 hand5: X 桌上 990 +本轮下注 10  X 余额 -1000

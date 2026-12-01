@@ -1,0 +1,23 @@
+# 和电脑对局：AC4 AC-020 AC9（和电脑计分）LF-008 LF-012（第 3 轮，/tmp/vt3/cpu.mjs）
+第 1 局：78ms 进入 /xiangqi/gIRcy3YLET；kind=computer status=playing 我=red 对手={"username":"电脑","isComputer":true,"score":null,"color":"black","ready":false,"connected":true,"disconnectDeadline":null}
+页头: 电 / 电脑 黑方 / 电脑 · 一个难度
+AC-020 页面“提和”按钮数=0 “认输”按钮数=1
+AC-020 另一玩家取房间列表，包含此局=false（列表共 0 个）
+AC-020 和电脑提和接口 -> 409 {"error":{"code":"NOT_ALLOWED_VS_COMPUTER","message":"和电脑对局不能提和","details":{}}}
+AC-018 和电脑对局中：开房 409 ALREADY_IN_ROOM；再开和电脑 409 ALREADY_IN_ROOM；加入他人房间 409 ALREADY_IN_ROOM 你正在「v3caxmig9gmy和电脑的对局」（中国象棋 · 和电脑）中，同一时间只能在一个房间
+我被将军时页面提示="被将军！轮到你走棋"
+第 1 局结束：result={"winner":"black","reason":"checkmate","scoreChanges":[{"username":"v3caxmig9gmy","before":0,"after":-10}]}；电脑走 20 步（翻开 3、吃子 13），我走 20 步
+结果面板: 失败 / 红方被将死 / 积分 0 → -10（−10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+/api/me score=-10；顶部栏=-10
+第 2 局：1542ms 进入 /xiangqi/gIRcy3YLET；kind=computer status=playing 我=black 对手={"username":"电脑","isComputer":true,"score":null,"color":"red","ready":false,"connected":true,"disconnectDeadline":null}
+第 2 局结束：result={"winner":"red","reason":"stalemate","scoreChanges":[{"username":"v3caxmig9gmy","before":-10,"after":-20}]}；电脑走 29 步（翻开 5、吃子 14），我走 29 步
+结果面板: 失败 / 黑方无子可走（困毙） / 积分 -10 → -20（−10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+/api/me score=-20；顶部栏=-20
+第 3 局：1525ms 进入 /xiangqi/gIRcy3YLET；kind=computer status=playing 我=black 对手={"username":"电脑","isComputer":true,"score":null,"color":"red","ready":false,"connected":true,"disconnectDeadline":null}
+第 3 局结束：result={"winner":"red","reason":"resign","scoreChanges":[{"username":"v3caxmig9gmy","before":-20,"after":-30}]}；电脑走 30 步（翻开 8、吃子 14），我走 30 步
+结果面板: 失败 / 黑方认输 / 积分 -20 → -30（−10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+/api/me score=-30；顶部栏=-30
+AC4 生成器与服务端合法走法对照：比较 80 次，不一致 0 次 []
+AC4 电脑共走 79 步（翻开 16、吃子 41），不在合法集合内的 0 步 []
+390 我的 hscroll {"scrollWidth":390,"clientWidth":390}
+cleanup done

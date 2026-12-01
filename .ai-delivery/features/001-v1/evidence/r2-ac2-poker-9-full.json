@@ -1,0 +1,27 @@
+{
+  "summaryAfter9": {
+    "id": "FttwE234S8",
+    "game": "poker",
+    "kind": "online",
+    "name": "vrnmjo7yogv的房间",
+    "host": {
+      "username": "vrnmjo7yogv",
+      "score": 0
+    },
+    "players": 9,
+    "capacity": 9,
+    "status": "full",
+    "joinable": false,
+    "createdAt": 1796114874419
+  },
+  "tenthJoin": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "该房间刚刚满员，无法加入",
+        "details": {}
+      }
+    }
+  }
+}

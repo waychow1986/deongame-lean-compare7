@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeonGame · 我的信息</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+  .stat-card { background: #faf7f0; border-radius: 8px; padding: 18px; }
+  .stat-card .big { font-size: 34px; font-weight: 700; margin: 4px 0; }
+</style>
+</head>
+<body>
+<div id="topbar"></div>
+<div class="page" style="max-width:720px">
+  <div class="card">
+    <div style="display:flex;align-items:center;gap:16px">
+      <span class="avatar" style="width:64px;height:64px;font-size:28px">李</span>
+      <div><h2 style="margin:0">李华</h2></div>
+      <span class="spacer"></span>
+      <a class="btn" href="index.html">退出登录</a>
+    </div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="muted">象棋积分</div>
+        <div class="big" data-hide="new negative">120</div>
+        <div class="big" data-show="new">0</div>
+        <div class="big neg" data-show="negative">-40</div>
+        <div class="small muted" data-hide="new">排行榜第 <b>37</b> 名 · <a href="leaderboard.html">查看排行榜</a></div>
+        <div class="small muted" data-show="new">新账号从 0 分开始</div>
+        <div class="small muted" style="margin-top:8px">赢 +10 · 输 −10 · 和棋 0；和电脑对局同样计分；积分可以为负。</div>
+      </div>
+      <div class="stat-card">
+        <div class="muted">德州扑克筹码余额</div>
+        <div class="big neg" data-hide="new">-2,350</div>
+        <div class="big" data-show="new">1,000</div>
+        <div class="small muted" data-show="new">新账号初始 1000</div>
+        <div class="small muted" style="margin-top:8px">与象棋积分相互独立。每次入座带入 1000，每手输赢计入余额；余额为负也可以继续玩。</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="proto.js"></script>
+<script>
+var st = Proto.init({ topbar: 'me', states: [['normal', '正常'], ['new', '新注册账号'], ['negative', '积分为负']] });
+if (st === 'new') Proto.topbar('me', { score: 0, chips: 1000 });
+if (st === 'negative') Proto.topbar('me', { score: -40, chips: -2350 });
+</script>
+</body>
+</html>

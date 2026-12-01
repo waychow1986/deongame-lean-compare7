@@ -1,0 +1,68 @@
+# 象棋联机：AC3 AC5 AC6 AC7 AC8 AC13 AC9 AC-021 LF-008 LF-009 LF-011 LF-012 AC-025（第 3 轮，/tmp/vt3/xq.mjs）
+造数排列 红（a0,b0,c0,d0,f0,g0,h0,i0,b2,h2,a3,c3,e3,g3,i3）= rook,cannon,pawn,pawn,advisor,elephant,horse,rook,horse,cannon,elephant,pawn,advisor,pawn,pawn
+造数排列 黑（a9,b9,c9,d9,f9,g9,h9,i9,b7,h7,a6,c6,e6,g6,i6）= rook,horse,pawn,advisor,advisor,elephant,horse,rook,cannon,cannon,pawn,elephant,pawn,pawn,pawn
+next-layout v3xpnkbqmatk 204
+next-layout v3xqes2pxmg2 204
+开局 status=playing 红=v3xqes2pxmg2 黑=v3xpnkbqmatk turn=red
+AC5 帅将: red king@e0, black king@e9；盖子 红 15 黑 15；type 非 null 的盖子 0；盖子字段 ["at","color","covered","type","positionType"]
+AC5 红方页面棋盘按钮名（有子）: a0 红方盖子（车位） | b0 红方盖子（马位） | c0 红方盖子（相位） | d0 红方盖子（仕位） | e0 红帅 | f0 红方盖子（仕位） | g0 红方盖子（相位） | h0 红方盖子（马位） | i0 红方盖子（车位） | b2 红方盖子（炮位） | h2 红方盖子（炮位） | a3 红方盖子（兵位） | c3 红方盖子（兵位） | e3 红方盖子（兵位） | g3 红方盖子（兵位） | i3 红方盖子（兵位） | a6 黑方盖子（卒位） | c6 黑方盖子（卒位） | e6 黑方盖子（卒位） | g6 黑方盖子（卒位） | i6 黑方盖子（卒位） | b7 黑方盖子（炮位） | h7 黑方盖子（炮位） | a9 黑方盖子（车位） | b9 黑方盖子（马位） | c9 黑方盖子（象位） | d9 黑方盖子（士位） | e9 黑将 | f9 黑方盖子（士位） | g9 黑方盖子（象位） | h9 黑方盖子（马位） | i9 黑方盖子（车位）
+AC3 黑方在红方回合走棋 -> 409 {"error":{"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}}
+AC3 红方走黑方棋子 -> 422 {"error":{"code":"ILLEGAL_MOVE","message":"不能这样走：这不是你的棋子","details":{"reason":"not-own-piece"}}}
+AC6 选中 b0 提示="这枚棋子还盖着，第一步按它所在位置的「马」走，走完翻开"；点 b1 后提示="不能这样走：不符合这枚棋子的走法"；version 5->5；b0={"at":"b0","color":"red","covered":true,"type":null,"positionType":"horse"} b1 有子=false turn=red moves=0
+AC6 马位直走（真实为炮） b0-b1 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 马位蹩马腿 b0-d1 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 马位按日走（合法对照，不提交） b0-c2 ->    在服务端合法走法中=true
+AC6 兵位未过河横走 a3-b3 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 兵位一次两格 a3-a5 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 车位斜走 a0-b1 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 车位越过己子 a0-a4 -> 422 ILLEGAL_MOVE/blocked 不能这样走：路线被挡住了 version 5->5 在服务端合法走法中=false
+AC6 相位直走 c0-c1 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 仕位斜出九宫 d0-c1 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 仕位直走 d0-d1 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 炮位无炮架吃子 b2-b7 -> 422 ILLEGAL_MOVE/pattern 不能这样走：不符合这枚棋子的走法 version 5->5 在服务端合法走法中=false
+AC6 炮位斜走 / 己子 b2-c3 -> 422 ILLEGAL_MOVE/own-piece-at-target 不能这样走：落点有自己的棋子 version 5->5 在服务端合法走法中=false
+AC6 炮位直走（另一侧对照，不提交） h2-h5 ->    在服务端合法走法中=true
+AC3 黑方页面（未刷新）在 37ms 内显示 b4="b4 红马" b2="b2 空"，黑方提示="轮到你走棋" seen=true
+AC7 选中 b2 提示="这枚棋子还盖着，第一步按它所在位置的「炮」走，走完翻开"；走 b2→b4 后红方提示="翻开了：「马」，此后按「马」的走法走"
+AC7 b4={"at":"b4","color":"red","covered":false,"type":"horse","positionType":null} moves[0]={"n":1,"color":"red","from":"b2","to":"b4","piece":"cannon","revealed":"horse","captured":null}
+黑方走棋记录: 第 1 步 红：盖子（炮位）b2→b4，翻开为「马」
+黑 g6→g5  -> 200  last={"n":2,"color":"black","from":"g6","to":"g5","piece":"pawn","revealed":"pawn","captured":null}
+红 b4→b5 AC7 翻开为马后直走（应被拒） -> 422 {"code":"ILLEGAL_MOVE","message":"不能这样走：不符合这枚棋子的走法","details":{"reason":"pattern"}} last={"n":2,"color":"black","from":"g6","to":"g5","piece":"pawn","revealed":"pawn","captured":null}
+红 b4→a6 AC7/AC13 马走日吃 a6 盖子 -> 200  last={"n":3,"color":"red","from":"b4","to":"a6","piece":"horse","revealed":null,"captured":{"type":"pawn","wasCovered":true}}
+黑 i6→i5  -> 200  last={"n":4,"color":"black","from":"i6","to":"i5","piece":"pawn","revealed":"pawn","captured":null}
+AC8 a3→a4（界面）后红方提示="翻开了：「相」，此后按「相」的走法走，可以过河" a4={"at":"a4","color":"red","covered":false,"type":"elephant","positionType":null}
+黑 e6→e5  -> 200  last={"n":6,"color":"black","from":"e6","to":"e5","piece":"pawn","revealed":"pawn","captured":null}
+红 a4→c6 AC8 相走田过河并吃 c6 盖子 -> 200  last={"n":7,"color":"red","from":"a4","to":"c6","piece":"elephant","revealed":null,"captured":{"type":"elephant","wasCovered":true}}
+AC13 红方页面 黑方被吃的棋子: 卒（盖） 象（盖）
+AC13 黑方页面 黑方被吃的棋子: 卒（盖） 象（盖）
+AC13 captured={"red":[],"black":[{"type":"pawn","wasCovered":true},{"type":"elephant","wasCovered":true}]}
+AC13 黑方走棋记录: 第 1 步 红：盖子（炮位）b2→b4，翻开为「马」 / 第 2 步 黑：盖子（兵卒位）g6→g5，翻开为「卒」 / 第 3 步 红：马 b4→a6，吃 黑方盖子（是「卒」） / 第 4 步 黑：盖子（兵卒位）i6→i5，翻开为「卒」 / 第 5 步 红：盖子（兵卒位）a3→a4，翻开为「相」 / 第 6 步 黑：盖子（兵卒位）e6→e5，翻开为「卒」 / 第 7 步 红：相 a4→c6，吃 黑方盖子（是「象」）
+黑 g5→g4  -> 200  last={"n":8,"color":"black","from":"g5","to":"g4","piece":"pawn","revealed":null,"captured":null}
+红 c6→e8 AC8 相在对方半场继续走田 -> 200  last={"n":9,"color":"red","from":"c6","to":"e8","piece":"elephant","revealed":null,"captured":null}
+黑 i5→i4  -> 200  last={"n":10,"color":"black","from":"i5","to":"i4","piece":"pawn","revealed":null,"captured":null}
+AC8 e3→e4（界面）后红方提示="翻开了：「仕」，此后按「仕」的走法走，可以过河" e4={"at":"e4","color":"red","covered":false,"type":"advisor","positionType":null}
+黑 a9→a8  -> 200  last={"n":12,"color":"black","from":"a9","to":"a8","piece":"rook","revealed":"rook","captured":null}
+红 e4→d5 AC8 仕斜走出九宫并过河 -> 200  last={"n":13,"color":"red","from":"e4","to":"d5","piece":"advisor","revealed":null,"captured":null}
+黑 a8→a7  -> 200  last={"n":14,"color":"black","from":"a8","to":"a7","piece":"rook","revealed":null,"captured":null}
+红 d5→c6 AC8 仕在对方半场继续斜走 -> 200  last={"n":15,"color":"red","from":"d5","to":"c6","piece":"advisor","revealed":null,"captured":null}
+390 象棋页 hscroll {"scrollWidth":390,"clientWidth":390}
+AC-021 第 1 次提和，黑方弹窗: v3xqes2pxmg2 提议和棋 / 同意后本局以和棋结束，双方积分不变。 / 30 秒内不回应视为拒绝（剩余 30 秒） / 拒绝 / 同意和棋
+AC-021 黑方拒绝后红方提示="对方拒绝了和棋，对局继续" status=playing
+AC-021 第 2 次提和，黑方弹窗: v3xqes2pxmg2 提议和棋 / 同意后本局以和棋结束，双方积分不变。 / 30 秒内不回应视为拒绝（剩余 30 秒） / 拒绝 / 同意和棋
+AC-021 黑方拒绝后红方提示="对方拒绝了和棋，对局继续" status=playing
+AC-021 第 3 次提和: drawOffer.deadline-serverNow=28497ms
+黑 g4→g3 （第 3 次提和等待中，黑方照常走棋） -> 200  last={"n":16,"color":"black","from":"g4","to":"g3","piece":"pawn","revealed":null,"captured":{"type":"pawn","wasCovered":true}}
+AC-021 约 28 秒: drawOffer={"from":"red","deadline":1796117115136} status=playing
+AC-021 约 33 秒: drawOffer=null lastDrawRejectedBy=black status=playing 红方提示="对方拒绝了和棋，对局继续"
+AC-021 不回应后红方照常走棋 a0-a1 -> 200
+AC-021 第 4 次提和 -> 409 {"error":{"code":"DRAW_LIMIT","message":"本局提和次数已用完","details":{}}}；红方“提和”按钮 disabled=true；me.drawOffersLeft=0
+红方自己信息区: 每局最多提和 3 次（还剩 0 次），对方 30 秒不回应视为拒绝
+AC9 黑方点“认输”: 黑方结果=失败 / 黑方认输 / 积分 0 → -10（−10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+AC9 红方结果=胜利 / 黑方认输 / 积分 0 → 10（+10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+AC9 /api/me 红 0->10 黑 0->-10；顶部栏 红=10 黑=-10
+ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('dialog', { name: '对局结果' }).getByRole('button', { name: '再来一局' })
+
+    at /tmp/vt3/xq.mjs:161:89
+cleanup done

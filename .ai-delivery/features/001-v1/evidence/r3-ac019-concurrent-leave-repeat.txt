@@ -1,0 +1,12 @@
+# 第 3 轮：对局结束后（认输结算）开房者与对手同时离开，重复 10 次（/tmp/vt3/leave2.mjs）
+#1 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=-10 B=10
+#2 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=10 B=-10
+#3 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=-10 B=10
+#4 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=10 B=-10
+#5 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=-10 B=10
+#6 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=10 B=-10
+#7 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=-10 B=10
+#8 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=10 B=-10
+#9 resign 409 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=-10 B=10
+#10 resign 204 leave 204/204 房间残留=无 A.currentRoom=null B.currentRoom=null 积分 A=10 B=-10
+残留房间数：0 / 10

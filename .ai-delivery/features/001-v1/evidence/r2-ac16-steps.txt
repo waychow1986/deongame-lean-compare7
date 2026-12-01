@@ -1,0 +1,10 @@
+sit B 200
+hand 1 stage preflop SB vrubidqeg1q BB vruadq19fya toAct 5
+SB call 200
+BB to act, canCheck(BB view)= true actDeadline-serverNow 29996
+BB page timer: ⏱ 25 秒
+after 30404 ms: stage flop BB lastAction {"type":"check","amount":0,"auto":true} log0 join:vruadq19fya 入座 1 号座，带入 1000 | join:vrubidqeg1q 入座 5 号座，带入 1000 | stage:第 1 手开始，庄家 5 号座
+hand 2 both pages closed; connected: vruadq19fya=false,vrubidqeg1q=false SB vruadq19fya toAct 1 SB options(canCheck)= false
+after 29853 ms: hand 2 stage between-hands log join:vruadq19fya 入座 1 号座，带入 1000 | join:vrubidqeg1q 入座 5 号座，带入 1000 | stage:第 1 手开始，庄家 5 号座 | blind:vrubidqeg1q 下小盲 5
+next hand started: 3 preflop after 5045 ms more
+log list text: vruadq19fya 下大盲 10 vrubidqeg1q 下小盲 5 第 3 手开始，庄家 5 号座 vrubidqeg1q 赢得底池 15（其他人都已弃牌） 系统自动：vruadq19fya 超时，自动弃牌 vrubidqeg1q 下大盲 10 vruadq19fya 下小盲 5 第 2 手开始，庄家 1 号座 vruadq19fya 以「两对 A、K」赢得 20 摊牌 vrubidqeg1q 过牌 vruadq19fya 过牌 河牌：黑桃K vrubidqeg1q 过牌 vruadq19fya 过牌 转牌：梅花5 vrubidqeg1q 过牌 vruadq19fya 过牌 系统自动：vruadq19fya 超时，自动过牌 翻牌：红桃6 红桃A 红桃K vrubidqeg1q 跟注 5 vruadq19fya 下大盲 10 vrubidqeg1q 下小盲 5 第 1 手开始，庄家 5 号座 vrubidqeg1q 入座 5 号座，带入 1000 vruadq19fya 入座 1 号座，带入 1000

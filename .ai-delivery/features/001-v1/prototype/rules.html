@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeonGame 原型 · 补充规则清单</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  td.id { font-weight: 700; color: #7a5a00; white-space: nowrap; vertical-align: top; }
+  td { vertical-align: top; }
+  .alt { color: #888; font-size: 12px; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="page" style="max-width:1000px">
+  <h2 style="margin:0 0 4px">原型里出现、意图没有写的规则（第 2 轮）</h2>
+  <p class="muted">以下规则在原型中按推荐做法画出，并在画面上用 <span class="tbd" title="示例">Rn</span> 标出。产品负责人已在第 1 轮后回复「全部按推荐」，<b>15 条均已定</b>，按「推荐做法」一列执行。完整记录见 ROUNDS.md。</p>
+  <div class="card" style="padding:0">
+  <table class="list">
+    <tr><th>编号</th><th>规则（已定：按推荐）</th><th>未采用的备选</th><th>出现在</th></tr>
+    <tr><td class="id">R1</td><td>用户名 2～16 位（中英文、数字、下划线），密码 6～20 位</td><td class="alt">不限制格式，只要求非空；或用户名仅限英文数字</td><td><a href="index.html?state=register">注册</a></td></tr>
+    <tr><td class="id">R2</td><td>注册成功后自动登录，直接进入大厅</td><td class="alt">注册成功后回到登录页，手动登录</td><td><a href="index.html?state=register">注册</a></td></tr>
+    <tr><td class="id">R3</td><td>一名玩家同一时间只能在一个房间（含人机对局）</td><td class="alt">允许同时在多个房间</td><td><a href="lobby.html?state=in-room">大厅</a></td></tr>
+    <tr><td class="id">R4</td><td>房间名自动生成「某某的房间」，不需填写；列表按创建时间从新到旧；满员或对局中的房间仍列出但灰显、不能加入</td><td class="alt">开房时自填房间名；列表只显示可加入的房间</td><td><a href="lobby.html">大厅</a></td></tr>
+    <tr><td class="id">R5</td><td>象棋房间在等待对手时，开房者离开即解散；德州房间所有人离开后关闭</td><td class="alt">开房者离开后房间保留一段时间</td><td><a href="xiangqi.html?state=waiting">象棋等待</a></td></tr>
+    <tr><td class="id">R6</td><td>象棋两人到齐后，双方都点「准备」才开局</td><td class="alt">第二人加入即自动开局</td><td><a href="xiangqi.html?state=ready">象棋准备</a></td></tr>
+    <tr><td class="id">R7</td><td>和电脑对局从大厅直接开始，不建房间、不出现在房间列表</td><td class="alt">先开房间，再在房间里选择「和电脑下」</td><td><a href="lobby.html">大厅</a></td></tr>
+    <tr><td class="id">R8</td><td>象棋对局中主动离开房间视为认输（先弹窗确认），判负 −10</td><td class="alt">离开按掉线处理，60 秒内可回来</td><td><a href="xiangqi.html?state=playing">象棋对局</a></td></tr>
+    <tr><td class="id">R9</td><td>提和：每方每局最多 3 次；对方 30 秒内不回应视为拒绝</td><td class="alt">次数不限；或被拒后须走满若干步才能再提</td><td><a href="xiangqi.html?state=draw-offer">对方提和</a></td></tr>
+    <tr><td class="id">R10</td><td>德州盲注固定为 小盲 5 / 大盲 10（带入 1000 = 100 个大盲）</td><td class="alt">小盲 10 / 大盲 20</td><td><a href="poker.html?state=preflop">德州</a></td></tr>
+    <tr><td class="id">R11</td><td>德州至少 2 人入座自动开始；每手结束 5 秒后开始下一手；中途入座从下一手开始参与，不需补盲注</td><td class="alt">由房主点「开始」；中途入座需补大盲</td><td><a href="poker.html?state=seat">德州入座</a></td></tr>
+    <tr><td class="id">R12</td><td>德州一手进行中离座，视为本手弃牌，已下注筹码计入本手输赢</td><td class="alt">离座按掉线处理（自动过牌/弃牌到本手结束）</td><td><a href="poker.html?state=preflop">德州离开</a></td></tr>
+    <tr><td class="id">R13</td><td>桌上筹码输光、下一手自动补到 1000 时，账号余额不另扣（余额只按每手输赢变化，避免重复扣）</td><td class="alt">每次带入都从余额扣 1000，离桌时把桌上剩余筹码退回余额（结果数值相同，但余额在桌上时会显示为扣除后的数）</td><td><a href="poker.html?state=busted">输光补码</a></td></tr>
+    <tr><td class="id">R14</td><td>排行榜显示前 100 名，「我的名次」固定在底部；积分相同名次并列</td><td class="alt">显示全部玩家；同分按先达到者在前</td><td><a href="leaderboard.html">排行榜</a></td></tr>
+    <tr><td class="id">R15</td><td>和电脑对局不提供「提和」（可以认输）</td><td class="alt">可以提和，电脑按局面决定是否同意</td><td><a href="xiangqi.html?state=ai">人机对局</a></td></tr>
+  </table>
+  </div>
+</div>
+<script src="proto.js"></script>
+<script>Proto.init({ states: [] });</script>
+</body>
+</html>

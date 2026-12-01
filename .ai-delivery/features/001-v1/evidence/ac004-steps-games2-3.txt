@@ -1,0 +1,6 @@
+再来一局 第 2 局 status playing 我执 red URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/0flN16wGWZ
+第 2 局结束于 status ended 步数 26 result {"winner":"black","reason":"checkmate","scoreChanges":[{"username":"vtnns5s3mnn","before":-10,"after":-20}]}
+再来一局 第 3 局 status playing 我执 black URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/0flN16wGWZ
+第 3 局结束于 status playing 步数 41 result null
+电脑走棋共 33 步，全部合法: true  翻开次数 11  吃子次数 8  生成器不一致 0
+/api/me score: -30

@@ -1,0 +1,16 @@
+hand 1 X is BB balances {"X":1000,"Y":1000}
+deck h2 204
+after hand1 balances {"X":990,"Y":1010}
+H2 hand 2 X stack+bet 990 X balance 990 refill log: 
+H2 result [{"kind":"main","amount":1980,"winners":[{"seat":1,"username":"vryikh7ze30","amount":1980,"handName":"三条 A"}]}] X myDelta -990 refillNextHand true balances before {"X":990,"Y":1010} after {"X":0,"Y":2000}
+H2 X 本手结果: 本手你 −990，账号筹码余额 990 → 0。下一手自动带入 1000，余额不另扣
+H3 hand 3 X stack+bet 1000 X balance 0 refill log: vrxxexkub1a 桌上筹码输光，自动带入 1000（余额不另扣）
+H3 result [{"kind":"main","amount":2000,"winners":[{"seat":1,"username":"vryikh7ze30","amount":2000,"handName":"三条 A"}]}] X myDelta -1000 refillNextHand true balances before {"X":0,"Y":2000} after {"X":-1000,"Y":3000}
+H3 X 本手结果: 本手你 −1,000，账号筹码余额 0 → -1,000。下一手自动带入 1000，余额不另扣
+H4 X stack+bet 1000 X balance -1000 log refill entries: #2 vrxxexkub1a 桌上筹码输光，自动带入 1000（余额不另扣） | #3 vrxxexkub1a 桌上筹码输光，自动带入 1000（余额不另扣）
+leave dialog: 离开牌桌？ 你在本手中还没有弃牌。离开将视为本手弃牌，已下注的筹码计入本手输赢（结算到账号余额）。 留下 弃牌并离开
+X left; balance -1005 url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby
+sit dialog: 入座 入座 6 号座，将带入 1000 筹码上桌。 你的账号筹码余额为 -1,005。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 取消 确认入座（带入 1000）
+X seated {"seat":6,"stack":1000,"bet":0,"status":"waiting"} X balance -1005
+after re-sit hand: X myDelta 1000 balance -5
+X me page: v vrxxexkub1a 退出登录 象棋积分 0 排行榜第 17 名 · 查看排行榜 赢 +10 · 输 −10 · 和棋 0；和电脑对局同样计分；积分可以为负。 德州扑克筹码余额 -5 与象棋积分相互独立。每次入座带入 1000，每手输赢计入余额；余额为负也可以继续玩。

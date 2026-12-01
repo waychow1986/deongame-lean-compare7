@@ -1,0 +1,100 @@
+{
+  "ac018": {
+    "openAgain": {
+      "status": 409,
+      "data": {
+        "error": {
+          "code": "ALREADY_IN_ROOM",
+          "message": "你正在「v3lphn3uxfm6的房间」（中国象棋 · 盲棋）中，同一时间只能在一个房间",
+          "details": {
+            "currentRoom": {
+              "id": "mCVNy5CwIo",
+              "game": "xiangqi",
+              "kind": "online",
+              "name": "v3lphn3uxfm6的房间"
+            }
+          }
+        }
+      }
+    },
+    "computer": {
+      "status": 409,
+      "data": {
+        "error": {
+          "code": "ALREADY_IN_ROOM",
+          "message": "你正在「v3lphn3uxfm6的房间」（中国象棋 · 盲棋）中，同一时间只能在一个房间",
+          "details": {
+            "currentRoom": {
+              "id": "mCVNy5CwIo",
+              "game": "xiangqi",
+              "kind": "online",
+              "name": "v3lphn3uxfm6的房间"
+            }
+          }
+        }
+      }
+    }
+  },
+  "cJoinFull": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "该房间刚刚满员，无法加入",
+        "details": {}
+      }
+    }
+  },
+  "order": [
+    [
+      "v3ldpu4za98f的房间",
+      "ready",
+      1796116862183
+    ],
+    [
+      "v3lphn3uxfm6的房间",
+      "playing",
+      1796116850764
+    ]
+  ],
+  "poker8": {
+    "id": "QGmXw8mLLn",
+    "game": "poker",
+    "kind": "online",
+    "name": "v3n0279brwnt的房间",
+    "host": {
+      "username": "v3n0279brwnt",
+      "score": 0
+    },
+    "players": 8,
+    "capacity": 9,
+    "status": "poker-playing",
+    "joinable": true,
+    "createdAt": 1796116875591
+  },
+  "poker9": {
+    "id": "QGmXw8mLLn",
+    "game": "poker",
+    "kind": "online",
+    "name": "v3n0279brwnt的房间",
+    "host": {
+      "username": "v3n0279brwnt",
+      "score": 0
+    },
+    "players": 9,
+    "capacity": 9,
+    "status": "full",
+    "joinable": false,
+    "createdAt": 1796116875591
+  },
+  "poker10join": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "该房间刚刚满员，无法加入",
+        "details": {}
+      }
+    }
+  }
+}

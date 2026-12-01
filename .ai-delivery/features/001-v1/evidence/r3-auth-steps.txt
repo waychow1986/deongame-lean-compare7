@@ -1,0 +1,58 @@
+# AC1 / AC-017 / LF-001 / LF-002 / LF-003 / LF-018（新账号）第 3 轮，脚本 /tmp/vt3/auth.mjs
+未登录访问 /lobby -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login
+1440 hscroll {"scrollWidth":1440,"clientWidth":1440}
+注册 v3a4ayzmtrg3 -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby; 顶部栏 象棋积分=0 德州筹码余额=1,000
+我的信息页（新账号）: v / v3a4ayzmtrg3 / 退出登录 / 象棋积分 / 0 / 排行榜第 3 名 · 查看排行榜 / 赢 +10 · 输 −10 · 和棋 0；和电脑对局同样计分；积分可以为负。 / 德州扑克筹码余额 / 1,000 / 与象棋积分相互独立。每次入座带入 1000，每手输赢计入余额；余额为负也可以继续玩。
+退出登录 -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login
+退出后再访问 /lobby -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login
+错误密码 -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login alert=["用户名或密码错误"]
+不存在的用户 -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login alert=["用户名或密码错误"]
+重复用户名 -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login 用户名输入框关联说明="该用户名已被注册"
+用重复注册时填的新密码登录 -> 401
+正确密码登录 -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby
+390 登录页 hscroll {"scrollWidth":390,"clientWidth":390}
+password input types: ["text","password","password"]
+API: login ok 200, wrong 401 {"error":{"code":"INVALID_CREDENTIALS","message":"用户名或密码错误","details":{}}}, nouser 401, dup 409 {"error":{"code":"USERNAME_TAKEN","message":"该用户名已被注册","details":{"fields":{"username":"该用户名已被注册"}}}}, unauth me 401
+AC-017 用户名 1 字符 "x" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 用户名 2 字符 "vi" -> 201   之后登录 200
+AC-017 用户名 16 字符 "v32aidn7kgn0d4dh" -> 201   之后登录 200
+AC-017 用户名 17 字符 "v3rvrzi880xoohbox" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 中文用户名 "测试fy9c" -> 201   之后登录 200
+AC-017 16 个汉字 "测测测测测测测测测测测测测测测试" -> 201   之后登录 200
+AC-017 17 个汉字 "测测测测测测测测测测测测测测测测测" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 下划线 "v3_fbrbgc" -> 201   之后登录 200
+AC-017 连字符 "v3-7457qv" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 空格 "v3 8payui" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 emoji "v3😀p9xce9" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 全角字母 "v3ａｂlx5fcm" -> 400 VALIDATION_FAILED {"username":"用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"} 之后登录 401
+AC-017 密码 5 位 "v3p59l4oxm" -> 400 VALIDATION_FAILED {"password":"密码需为 6～20 位"} 之后登录 401
+AC-017 密码 6 位 "v3p647hwk0" -> 201   之后登录 200
+AC-017 密码 20 位 "v3p20ix7aeb" -> 201   之后登录 200
+AC-017 密码 21 位 "v3p21m2hi5o" -> 400 VALIDATION_FAILED {"password":"密码需为 6～20 位"} 之后登录 401
+AC-017 确认密码不一致 "v3cf0lkdxr" -> 400 VALIDATION_FAILED {"confirmPassword":"两次输入的密码不一致"} 之后登录 401
+AC-017 大小写 原 "v3Casedq6bd0" -> 201   之后登录 200
+AC-017 大小写 只差大小写（A-01） "v3casedq6bd0" -> 201   之后登录 200
+AC-017 界面一次提交三项不合法 -> url https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/login 各输入项说明 [["username","用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"],["password","密码需为 6～20 位"],["confirm","两次输入的密码不一致"]]
+LF-003 顶部栏 links ["大厅","排行榜","我的","全部 ›"]
+390 /me hscroll {"scrollWidth":390,"clientWidth":390}
+390 header buttons ["v\n▾","我的信息","积分排行榜","退出登录"]
+ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('header button').nth(3)
+    - locator resolved to <button class="item" role="menuitem">退出登录</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+    at /tmp/vt3/auth.mjs:154:50
+cleanup done

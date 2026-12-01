@@ -1,0 +1,288 @@
+{
+  "lastResult": {
+    "handNo": 4,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "vrCevj2wh03ag0dg",
+        "amount": 10,
+        "handName": "葫芦 7 带 A"
+      },
+      {
+        "seat": 4,
+        "username": "vrD3b8uyz2ejetf4",
+        "amount": 2985,
+        "handName": "四条 A"
+      },
+      {
+        "seat": 7,
+        "username": "vrE8vv67c0dnve70",
+        "amount": 5,
+        "handName": "两对 A、7"
+      }
+    ],
+    "pots": [
+      {
+        "kind": "main",
+        "amount": 2985,
+        "winners": [
+          {
+            "seat": 4,
+            "username": "vrD3b8uyz2ejetf4",
+            "amount": 2985,
+            "handName": "四条 A"
+          }
+        ]
+      },
+      {
+        "kind": "side",
+        "amount": 10,
+        "winners": [
+          {
+            "seat": 1,
+            "username": "vrCevj2wh03ag0dg",
+            "amount": 10,
+            "handName": "葫芦 7 带 A"
+          }
+        ]
+      },
+      {
+        "kind": "refund",
+        "amount": 5,
+        "winners": [
+          {
+            "seat": 7,
+            "username": "vrE8vv67c0dnve70",
+            "amount": 5,
+            "handName": "两对 A、7"
+          }
+        ]
+      }
+    ],
+    "myDelta": -990,
+    "balanceBefore": 1000,
+    "balanceAfter": 10,
+    "refillNextHand": false,
+    "nextHandAt": 1796114745761
+  },
+  "pots": [
+    {
+      "amount": 2985,
+      "eligibleSeats": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "amount": 10,
+      "eligibleSeats": [
+        1,
+        7
+      ]
+    },
+    {
+      "amount": 5,
+      "eligibleSeats": [
+        7
+      ]
+    }
+  ],
+  "balancesBefore": {
+    "vrCevj2wh03ag0dg": 1000,
+    "vrD3b8uyz2ejetf4": 995,
+    "vrE8vv67c0dnve70": 1005
+  },
+  "balancesAfter": {
+    "vrCevj2wh03ag0dg": 10,
+    "vrD3b8uyz2ejetf4": 2985,
+    "vrE8vv67c0dnve70": 5
+  },
+  "ui": {
+    "vrCevj2wh03ag0dg": {
+      "tableResult": "2,985：vrD3b8uyz2ejetf4 以「四条 A」赢得；边池1 10：vrCevj2wh03ag0dg 以「葫芦 7 带 A」赢得；退回 vrE8vv67c0dnve70 未被跟注的 5 ",
+      "hasPingfen": false,
+      "myResult": "本手你 −990，账号筹码余额 1,000 → 10",
+      "winnerSeatsHighlighted": [
+        {
+          "seat": "座位 1",
+          "cls": "seat   win mine",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 2",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 3",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 4",
+          "cls": "seat   win ",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 5",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 6",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 7",
+          "cls": "seat    ",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 8",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 9",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        }
+      ]
+    },
+    "vrD3b8uyz2ejetf4": {
+      "tableResult": "2,985：vrD3b8uyz2ejetf4 以「四条 A」赢得；边池1 10：vrCevj2wh03ag0dg 以「葫芦 7 带 A」赢得；退回 vrE8vv67c0dnve70 未被跟注的 5 ",
+      "hasPingfen": false,
+      "myResult": "本手你 +1,990，账号筹码余额 995 → 2,985",
+      "winnerSeatsHighlighted": [
+        {
+          "seat": "座位 1",
+          "cls": "seat   win ",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 2",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 3",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 4",
+          "cls": "seat   win mine",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 5",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 6",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 7",
+          "cls": "seat    ",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 8",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 9",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        }
+      ]
+    },
+    "vrE8vv67c0dnve70": {
+      "tableResult": "2,985：vrD3b8uyz2ejetf4 以「四条 A」赢得；边池1 10：vrCevj2wh03ag0dg 以「葫芦 7 带 A」赢得；退回 vrE8vv67c0dnve70 未被跟注的 5 ",
+      "hasPingfen": false,
+      "myResult": "本手你 −1,000，账号筹码余额 1,005 → 5",
+      "winnerSeatsHighlighted": [
+        {
+          "seat": "座位 1",
+          "cls": "seat   win ",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 2",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 3",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 4",
+          "cls": "seat   win ",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 5",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 6",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 7",
+          "cls": "seat    mine",
+          "border": "rgb(255, 255, 255)"
+        },
+        {
+          "seat": "座位 8",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        },
+        {
+          "seat": "座位 9",
+          "cls": "seat",
+          "border": "rgb(76, 107, 93)"
+        }
+      ]
+    }
+  },
+  "seats": [
+    {
+      "seat": 1,
+      "u": "vrCevj2wh03ag0dg",
+      "hole": [
+        "7h",
+        "Kc"
+      ],
+      "hand": "葫芦 7 带 A"
+    },
+    {
+      "seat": 4,
+      "u": "vrD3b8uyz2ejetf4",
+      "hole": [
+        "As",
+        "Ad"
+      ],
+      "hand": "四条 A"
+    },
+    {
+      "seat": 7,
+      "u": "vrE8vv67c0dnve70",
+      "hole": [
+        "Kd",
+        "Qd"
+      ],
+      "hand": "两对 A、7"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "handNo": 3,
+  "stage": "preflop",
+  "seats": [
+    {
+      "seat": 1,
+      "username": "vruadq19fya",
+      "stack": 995,
+      "connected": false,
+      "lastAction": {
+        "type": "blind",
+        "amount": 10,
+        "auto": false
+      }
+    },
+    {
+      "seat": 2,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    },
+    {
+      "seat": 3,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    },
+    {
+      "seat": 4,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    },
+    {
+      "seat": 5,
+      "username": "vrubidqeg1q",
+      "stack": 990,
+      "connected": false,
+      "lastAction": {
+        "type": "blind",
+        "amount": 5,
+        "auto": false
+      }
+    },
+    {
+      "seat": 6,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    },
+    {
+      "seat": 7,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    },
+    {
+      "seat": 8,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    },
+    {
+      "seat": 9,
+      "username": null,
+      "stack": 0,
+      "connected": false,
+      "lastAction": null
+    }
+  ],
+  "log": [
+    {
+      "at": 1796114567064,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 1,
+      "username": "vruadq19fya",
+      "amount": 1000,
+      "text": "vruadq19fya 入座 1 号座，带入 1000"
+    },
+    {
+      "at": 1796114568070,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 5,
+      "username": "vrubidqeg1q",
+      "amount": 1000,
+      "text": "vrubidqeg1q 入座 5 号座，带入 1000"
+    },
+    {
+      "at": 1796114568070,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 1 手开始，庄家 5 号座"
+    },
+    {
+      "at": 1796114568070,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 5,
+      "username": "vrubidqeg1q",
+      "amount": 5,
+      "text": "vrubidqeg1q 下小盲 5"
+    },
+    {
+      "at": 1796114568070,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 1,
+      "username": "vruadq19fya",
+      "amount": 10,
+      "text": "vruadq19fya 下大盲 10"
+    },
+    {
+      "at": 1796114569079,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 5,
+      "username": "vrubidqeg1q",
+      "amount": 5,
+      "text": "vrubidqeg1q 跟注 5"
+    },
+    {
+      "at": 1796114599080,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "翻牌：红桃6 红桃A 红桃K"
+    },
+    {
+      "at": 1796114599080,
+      "handNo": 1,
+      "kind": "auto-check",
+      "seat": 1,
+      "username": "vruadq19fya",
+      "amount": null,
+      "text": "系统自动：vruadq19fya 超时，自动过牌"
+    },
+    {
+      "at": 1796114600400,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "vruadq19fya",
+      "amount": 0,
+      "text": "vruadq19fya 过牌"
+    },
+    {
+      "at": 1796114600609,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 5,
+      "username": "vrubidqeg1q",
+      "amount": 0,
+      "text": "vrubidqeg1q 过牌"
+    },
+    {
+      "at": 1796114600609,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "转牌：梅花5"
+    },
+    {
+      "at": 1796114600818,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "vruadq19fya",
+      "amount": 0,
+      "text": "vruadq19fya 过牌"
+    },
+    {
+      "at": 1796114601027,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 5,
+      "username": "vrubidqeg1q",
+      "amount": 0,
+      "text": "vrubidqeg1q 过牌"
+    },
+    {
+      "at": 1796114601027,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "河牌：黑桃K"
+    },
+    {
+      "at": 1796114601237,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "vruadq19fya",
+      "amount": 0,
+      "text": "vruadq19fya 过牌"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "from": "b0",
+    "to": "b1",
+    "case": "马位按车直走",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "b0",
+    "to": "d1",
+    "case": "马位 蹩马腿（c0 有子）",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "b2",
+    "to": "c4",
+    "case": "炮位斜走",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "b2",
+    "to": "b7",
+    "case": "炮位无炮架吃子",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "a3",
+    "to": "b3",
+    "case": "兵位未过河横走",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "a3",
+    "to": "a5",
+    "case": "兵位一次走两格",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "a0",
+    "to": "b1",
+    "case": "车位斜走",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "a0",
+    "to": "a4",
+    "case": "车位越过己方棋子",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "blocked",
+    "message": "不能这样走：路线被挡住了"
+  },
+  {
+    "from": "c0",
+    "to": "c1",
+    "case": "相位直走",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "c0",
+    "to": "e2",
+    "case": "相位走田（合法，不执行，仅对照）",
+    "inLegalMoves": true
+  },
+  {
+    "from": "d0",
+    "to": "c1",
+    "case": "仕位第一步斜出九宫",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "d0",
+    "to": "d1",
+    "case": "仕位直走",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  {
+    "from": "e0",
+    "to": "d0",
+    "case": "帅走到己方棋子上",
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "own-piece-at-target",
+    "message": "不能这样走：落点有自己的棋子"
+  },
+  {
+    "after": "all rejected",
+    "version": "5→5",
+    "turn": "red",
+    "moves": 0,
+    "boardUnchanged": true
+  }
+]

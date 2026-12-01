@@ -1,0 +1,16 @@
+点“和电脑下一局”到进入对局页用时 65 ms, URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/0flN16wGWZ
+kind computer status playing 我执 red 玩家: vtnns5s3mnn:red,电脑(电脑):black
+页面有“提和”按钮: 0  有“认输”按钮: 1
+他人房间列表含此局: false  列表房间数 4
+提和接口: 409 {"error":{"code":"NOT_ALLOWED_VS_COMPUTER","message":"和电脑对局不能提和","details":{}}}
+电脑第 2 步 b7→b0 cannon 翻开horse 合法: true
+电脑第 4 步 b0→c2 horse  合法: true
+电脑第 6 步 c2→e3 horse  合法: true
+电脑第 8 步 e3→c2 horse  合法: true
+电脑第 10 步 c2→d0 horse  合法: true
+电脑第 12 步 d0→f1 horse  合法: true
+电脑第 14 步 f1→g3 horse  合法: true
+电脑走棋数 7  全部合法: true  生成器与服务端不一致次数 0
+认输弹窗: 失败 |  | 红方认输 |  | 积分 0 → -10（−10） |  | 排行榜名次已同步更新 |  | 返回大厅 | 查看棋盘 | 再来一局
+结果弹窗: 失败 |  | 红方认输 |  | 积分 0 → -10（−10） |  | 排行榜名次已同步更新 |  | 返回大厅 | 查看棋盘 | 再来一局
+/api/me score: -10

@@ -1,0 +1,26 @@
+{
+  "1440-normal": {
+    "text": "43 李华（我） 120",
+    "top": 908,
+    "bottom": 955,
+    "viewportH": 900
+  },
+  "1440-after-game": {
+    "text": "43 李华（我） ↑2 130",
+    "top": 966,
+    "bottom": 1012,
+    "viewportH": 900
+  },
+  "390-normal": {
+    "text": "43 李华（我） 120",
+    "top": 1001,
+    "bottom": 1048,
+    "viewportH": 844
+  },
+  "390-after-game": {
+    "text": "43 李华（我） ↑2 130",
+    "top": 1078,
+    "bottom": 1125,
+    "viewportH": 844
+  }
+}

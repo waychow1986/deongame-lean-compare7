@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "stepId": "coding-plan",
+  "result": "done",
+  "summary": "写出 DeonGame V1 编码计划：单服务（Node 22 + TypeScript，Fastify + WebSocket，React 前端，房间在内存中、单实例）+ PostgreSQL 容器依赖 game-db；接口契约与数据模型写到字段级，盲棋规则 / 电脑 / 德州引擎机制、无障碍名称、测试环境造数入口（令牌摘要方式）、测试身份 E2E_HOOKS_TOKEN、AC1～AC16 与 AC-017～AC-025 到单元 / 集成 / 端到端用例的对应、风险与待验证假设；同时写出依赖声明、已用临时 PostgreSQL 实测通过的探测脚本、部署声明与开发者命令；建议单一交付按里程碑实现（附可选的两段拆分）。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/plan.md",
+    ".ai-delivery/features/001-v1/runtime/deployment.json",
+    "docs/dependencies.json",
+    "docs/deployment.json",
+    "deploy/probes/game-db.sh",
+    ".ai-delivery/features/001-v1/.state/results/NR-DLV-20261201-A938F589D9ED-0011.json"
+  ]
+}

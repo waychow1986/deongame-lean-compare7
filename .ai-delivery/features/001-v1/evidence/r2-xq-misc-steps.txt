@@ -1,0 +1,11 @@
+# 控制台输出（/tmp/vt2/xq_misc.mjs；第 5 局开始前“再来一局”定位失败而中止，第 5 局见 r2-xq-misc-steps-part2.txt）
+game 1: opening covered pieces with non-null type = 0; reveals at a/c/g/i pawn positions: red cannon,advisor,pawn,advisor | black cannon,elephant,cannon,pawn
+game 2: opening covered pieces with non-null type = 0; reveals at a/c/g/i pawn positions: red rook,advisor,horse,elephant | black elephant,pawn,pawn,rook
+game 3: opening covered pieces with non-null type = 0; reveals at a/c/g/i pawn positions: red advisor,elephant,pawn,elephant | black cannon,pawn,horse,pawn
+distinct sequences: 3 of 3
+scores after 3 resign games {"G":-10,"H":10}
+game 4 status playing
+H sees draw dialog: vrgrwww3qyj 提议和棋 同意后本局以和棋结束，双方积分不变。 30 秒内不回应视为拒绝（剩余 30 秒） 拒绝 同意和棋
+game 4 result {"winner":null,"reason":"draw-agreed","scoreChanges":[{"username":"vrhithilqyr","before":10,"after":10},{"username":"vrgrwww3qyj","before":-10,"after":-10}]}
+G result dialog: 和棋 双方同意和棋 积分 -10 → -10（不变） 排行榜名次已同步更新 返回大厅 查看棋盘 再来一局
+draw: scores before {"G":-10,"H":10} after {"G":-10,"H":10}

@@ -1,0 +1,65 @@
+[
+  {
+    "seat": "入座 2 号座",
+    "center": [
+      102,
+      555
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  },
+  {
+    "seat": "入座 4 号座",
+    "center": [
+      88,
+      260
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  },
+  {
+    "seat": "入座 5 号座",
+    "center": [
+      159,
+      226
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  },
+  {
+    "seat": "入座 6 号座",
+    "center": [
+      231,
+      226
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  },
+  {
+    "seat": "入座 7 号座",
+    "center": [
+      302,
+      260
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  },
+  {
+    "seat": "入座 8 号座",
+    "center": [
+      342,
+      415
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  },
+  {
+    "seat": "入座 9 号座",
+    "center": [
+      288,
+      555
+    ],
+    "clickableAtCenter": true,
+    "inViewportX": true
+  }
+]

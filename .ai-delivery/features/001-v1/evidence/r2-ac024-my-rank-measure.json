@@ -1,0 +1,494 @@
+{
+  "W-1440x900": {
+    "open": {
+      "vw": 1440,
+      "vh": 900,
+      "docScrollW": 1440,
+      "docScrollH": 900,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 823,
+        "bottom": 871,
+        "left": 335,
+        "right": 1105,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 440,
+        "scrollH": 4635,
+        "scrollTop": 0,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listMid": {
+      "vw": 1440,
+      "vh": 900,
+      "docScrollW": 1440,
+      "docScrollH": 900,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 823,
+        "bottom": 871,
+        "left": 335,
+        "right": 1105,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 440,
+        "scrollH": 4635,
+        "scrollTop": 2318,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listEnd": {
+      "vw": 1440,
+      "vh": 900,
+      "docScrollW": 1440,
+      "docScrollH": 900,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 823,
+        "bottom": 871,
+        "left": 335,
+        "right": 1105,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 440,
+        "scrollH": 4635,
+        "scrollTop": 4195,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    }
+  },
+  "W-1366x768": {
+    "open": {
+      "vw": 1366,
+      "vh": 768,
+      "docScrollW": 1366,
+      "docScrollH": 768,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 691,
+        "bottom": 739,
+        "left": 298,
+        "right": 1068,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 308,
+        "scrollH": 4635,
+        "scrollTop": 0,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listMid": {
+      "vw": 1366,
+      "vh": 768,
+      "docScrollW": 1366,
+      "docScrollH": 768,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 691,
+        "bottom": 739,
+        "left": 298,
+        "right": 1068,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 308,
+        "scrollH": 4635,
+        "scrollTop": 2318,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listEnd": {
+      "vw": 1366,
+      "vh": 768,
+      "docScrollW": 1366,
+      "docScrollH": 768,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 691,
+        "bottom": 739,
+        "left": 298,
+        "right": 1068,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 308,
+        "scrollH": 4635,
+        "scrollTop": 4327,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    }
+  },
+  "W-390x844": {
+    "open": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 788,
+        "bottom": 828,
+        "left": 13,
+        "right": 377,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 0,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listMid": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 788,
+        "bottom": 828,
+        "left": 13,
+        "right": 377,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 1918,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listEnd": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 788,
+        "bottom": 828,
+        "left": 13,
+        "right": 377,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 3451,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "windowBottom": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 1,
+      "myRank": {
+        "top": 787,
+        "bottom": 827,
+        "left": 13,
+        "right": 377,
+        "text": "118 vrlbW1ik5xc5l（我） · 未进入前 100 名 -20"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 3451,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    }
+  },
+  "P-1440x900": {
+    "open": {
+      "vw": 1440,
+      "vh": 900,
+      "docScrollW": 1440,
+      "docScrollH": 900,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 823,
+        "bottom": 871,
+        "left": 335,
+        "right": 1105,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 440,
+        "scrollH": 4635,
+        "scrollTop": 0,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listMid": {
+      "vw": 1440,
+      "vh": 900,
+      "docScrollW": 1440,
+      "docScrollH": 900,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 823,
+        "bottom": 871,
+        "left": 335,
+        "right": 1105,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 440,
+        "scrollH": 4635,
+        "scrollTop": 2318,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listEnd": {
+      "vw": 1440,
+      "vh": 900,
+      "docScrollW": 1440,
+      "docScrollH": 900,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 823,
+        "bottom": 871,
+        "left": 335,
+        "right": 1105,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 440,
+        "scrollH": 4635,
+        "scrollTop": 4195,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    }
+  },
+  "P-1366x768": {
+    "open": {
+      "vw": 1366,
+      "vh": 768,
+      "docScrollW": 1366,
+      "docScrollH": 768,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 691,
+        "bottom": 739,
+        "left": 298,
+        "right": 1068,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 308,
+        "scrollH": 4635,
+        "scrollTop": 0,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listMid": {
+      "vw": 1366,
+      "vh": 768,
+      "docScrollW": 1366,
+      "docScrollH": 768,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 691,
+        "bottom": 739,
+        "left": 298,
+        "right": 1068,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 308,
+        "scrollH": 4635,
+        "scrollTop": 2318,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listEnd": {
+      "vw": 1366,
+      "vh": 768,
+      "docScrollW": 1366,
+      "docScrollH": 768,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 691,
+        "bottom": 739,
+        "left": 298,
+        "right": 1068,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 308,
+        "scrollH": 4635,
+        "scrollTop": 4327,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    }
+  },
+  "P-390x844": {
+    "open": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 788,
+        "bottom": 828,
+        "left": 13,
+        "right": 377,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 0,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listMid": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 788,
+        "bottom": 828,
+        "left": 13,
+        "right": 377,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 1918,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "listEnd": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 0,
+      "myRank": {
+        "top": 788,
+        "bottom": 828,
+        "left": 13,
+        "right": 377,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 3451,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    },
+    "windowBottom": {
+      "vw": 390,
+      "vh": 844,
+      "docScrollW": 390,
+      "docScrollH": 845,
+      "winScrollY": 1,
+      "myRank": {
+        "top": 787,
+        "bottom": 827,
+        "left": 13,
+        "right": 377,
+        "text": "13 vrlbPzxwx51oc（我） · 未进入前 100 名 0"
+      },
+      "myRankFullyInViewport": true,
+      "myRankHitTestInside": true,
+      "scroller": {
+        "clientH": 384,
+        "scrollH": 3835,
+        "scrollTop": 3451,
+        "containsMyRank": false
+      },
+      "dataRows": 100,
+      "currentRow": ""
+    }
+  }
+}

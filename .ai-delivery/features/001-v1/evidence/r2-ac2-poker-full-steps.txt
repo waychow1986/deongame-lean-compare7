@@ -1,0 +1,5 @@
+8 seated summary: {"id":"FttwE234S8","game":"poker","kind":"online","name":"vrnmjo7yogv的房间","host":{"username":"vrnmjo7yogv","score":0},"players":8,"capacity":9,"status":"poker-playing","joinable":true,"createdAt":1796114874419}
+9 seated summary: {"id":"FttwE234S8","game":"poker","kind":"online","name":"vrnmjo7yogv的房间","host":{"username":"vrnmjo7yogv","score":0},"players":9,"capacity":9,"status":"full","joinable":false,"createdAt":1796114874419}
+10th player join -> 409 {"error":{"code":"ROOM_FULL","message":"该房间刚刚满员，无法加入","details":{}}}
+seats occupied 9 computer players? usernames: vrnmjo7yogv,vrndius6718,vrnf63rgzv8,vrnr7yf9odi,vrnigkmop0j,vrn1o28qzgf,vrnvp3cqybp,vrn73dq6dhd,vrnmm68v2rq
+lobby row for 10th player: vrnmjo7yogv的房间 vrnmjo7yogv 9 / 9 已满 已满 已满 disabled: true

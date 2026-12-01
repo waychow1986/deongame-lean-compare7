@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeonGame · 积分排行榜</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .podium { display: flex; gap: 16px; justify-content: center; align-items: flex-end; margin-bottom: 20px; }
+  .podium .p { background: #fff; border: 1px solid #e4e0d6; border-radius: 10px; text-align: center; padding: 16px 24px; width: 180px; }
+  .podium .p.first { padding-top: 28px; border-color: #e0a100; box-shadow: 0 4px 16px rgba(224,161,0,.2); }
+  .podium .medal { font-size: 28px; }
+  .podium .avatar { width: 48px; height: 48px; font-size: 20px; margin: 6px 0; }
+  .rank { width: 60px; text-align: center; font-weight: 700; color: #999; }
+  .sticky-me { position: sticky; bottom: 0; background: #fff8ec; border-top: 2px solid #e0a100; }
+  .up { color: #2e8b57; font-size: 12px; } .down { color: #c0392b; font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="topbar"></div>
+<div class="page" style="max-width:820px">
+  <h2 style="margin:0 0 4px">积分排行榜 · 中国象棋（盲棋）</h2>
+  <p class="muted small" style="margin:0 0 20px">按象棋积分从高到低排列，每局结算后实时更新。显示前 100 名；积分相同名次并列。 <span class="tbd" title="R14 显示前 100 名、我的名次固定在底部、同分并列">R14</span></p>
+
+  <div class="alert ok" data-show="after-game">你刚赢了一局：积分 120 → <b>130</b>，名次 第 37 名 → <b>第 35 名</b> ↑2</div>
+
+  <div class="podium">
+    <div class="p"><div class="medal">🥈</div><span class="avatar" style="background:#2f5d50">老</span><div><b>老炮儿</b></div><div class="muted">740</div></div>
+    <div class="p first"><div class="medal">🥇</div><span class="avatar">棋</span><div><b>棋圣</b></div><div class="muted">860</div></div>
+    <div class="p"><div class="medal">🥉</div><span class="avatar" style="background:#6b4fa0">揭</span><div><b>揭棋小王子</b></div><div class="muted">655</div></div>
+  </div>
+
+  <div class="card" style="padding:0;max-height:560px;overflow:auto">
+    <table class="list" id="tbl"></table>
+  </div>
+</div>
+<script src="proto.js"></script>
+<script>
+var state = Proto.init({ topbar: 'rank', me: { score: 120, chips: -2350 }, states: [['normal', '正常'], ['after-game', '对局结算后']] });
+if (state === 'after-game') Proto.topbar('rank', { score: 130, chips: -2350 });
+var names = ['棋圣','老炮儿','揭棋小王子','楚河','汉界','小卒过河','车马炮','翻翻乐','红方必胜','黑马','象走田','一步一翻','闲云野鹤','夜猫子','路人甲','阿强','大白','安静的士','过河象','盖子王','九宫格','马后炮','天天揭棋','南门大爷','北风','东坡','西瓜','中路炮','边兵','双车'];
+var rows = [], sc = 860;
+for (var i = 0; i < 42; i++) {
+  var n = names[i % names.length] + (i >= names.length ? (i - names.length + 2) : '');
+  if (i > 0) sc -= (i % 4 === 0 ? 0 : 10 + (i * 7) % 30);
+  rows.push({ n: n, s: sc });
+}
+var me = state === 'after-game' ? 130 : 120;
+rows.push({ n: '李华', s: me, me: 1 });
+rows.push({ n: '新手上路', s: 0 }, { n: '连败中', s: -30 }, { n: '佛系玩家', s: -120 });
+rows.sort(function (a, b) { return b.s - a.s; });
+var h = '<tr><th class="rank">名次</th><th>玩家</th><th style="text-align:right;padding-right:20px">象棋积分</th></tr>';
+var rank = 0, prev = null, myRow = '';
+rows.forEach(function (r, i) {
+  if (r.s !== prev) rank = i + 1; prev = r.s;
+  var tr = '<tr class="' + (r.me ? 'mine' : '') + '"><td class="rank">' + rank + '</td><td><b>' + r.n + (r.me ? '（我）' : '') + '</b>' +
+    (r.me && state === 'after-game' ? ' <span class="up">↑2</span>' : '') + '</td><td style="text-align:right;padding-right:20px" class="' + (r.s < 0 ? 'neg' : '') + '"><b>' + r.s + '</b></td></tr>';
+  h += tr; if (r.me) myRow = tr.replace('class="mine"', 'class="mine sticky-me"');
+});
+document.getElementById('tbl').innerHTML = h + myRow;
+</script>
+</body>
+</html>

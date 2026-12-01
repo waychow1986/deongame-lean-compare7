@@ -1,0 +1,7 @@
+# 第 3 轮：已结束的象棋房间两人离开 / 删除测试账号后房间是否残留（/tmp/vt3/leave.mjs）
+S1 对局结束后两人同时 leave: 204/204; 列表中房间=null; A.currentRoom=null B.currentRoom=null
+S2 对局中两人同时 leave: 204/204; 列表中房间=null; A={"id":707,"username":"v3s2asgivgib","score":-10,"chipBalance":1000,"rank":12,"currentRoom":null} B={"id":708,"username":"v3s2bi9rm49d","score":10,"chipBalance":1000,"rank":1,"currentRoom":null}
+S3 结束后加入者先离开 204: 房间={"id":"shszRFPCYh","game":"xiangqi","kind":"online","name":"v3s3a6adaece的房间","host":{"username":"v3s3a6adaece","score":-10},"players":1,"capacity":2,"status":"waiting","joinable":true,"createdAt":1796116713245}
+S3 留下的人再离开 204: 房间=null
+S4 页面打开时依次删除两名测试账号 204/204: 房间=null; A 登录=401
+S5 并发删除两名账号 204/204: 房间=null

@@ -1,0 +1,27 @@
+{
+  "listEntry": {
+    "id": "RjMkgnC2Jj",
+    "game": "poker",
+    "kind": "online",
+    "name": "vth4plpm9hv的房间",
+    "host": {
+      "username": "vth4plpm9hv",
+      "score": 0
+    },
+    "players": 9,
+    "capacity": 9,
+    "status": "full",
+    "joinable": false,
+    "createdAt": 1796102378700
+  },
+  "tenthJoin": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "该房间刚刚满员，无法加入",
+        "details": {}
+      }
+    }
+  }
+}

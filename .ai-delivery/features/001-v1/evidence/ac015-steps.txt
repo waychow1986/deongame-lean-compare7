@@ -1,0 +1,23 @@
+05:42:04 C 和电脑开局（不打开页面），C 执 red  disconnectDeadline-now 59997 ms
+05:42:08 T1 开局, 红方 vtqspvr2o40  turnDeadline-now 58494 ms; 红方不走棋
+05:42:38 30 秒时 A 页面 步时: 60秒 · 等待,29秒
+05:43:06 T1 结束用时 59 s status ended  result {"winner":"black","reason":"timeout","scoreChanges":[{"username":"vtqspvr2o40","before":0,"after":-10},{"username":"vtrwb8uzl97","before":0,"after":10}]}
+05:43:08 A 结果: 失败 | 红方超过 60 秒未走棋，超时判负 | 积分 0 → -10（−10） | 排行榜名次已同步更新 | 返回大厅 | 查看棋盘 | 再来一局  | B 结果: 胜利 | 红方超过 60 秒未走棋，超时判负 | 积分 0 → 10（+10） | 排行榜名次已同步更新 | 返回大厅 | 查看棋盘 | 再来一局
+05:43:08 积分 A -10  B 10
+05:43:08 C 和电脑局（未连接）status ended  result {"winner":"black","reason":"disconnect","scoreChanges":[{"username":"vtiz2d5ope8","before":0,"after":-10}]}  C 积分 -10
+05:43:10 T2 开局 红 vtrwb8uzl97 黑 vtqspvr2o40 ; 黑方关闭页面（掉线）
+05:43:15 红方看到对手连接状态: ● 已掉线，60 秒内未回来判负 56
+05:43:15 接口 黑方 connected false  disconnectDeadline-now 54912
+05:43:36 25 秒时红方走棋 200 （让轮到掉线的黑方；黑方步时截止在掉线截止之后）
+05:44:11 T2 黑方掉线后 60 s status ended  result {"winner":"red","reason":"disconnect","scoreChanges":[{"username":"vtrwb8uzl97","before":10,"after":20},{"username":"vtqspvr2o40","before":-10,"after":-20}]}
+05:44:12 红方结果: 胜利 | 黑方掉线超过 60 秒未回来，判负 | 积分 10 → 20（+10） | 排行榜名次已同步更新 | 返回大厅 | 查看棋盘 | 再来一局
+05:44:12 积分 A -20  B 20
+05:44:15 T3 前房间 status ready  玩家 ["vtqspvr2o40:false","vtrwb8uzl97:false"]
+05:44:33 T3 黑方走完第 2 步后关闭页面（掉线），轮到红方
+05:44:36 黑方 connected false  disconnectDeadline-now 56995
+05:44:46 红方走第 3 步 g3→g4
+05:44:54 黑方 21 秒后重新打开: status playing  connected true  disconnectDeadline   步数 3  轮到 black
+05:44:54 黑方页面走棋记录: 第 1 步 红：盖子（兵卒位）c3→c4，翻开为「相」 | 第 2 步 黑：盖子（兵卒位）c6→c5，翻开为「卒」 | 第 3 步 红：盖子（兵卒位）g3→g4，翻开为「兵」  提示: 轮到你走棋
+05:45:24 红方看到对手连接状态: （无掉线提示）
+05:45:24 黑方回来后继续走棋 200 g6→g5
+05:45:44 掉线发生 71 秒后 status playing （未因掉线判负）

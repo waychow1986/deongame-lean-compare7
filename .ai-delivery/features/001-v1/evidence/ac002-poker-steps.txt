@@ -1,0 +1,12 @@
+座位 2 vtibi9jl88x join 200 sit 200
+座位 3 vteh0aytx2e join 200 sit 200
+座位 4 vtiddyjiqcn join 200 sit 200
+座位 5 vtk5q70ugke join 200 sit 200
+座位 6 vt8ve6irjgr join 200 sit 200
+座位 7 vt030mbu10k join 200 sit 200
+座位 8 vtn4xms1s2u join 200 sit 200
+8 人在座时列表: {"players":8,"status":"poker-playing","joinable":true}
+座位 9 vtr4eu1dbo2 join 200 sit 200
+9 人在座时列表: {"id":"RjMkgnC2Jj","game":"poker","kind":"online","name":"vth4plpm9hv的房间","host":{"username":"vth4plpm9hv","score":0},"players":9,"capacity":9,"status":"full","joinable":false,"createdAt":1796102378700}
+第 10 人加入: 409 {"error":{"code":"ROOM_FULL","message":"该房间刚刚满员，无法加入","details":{}}}
+第 10 人界面该行: vth4plpm9hv的房间 vth4plpm9hv 9 / 9 已满 已满  已满禁用: true

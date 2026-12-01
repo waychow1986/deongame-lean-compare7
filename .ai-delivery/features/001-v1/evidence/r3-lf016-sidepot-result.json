@@ -1,0 +1,119 @@
+{
+  "start": {
+    "1": 1000,
+    "4": 1005,
+    "7": 995
+  },
+  "expected": {
+    "main": 2985,
+    "side": 10,
+    "refund": 5
+  },
+  "lastResult": {
+    "handNo": 3,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "v3c9cd4t44y36e6p",
+        "amount": 10,
+        "handName": "葫芦 7 带 A"
+      },
+      {
+        "seat": 4,
+        "username": "v3zv8pwjy4rx8gc6",
+        "amount": 5,
+        "handName": "一对 A"
+      },
+      {
+        "seat": 7,
+        "username": "v35qhj4ccsr4ftnh",
+        "amount": 2985,
+        "handName": "四条 A"
+      }
+    ],
+    "pots": [
+      {
+        "kind": "main",
+        "amount": 2985,
+        "winners": [
+          {
+            "seat": 7,
+            "username": "v35qhj4ccsr4ftnh",
+            "amount": 2985,
+            "handName": "四条 A"
+          }
+        ]
+      },
+      {
+        "kind": "side",
+        "amount": 10,
+        "winners": [
+          {
+            "seat": 1,
+            "username": "v3c9cd4t44y36e6p",
+            "amount": 10,
+            "handName": "葫芦 7 带 A"
+          }
+        ]
+      },
+      {
+        "kind": "refund",
+        "amount": 5,
+        "winners": [
+          {
+            "seat": 4,
+            "username": "v3zv8pwjy4rx8gc6",
+            "amount": 5,
+            "handName": "一对 A"
+          }
+        ]
+      }
+    ],
+    "myDelta": -990,
+    "balanceBefore": 1000,
+    "balanceAfter": 10,
+    "refillNextHand": false,
+    "nextHandAt": 1796117838882
+  },
+  "balances": {
+    "before": {
+      "v3c9cd4t44y36e6p": 1000,
+      "v3zv8pwjy4rx8gc6": 1005,
+      "v35qhj4ccsr4ftnh": 995
+    },
+    "after": {
+      "v3c9cd4t44y36e6p": 10,
+      "v3zv8pwjy4rx8gc6": 5,
+      "v35qhj4ccsr4ftnh": 2985
+    }
+  },
+  "showdown": [
+    {
+      "seat": 1,
+      "u": "v3c9cd4t44y36e6p",
+      "hole": [
+        "7s",
+        "7d"
+      ],
+      "handName": "葫芦 7 带 A"
+    },
+    {
+      "seat": 4,
+      "u": "v3zv8pwjy4rx8gc6",
+      "hole": [
+        "Kc",
+        "Qd"
+      ],
+      "handName": "一对 A"
+    },
+    {
+      "seat": 7,
+      "u": "v35qhj4ccsr4ftnh",
+      "hole": [
+        "Ah",
+        "Ac"
+      ],
+      "handName": "四条 A"
+    }
+  ]
+}

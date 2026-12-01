@@ -1,0 +1,107 @@
+{
+  "roomId": "0flN16wGWZ",
+  "myColor": "red",
+  "checks": [
+    {
+      "n": 2,
+      "color": "black",
+      "from": "b7",
+      "to": "b0",
+      "piece": "cannon",
+      "revealed": "horse",
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "inIndependentLegalSet": true,
+      "legalCount": 44
+    },
+    {
+      "n": 4,
+      "color": "black",
+      "from": "b0",
+      "to": "c2",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true,
+      "legalCount": 37
+    },
+    {
+      "n": 6,
+      "color": "black",
+      "from": "c2",
+      "to": "e3",
+      "piece": "horse",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": true
+      },
+      "inIndependentLegalSet": true,
+      "legalCount": 39
+    },
+    {
+      "n": 8,
+      "color": "black",
+      "from": "e3",
+      "to": "c2",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true,
+      "legalCount": 43
+    },
+    {
+      "n": 10,
+      "color": "black",
+      "from": "c2",
+      "to": "d0",
+      "piece": "horse",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": true
+      },
+      "inIndependentLegalSet": true,
+      "legalCount": 39
+    },
+    {
+      "n": 12,
+      "color": "black",
+      "from": "d0",
+      "to": "f1",
+      "piece": "horse",
+      "revealed": null,
+      "captured": null,
+      "inIndependentLegalSet": true,
+      "legalCount": 38
+    },
+    {
+      "n": 14,
+      "color": "black",
+      "from": "f1",
+      "to": "g3",
+      "piece": "horse",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "inIndependentLegalSet": true,
+      "legalCount": 39
+    }
+  ],
+  "generatorVsServerMismatch": 0,
+  "drawOffer": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "NOT_ALLOWED_VS_COMPUTER",
+        "message": "和电脑对局不能提和",
+        "details": {}
+      }
+    }
+  },
+  "listContainsGame": false
+}

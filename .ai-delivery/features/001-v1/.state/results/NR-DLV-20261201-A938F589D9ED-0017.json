@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "stepId": "implement",
+  "result": "done",
+  "summary": "根因：平台执行 functionalTests 时是全新检出且不先运行 developerSetupCommands，没有 node_modules，导致 `playwright: not found`（退出码 127）；产品与用例均无误，未改任何用例。修复：functionalTests 改为 `npm ci --no-audit --no-fund && npm run test:e2e`，plan.md 命令表同步更新。修改前：无 node_modules 时 `npm run test:e2e` 本地复现退出码 127；修改后：删除 node_modules 后执行新命令，对着本机服务 34 条端到端全部通过（约 2 分钟，含安装依赖），服务日志无 error/fatal。回归：npm ci、lint、build、单元 109 条（约 2 秒）、集成 27 条（约 7 秒，连 dev game-db）全部通过。未运行：容器镜像构建与测试环境上的端到端与冒烟（由平台在第 8 步执行）。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/runtime/deployment.json",
+    ".ai-delivery/features/001-v1/plan.md",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

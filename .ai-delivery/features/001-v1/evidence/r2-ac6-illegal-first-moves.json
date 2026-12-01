@@ -1,0 +1,50 @@
+{
+  "b0->b1": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  "b2->c3": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "own-piece-at-target",
+    "message": "不能这样走：落点有自己的棋子"
+  },
+  "a3->b3": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  "a3->a5": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  "a0->b1": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  "c0->c1": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  "d0->c1": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  },
+  "b0->d1": {
+    "status": 422,
+    "code": "ILLEGAL_MOVE",
+    "reason": "pattern",
+    "message": "不能这样走：不符合这枚棋子的走法"
+  }
+}

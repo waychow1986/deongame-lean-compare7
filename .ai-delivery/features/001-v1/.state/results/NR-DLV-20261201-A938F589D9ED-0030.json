@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "stepId": "implement",
+  "result": "done",
+  "summary": "修复象棋房间两人并发离开的缺陷。根因：leave 在等待上一局结算写库前记下自己在玩家列表中的位置，等待后仍用这个旧位置移除自己，结果移错了人，房间残留在大厅。修法：等待后重新查找自己的位置，不在列表中或房间已移除就直接返回。新增 server/test/unit/xiangqi-leave.test.ts，共 3 条，修改前 1 条失败、2 条通过，修改后 3 条全部通过。在本机运行：npm run lint 通过；npm run build 通过；npm run test:unit 12 个文件、119 条通过；npm run test:integration 4 个文件、29 条通过，连的是 dev 的 game-db。四项合计约 25 秒。未运行端到端用例，本次没有新写或改动；也没有在测试环境验证。",
+  "asks": [],
+  "outputs": [
+    "server/src/xiangqi/room.ts",
+    "server/test/unit/xiangqi-leave.test.ts",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

@@ -1,0 +1,4 @@
+A 开房 201 vtkow3mpvfz的房间
+C 看到该行: vtkow3mpvfz的房间 vtkow3mpvfz (0) 1 / 2 等待对手 加入
+B 经接口加入 200
+C 点加入后 URL https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby  alert: ["该房间刚刚满员，无法加入。请选择其他房间或自己开一个。"]

@@ -1,0 +1,29 @@
+D vtxkzporai8 E vtdyf5w0pd3 F vtlvv10eocp
+hand1 D/E 开局
+旁观者 F 看到的底牌: ["vtxkzporai8:null","vtdyf5w0pd3:null"]
+390 宽空座按钮中心可点击: [{"seat":"入座 2 号座","center":[102,555],"clickableAtCenter":true,"inViewportX":true},{"seat":"入座 4 号座","center":[88,260],"clickableAtCenter":true,"inViewportX":true},{"seat":"入座 5 号座","center":[159,226],"clickableAtCenter":true,"inViewportX":true},{"seat":"入座 6 号座","center":[231,226],"clickableAtCenter":true,"inViewportX":true},{"seat":"入座 7 号座","center":[302,260],"clickableAtCenter":true,"inViewportX":true},{"seat":"入座 8 号座","center":[342,415],"clickableAtCenter":true,"inViewportX":true},{"seat":"入座 9 号座","center":[288,555],"clickableAtCenter":true,"inViewportX":true}]
+手中入座弹窗: 入座 | 入座 6 号座，将带入 1000 筹码上桌。 | 你的账号筹码余额为 1,000。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 | 本手正在进行，你将从下一手开始参与，不需补盲注。 | 取消 | 确认入座（带入 1000）
+F 入座后状态: {"seat":6,"username":"vtlvv10eocp","stack":1000,"bet":0,"status":"sitting-out-until-next-hand","connected":true,"isDealer":false,"isSmallBlind":false,"isBigBlind":false,"holeCards":null,"handName":null,"lastAction":null}  F 余额 1000
+hand2 deck 204
+hand1 结果 [{"seat":3,"username":"vtdyf5w0pd3","amount":60,"handName":null}]  筹码 ["vtxkzporai8:990","vtdyf5w0pd3:1010","vtlvv10eocp:1000"]
+hand2 位置: [{"u":"vtxkzporai8","seat":1,"stackAfterBlinds":985,"bet":5,"D":false,"SB":true,"BB":false,"status":"active"},{"u":"vtdyf5w0pd3","seat":3,"stackAfterBlinds":1000,"bet":10,"D":false,"SB":false,"BB":true,"status":"active"},{"u":"vtlvv10eocp","seat":6,"stackAfterBlinds":1000,"bet":0,"D":true,"SB":false,"BB":false,"status":"active"}]
+F 本手参与: active  F 下的盲注 0 (按位置 无盲注 )
+vtlvv10eocp 全下/跟注 200  pots [{"amount":1015,"eligibleSeats":[1,3,6]}]
+vtxkzporai8 全下/跟注 200  pots [{"amount":1990,"eligibleSeats":[1,3,6]},{"amount":10,"eligibleSeats":[3,6]}]
+vtdyf5w0pd3 全下/跟注 200  pots [{"amount":2970,"eligibleSeats":[1,3,6]},{"amount":20,"eligibleSeats":[3,6]},{"amount":10,"eligibleSeats":[3]}]
+hand2 底池/结果: {"handNo":2,"winners":[{"seat":1,"username":"vtxkzporai8","amount":2970,"handName":"四条 A"},{"seat":3,"username":"vtdyf5w0pd3","amount":10,"handName":"两对 A、K"},{"seat":6,"username":"vtlvv10eocp","amount":20,"handName":"葫芦 7 带 A"}],"myDelta":1980,"balanceBefore":null,"balanceAfter":null,"refillNextHand":false,"nextHandAt":1796103426603}  座位 [{"u":"vtxkzporai8","hole":["As","Ah"],"hand":"四条 A","stack":2970},{"u":"vtdyf5w0pd3","hole":["Ks","Kh"],"hand":"两对 A、K","stack":10},{"u":"vtlvv10eocp","hole":["7h","7d"],"hand":"葫芦 7 带 A","stack":20}]
+预期底池分配: [{"amount":2970,"eligible":["vtxkzporai8","vtdyf5w0pd3","vtlvv10eocp"],"winner":"vtxkzporai8"},{"amount":20,"eligible":["vtdyf5w0pd3","vtlvv10eocp"],"winner":"vtlvv10eocp"},{"amount":10,"eligible":["vtdyf5w0pd3"],"winner":"vtdyf5w0pd3"}]  预期输赢 {"vtxkzporai8":1980,"vtdyf5w0pd3":-1000,"vtlvv10eocp":-980}
+实际余额变化 {"vtxkzporai8":1980,"vtdyf5w0pd3":-1000,"vtlvv10eocp":-980}  一致: true  输赢之和 0
+F 关闭页面
+hand3 D 看到 F: {"seat":6,"username":"vtlvv10eocp","stack":10,"bet":10,"status":"active","connected":false,"isDealer":false,"isSmallBlind":false,"isBigBlind":true,"holeCards":null,"handName":null,"lastAction":{"type":"blind","amount":10,"auto":false}}
+D 页面 F 座位文字: ⚠ vtlvv10eocp大盲 10 掉线中 10
+vtxkzporai8 过牌/跟注 200
+vtdyf5w0pd3 过牌/跟注 200
+轮到掉线的 F，等待 40 秒后被处理： ["系统自动：vtlvv10eocp 超时，自动过牌"]
+轮到掉线的 F，等待 20 秒后被处理： ["系统自动：vtlvv10eocp 超时，自动过牌","系统自动：vtlvv10eocp 超时，自动过牌"]
+vtxkzporai8 过牌/跟注 200
+轮到掉线的 F，等待 30 秒后被处理： ["系统自动：vtlvv10eocp 超时，自动过牌","系统自动：vtlvv10eocp 超时，自动过牌","系统自动：vtlvv10eocp 超时，自动过牌"]
+vtxkzporai8 过牌/跟注 200
+轮到掉线的 F，等待 30 秒后被处理： ["系统自动：vtlvv10eocp 超时，自动过牌","系统自动：vtlvv10eocp 超时，自动过牌","系统自动：vtlvv10eocp 超时，自动过牌","系统自动：vtlvv10eocp 超时，自动过牌"]
+vtxkzporai8 过牌/跟注 200
+hand3 结束 lastResult null

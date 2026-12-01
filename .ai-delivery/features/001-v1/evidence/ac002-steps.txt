@@ -1,0 +1,21 @@
+users vtks7x4gaiz vtcxlzgmd90 vth4plpm9hv
+A 开房弹窗文字: 开一个象棋盲棋房间 | 游戏 |  中国象棋 · 盲棋（2 人） 德州扑克（2～9 人） | 房间名称 | 自动生成，不需填写 | 开房后等待另一位玩家加入；两人都点「准备」后开局，执红执黑随机决定。 | 取消 | 开房间
+A 开房后 URL: https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/q9Jc0f3lYq
+A 等待画面: 等待对手加入… | 黑方被吃的棋子 | 暂无 | 带「盖」的是被吃时还盖着的棋子，吃掉后双方都能看到真实身份。 | 盲棋规则 | · 将帅明放，其余 15 枚随机打乱后盖上 | · 盖着的棋子按所在位置原本的棋子走第一步，走完即翻开 | · 翻开后按真实身份走，象、士可以过河 | · 每步限时 60 秒，超时或掉线 60 秒未回判负 | · 赢 +10，输 −10，和棋 0 | 楚　河 | 汉　界 | 等待对手加入… | 房间已出现在大厅列表中，其他玩家可以加入。 | 开房者离开时房间解散 | 等待对手加入 | v | vtks7x4gaiz（我） | 积分 0 | 60秒 · 等待 | 红方被吃的棋子 | 暂无 | 走棋记录 | 还没有走棋
+B 未刷新即看到房间 vtks7x4gaiz的房间 : true
+B 加入后 URL: https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/q9Jc0f3lYq
+C 看到该行: vtks7x4gaiz的房间 vtks7x4gaiz (0) 2 / 2 已满 已满  已满按钮禁用: true
+C 经接口加入满员房间: 409 {"error":{"code":"ROOM_FULL","message":"该房间刚刚满员，无法加入","details":{}}}
+C 只看可加入 后含该房间: 0
+A 对手到齐画面: v | vtcxlzgmd90 | 积分 0 | 60秒 · 等待 | 黑方被吃的棋子 | 暂无 | 带「盖」的是被吃时还盖着的棋子，吃掉后双方都能看到真实身份。 | 盲棋规则 | · 将帅明放，其余 15 枚随机打乱后盖上 | · 盖着的棋子按所在位置原本的棋子走第一步，走完即翻开 | · 翻开后按真实身份走，象、士可以过河 | · 每步限时 60 秒，超时或掉线 60 秒未回判负 | · 赢 +10，输 −10，和棋 0 | 楚　河 | 汉　界 | 对手已到齐：vtks7x4gaiz vs vtcxlzgmd90 | 双方都点「准备」后开局，执红执黑随机决定，红方先走。 | 我 未准备vtcxlzgmd90 未准备 | 准备 | 等待双方准备 | v | vtks7x4gaiz（我） | 积分 0 | 60秒 · 等待 | 红方被吃的棋子 | 暂无 | 走棋记录 | 还没有走棋
+仅 A 准备后 status = ready  players ready = true,false
+双方准备后 status = playing  turn = red  colors = vtks7x4gaiz:black,vtcxlzgmd90:red
+C 列表中该行: vtks7x4gaiz的房间 vtks7x4gaiz (0) 2 / 2 对局中 已满
+C 德州开房弹窗: 开一个德州扑克房间 | 游戏 |  中国象棋 · 盲棋（2 人） 德州扑克（2～9 人） | 房间名称 | 自动生成，不需填写 | 开房后你自动入座并带入 1000 筹码；盲注 小盲 5 / 大盲 10；至少 2 人入座即自动开始。 | 取消 | 开房间
+C 开德州房后 URL: https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/poker/RjMkgnC2Jj
+C 回大厅 alert: 你正在「vth4plpm9hv的房间」（德州扑克）中，同一时间只能在一个房间。回到对局
+C 点和电脑下一局后 URL: https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby  alert: 你正在「vth4plpm9hv的房间」（德州扑克）中，同一时间只能在一个房间回到对局
+C 接口: 开房 409 ALREADY_IN_ROOM  和电脑 409 ALREADY_IN_ROOM  加入 D 的房间 409 ALREADY_IN_ROOM
+C 点回到对局 URL: https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/poker/RjMkgnC2Jj
+D 房间在列表中(离开前): true
+D 离开 status 204  离开后列表中: false

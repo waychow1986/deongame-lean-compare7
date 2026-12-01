@@ -1,0 +1,444 @@
+{
+  "A": {
+    "roomId": "dZoyy66qx1",
+    "game": "poker",
+    "name": "vtnoxd213oq的房间",
+    "version": 6,
+    "serverNow": 1796103109828,
+    "smallBlind": 5,
+    "bigBlind": 10,
+    "actionSeconds": 30,
+    "handNo": 1,
+    "stage": "preflop",
+    "seats": [
+      {
+        "seat": 1,
+        "username": "vtnoxd213oq",
+        "stack": 995,
+        "bet": 5,
+        "status": "active",
+        "connected": true,
+        "isDealer": true,
+        "isSmallBlind": true,
+        "isBigBlind": false,
+        "holeCards": [
+          "As",
+          "Ad"
+        ],
+        "handName": null,
+        "lastAction": {
+          "type": "blind",
+          "amount": 5,
+          "auto": false
+        }
+      },
+      {
+        "seat": 2,
+        "username": "vt7e18zoh7r",
+        "stack": 990,
+        "bet": 10,
+        "status": "active",
+        "connected": true,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": true,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": {
+          "type": "blind",
+          "amount": 10,
+          "auto": false
+        }
+      },
+      {
+        "seat": 3,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 4,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 5,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 6,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 7,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 8,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 9,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      }
+    ],
+    "board": [],
+    "pots": [
+      {
+        "amount": 15,
+        "eligibleSeats": [
+          1,
+          2
+        ]
+      }
+    ],
+    "totalPot": 15,
+    "toActSeat": 1,
+    "actDeadline": 1796103139820,
+    "me": {
+      "seat": 1,
+      "stack": 995,
+      "chipBalance": 1000,
+      "options": {
+        "canCheck": false,
+        "callAmount": 5,
+        "minRaiseTo": 20,
+        "maxRaiseTo": 1000,
+        "allInAmount": 995
+      }
+    },
+    "log": [
+      {
+        "at": 1796103107250,
+        "handNo": 0,
+        "kind": "join",
+        "seat": 1,
+        "username": "vtnoxd213oq",
+        "amount": 1000,
+        "text": "vtnoxd213oq 入座 1 号座，带入 1000"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 0,
+        "kind": "join",
+        "seat": 2,
+        "username": "vt7e18zoh7r",
+        "amount": 1000,
+        "text": "vt7e18zoh7r 入座 2 号座，带入 1000"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 1,
+        "kind": "stage",
+        "seat": null,
+        "username": null,
+        "amount": null,
+        "text": "第 1 手开始，庄家 1 号座"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 1,
+        "kind": "blind",
+        "seat": 1,
+        "username": "vtnoxd213oq",
+        "amount": 5,
+        "text": "vtnoxd213oq 下小盲 5"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 1,
+        "kind": "blind",
+        "seat": 2,
+        "username": "vt7e18zoh7r",
+        "amount": 10,
+        "text": "vt7e18zoh7r 下大盲 10"
+      }
+    ],
+    "lastResult": null
+  },
+  "B": {
+    "roomId": "dZoyy66qx1",
+    "game": "poker",
+    "name": "vtnoxd213oq的房间",
+    "version": 6,
+    "serverNow": 1796103109831,
+    "smallBlind": 5,
+    "bigBlind": 10,
+    "actionSeconds": 30,
+    "handNo": 1,
+    "stage": "preflop",
+    "seats": [
+      {
+        "seat": 1,
+        "username": "vtnoxd213oq",
+        "stack": 995,
+        "bet": 5,
+        "status": "active",
+        "connected": true,
+        "isDealer": true,
+        "isSmallBlind": true,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": {
+          "type": "blind",
+          "amount": 5,
+          "auto": false
+        }
+      },
+      {
+        "seat": 2,
+        "username": "vt7e18zoh7r",
+        "stack": 990,
+        "bet": 10,
+        "status": "active",
+        "connected": true,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": true,
+        "holeCards": [
+          "7c",
+          "2d"
+        ],
+        "handName": null,
+        "lastAction": {
+          "type": "blind",
+          "amount": 10,
+          "auto": false
+        }
+      },
+      {
+        "seat": 3,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 4,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 5,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 6,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 7,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 8,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      },
+      {
+        "seat": 9,
+        "username": null,
+        "stack": 0,
+        "bet": 0,
+        "status": "empty",
+        "connected": false,
+        "isDealer": false,
+        "isSmallBlind": false,
+        "isBigBlind": false,
+        "holeCards": null,
+        "handName": null,
+        "lastAction": null
+      }
+    ],
+    "board": [],
+    "pots": [
+      {
+        "amount": 15,
+        "eligibleSeats": [
+          1,
+          2
+        ]
+      }
+    ],
+    "totalPot": 15,
+    "toActSeat": 1,
+    "actDeadline": 1796103139820,
+    "me": {
+      "seat": 2,
+      "stack": 990,
+      "chipBalance": 1000,
+      "options": null
+    },
+    "log": [
+      {
+        "at": 1796103107250,
+        "handNo": 0,
+        "kind": "join",
+        "seat": 1,
+        "username": "vtnoxd213oq",
+        "amount": 1000,
+        "text": "vtnoxd213oq 入座 1 号座，带入 1000"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 0,
+        "kind": "join",
+        "seat": 2,
+        "username": "vt7e18zoh7r",
+        "amount": 1000,
+        "text": "vt7e18zoh7r 入座 2 号座，带入 1000"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 1,
+        "kind": "stage",
+        "seat": null,
+        "username": null,
+        "amount": null,
+        "text": "第 1 手开始，庄家 1 号座"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 1,
+        "kind": "blind",
+        "seat": 1,
+        "username": "vtnoxd213oq",
+        "amount": 5,
+        "text": "vtnoxd213oq 下小盲 5"
+      },
+      {
+        "at": 1796103109820,
+        "handNo": 1,
+        "kind": "blind",
+        "seat": 2,
+        "username": "vt7e18zoh7r",
+        "amount": 10,
+        "text": "vt7e18zoh7r 下大盲 10"
+      }
+    ],
+    "lastResult": null
+  }
+}

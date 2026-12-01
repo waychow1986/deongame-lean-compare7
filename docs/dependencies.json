@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "dependencies": [
+    {
+      "name": "game-db",
+      "kind": "postgresql",
+      "purpose": "DeonGame 的持久数据：账号（用户名、密码散列、象棋积分、德州筹码余额）、登录会话、象棋对局结算记录与德州每手结算记录（spec「业务状态、业务数据规则与不变量」：账号数据长期保存）。房间与进行中的对局只在服务内存中，不写库。",
+      "recommendation": {
+        "form": "container",
+        "reason": "开源 PostgreSQL 足以满足需求；全新项目，没有记录客户偏好；由平台以容器运行最简单。客户若已有 PostgreSQL 14 及以上的实例，可改选客户提供（SSLMODE 填 require）。"
+      },
+      "realInstance": { "dev": true, "test": true },
+      "access": {
+        "fields": [
+          { "name": "ADDRESS", "purpose": "数据库地址", "target": true, "example": "<主机名>:<端口>" },
+          { "name": "DATABASE", "purpose": "数据库名", "example": "<数据库名>" },
+          { "name": "USER", "purpose": "数据库用户：需能在该库中建 schema 与表（应用启动时自动迁移；集成测试在临时 schema 中运行并在结束后删除）", "example": "<用户名>" },
+          { "name": "PASSWORD", "purpose": "数据库口令", "secret": true },
+          { "name": "SSLMODE", "purpose": "传输加密：disable 或 require", "example": "disable | require" }
+        ]
+      },
+      "probe": { "path": "deploy/probes/game-db.sh" },
+      "container": {
+        "image": "docker.io/library/postgres:16-alpine",
+        "ports": [ { "name": "pg", "port": 5432 } ],
+        "health": { "port": "pg" },
+        "env": {
+          "POSTGRES_USER": "deongame",
+          "POSTGRES_DB": "deongame",
+          "POSTGRES_PASSWORD": "{{secret.DB_PASSWORD}}",
+          "PGDATA": "/var/lib/postgresql/data/pgdata"
+        },
+        "generatedSecrets": [ "DB_PASSWORD" ],
+        "storage": { "path": "/var/lib/postgresql/data", "sizeGi": 2 },
+        "runAs": { "user": 70, "group": 70 },
+        "connection": {
+          "ADDRESS": "{{host}}:{{port.pg}}",
+          "DATABASE": "deongame",
+          "USER": "deongame",
+          "PASSWORD": "{{secret.DB_PASSWORD}}",
+          "SSLMODE": "disable"
+        }
+      }
+    }
+  ],
+  "secrets": [
+    {
+      "name": "TEST_HOOKS_TOKEN_SHA256",
+      "purpose": "只在测试环境开放造数入口（/api/test/*）：值为测试身份 E2E_HOOKS_TOKEN 的 SHA-256 摘要（64 位小写十六进制）。服务只保存摘要、不持有令牌本身；未提供时造数入口一律返回 404。生产环境不得提供。",
+      "environments": [ "test" ],
+      "required": true
+    }
+  ]
+}

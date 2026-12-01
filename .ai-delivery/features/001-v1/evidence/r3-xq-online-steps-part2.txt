@@ -1,0 +1,17 @@
+# 象棋联机第 2 部分：同意和棋、再来一局、离开确认、我的信息（第 3 轮，/tmp/vt3/xq2.mjs）
+第 1 局 红=v3yp2xk7rmju 黑=v3yqr8hvs8pv status=playing
+红方看到提和弹窗: v3yqr8hvs8pv 提议和棋 / 同意后本局以和棋结束，双方积分不变。 / 30 秒内不回应视为拒绝（剩余 30 秒） / 拒绝 / 同意和棋
+AC9 同意和棋: result={"winner":null,"reason":"draw-agreed","scoreChanges":[{"username":"v3yp2xk7rmju","before":0,"after":0},{"username":"v3yqr8hvs8pv","before":0,"after":0}]}
+黑方结果面板: 和棋 / 双方同意和棋 / 积分 0 → 0（不变） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局；红方结果面板: 和棋 / 双方同意和棋 / 积分 0 → 0（不变） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+/api/me 红 0->0 黑 0->0
+黑方点“再来一局”后 status=ready；红方页面结果面板=n/a；红方提示="等待双方准备"
+第 2 局 红=v3yp2xk7rmju 黑=v3yqr8hvs8pv status=playing
+离开确认弹窗: 离开房间？ / 对局还在进行中，离开即视为认输，本局判负，积分 −10。 / 继续下棋 / 认输并离开
+点“继续下棋” -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/5KLsbv7Om3 status=playing
+点“认输并离开” -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby；/api/me 黑 0->-10 红 0->10
+红方结果面板: 胜利 / 黑方认输 / 积分 0 → 10（+10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘
+离开者“我的”页: v / v3yqr8hvs8pv / 退出登录 / 象棋积分 / -10 / 排行榜第 10 名 · 查看排行榜 / 赢 +10 · 输 −10 · 和棋 0；和电脑对局同样计分；积分可以为负。 / 德州扑克筹码余额 / 1,000 / 与象棋积分相互独立。每次入座带入 1000，每手输赢计入余额；余额为负也可以继续玩。
+顶部栏象棋积分: -10
+对方离开后房间摘要: {"id":"5KLsbv7Om3","game":"xiangqi","kind":"online","name":"v3yp2xk7rmju的房间","host":{"username":"v3yp2xk7rmju","score":10},"players":1,"capacity":2,"status":"waiting","joinable":true,"createdAt":1796117174050}
+红方点“返回大厅” -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby
+cleanup done

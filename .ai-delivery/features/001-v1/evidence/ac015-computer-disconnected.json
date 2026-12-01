@@ -1,0 +1,281 @@
+{
+  "roomId": "wLcfrvDHrl",
+  "game": "xiangqi",
+  "kind": "computer",
+  "name": "vtiz2d5ope8和电脑的对局",
+  "version": 3,
+  "serverNow": 1796103788089,
+  "status": "ended",
+  "me": {
+    "color": "red",
+    "drawOffersLeft": 3
+  },
+  "players": [
+    {
+      "username": "vtiz2d5ope8",
+      "isComputer": false,
+      "score": -10,
+      "color": "red",
+      "ready": false,
+      "connected": false,
+      "disconnectDeadline": null
+    },
+    {
+      "username": "电脑",
+      "isComputer": true,
+      "score": null,
+      "color": "black",
+      "ready": false,
+      "connected": true,
+      "disconnectDeadline": null
+    }
+  ],
+  "board": [
+    {
+      "at": "a0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    },
+    {
+      "at": "b0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "c0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "d0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "e0",
+      "color": "red",
+      "covered": false,
+      "type": "king",
+      "positionType": null
+    },
+    {
+      "at": "f0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "g0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "h0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "i0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    },
+    {
+      "at": "b2",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "h2",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "a3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "c3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "e3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "g3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "i3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "a6",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "c6",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "e6",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "g6",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "i6",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "b7",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "h7",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "a9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    },
+    {
+      "at": "b9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "c9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "d9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "e9",
+      "color": "black",
+      "covered": false,
+      "type": "king",
+      "positionType": null
+    },
+    {
+      "at": "f9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "g9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "h9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "i9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    }
+  ],
+  "turn": null,
+  "turnDeadline": null,
+  "inCheck": null,
+  "legalMoves": [],
+  "captured": {
+    "red": [],
+    "black": []
+  },
+  "moves": [],
+  "drawOffer": null,
+  "lastDrawRejectedBy": null,
+  "result": {
+    "winner": "black",
+    "reason": "disconnect",
+    "scoreChanges": [
+      {
+        "username": "vtiz2d5ope8",
+        "before": 0,
+        "after": -10
+      }
+    ]
+  }
+}

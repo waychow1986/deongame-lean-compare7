@@ -1,0 +1,8 @@
+# 第 3 轮补充：LF-003 390 个人菜单；“我的”页断线提示是否持续（/tmp/vt3/auth2.mjs）
+点“我的”后约 300ms 起：toast=[]
+点“我的”后约 1000ms 起：toast=[]
+点“我的”后约 3000ms 起：toast=[]
+点“我的”后约 8000ms 起：toast=[]
+390 lobby hscroll {"scrollWidth":390,"clientWidth":390}
+390 menu items ["我的信息","积分排行榜","退出登录"]
+点“积分排行榜” -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/leaderboard

@@ -1,0 +1,143 @@
+[
+  {
+    "n": 1,
+    "color": "red",
+    "from": "b2",
+    "to": "b4",
+    "piece": "cannon",
+    "revealed": "horse",
+    "captured": null
+  },
+  {
+    "n": 2,
+    "color": "black",
+    "from": "g6",
+    "to": "g5",
+    "piece": "pawn",
+    "revealed": "pawn",
+    "captured": null
+  },
+  {
+    "n": 3,
+    "color": "red",
+    "from": "b4",
+    "to": "a6",
+    "piece": "horse",
+    "revealed": null,
+    "captured": {
+      "type": "pawn",
+      "wasCovered": true
+    }
+  },
+  {
+    "n": 4,
+    "color": "black",
+    "from": "i6",
+    "to": "i5",
+    "piece": "pawn",
+    "revealed": "pawn",
+    "captured": null
+  },
+  {
+    "n": 5,
+    "color": "red",
+    "from": "a3",
+    "to": "a4",
+    "piece": "pawn",
+    "revealed": "elephant",
+    "captured": null
+  },
+  {
+    "n": 6,
+    "color": "black",
+    "from": "e6",
+    "to": "e5",
+    "piece": "pawn",
+    "revealed": "pawn",
+    "captured": null
+  },
+  {
+    "n": 7,
+    "color": "red",
+    "from": "a4",
+    "to": "c6",
+    "piece": "elephant",
+    "revealed": null,
+    "captured": {
+      "type": "elephant",
+      "wasCovered": true
+    }
+  },
+  {
+    "n": 8,
+    "color": "black",
+    "from": "g5",
+    "to": "g4",
+    "piece": "pawn",
+    "revealed": null,
+    "captured": null
+  },
+  {
+    "n": 9,
+    "color": "red",
+    "from": "c6",
+    "to": "e8",
+    "piece": "elephant",
+    "revealed": null,
+    "captured": null
+  },
+  {
+    "n": 10,
+    "color": "black",
+    "from": "i5",
+    "to": "i4",
+    "piece": "pawn",
+    "revealed": null,
+    "captured": null
+  },
+  {
+    "n": 11,
+    "color": "red",
+    "from": "e3",
+    "to": "e4",
+    "piece": "pawn",
+    "revealed": "advisor",
+    "captured": null
+  },
+  {
+    "n": 12,
+    "color": "black",
+    "from": "a9",
+    "to": "a8",
+    "piece": "rook",
+    "revealed": "rook",
+    "captured": null
+  },
+  {
+    "n": 13,
+    "color": "red",
+    "from": "e4",
+    "to": "d5",
+    "piece": "advisor",
+    "revealed": null,
+    "captured": null
+  },
+  {
+    "n": 14,
+    "color": "black",
+    "from": "a8",
+    "to": "a7",
+    "piece": "rook",
+    "revealed": null,
+    "captured": null
+  },
+  {
+    "n": 15,
+    "color": "red",
+    "from": "d5",
+    "to": "c6",
+    "piece": "advisor",
+    "revealed": null,
+    "captured": null
+  }
+]

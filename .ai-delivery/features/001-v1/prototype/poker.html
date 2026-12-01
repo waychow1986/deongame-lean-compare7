@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeonGame · 德州扑克</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { background: #1d2b26; }
+  .room-head { max-width: 1200px; margin: 14px auto 0; padding: 0 16px; display: flex; align-items: center; gap: 12px; color: #e8efe9; }
+  .room-head h2 { margin: 0; font-size: 18px; }
+  .room-head .muted { color: #9fb5aa; }
+  .wrap { max-width: 1200px; margin: 10px auto; padding: 0 16px; display: grid; grid-template-columns: 1fr 280px; gap: 16px; }
+  .table-area { position: relative; height: 560px; }
+  .felt { position: absolute; left: 90px; right: 90px; top: 70px; bottom: 90px; border-radius: 200px;
+    background: radial-gradient(ellipse at center, #2f8a5c 0%, #1f6b45 70%, #17553a 100%); border: 14px solid #5a3a20;
+    box-shadow: inset 0 0 30px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.5); }
+  .center { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); text-align: center; color: #fff; }
+  .pot { background: rgba(0,0,0,.35); padding: 4px 14px; border-radius: 14px; display: inline-block; margin-bottom: 10px; font-size: 14px; }
+  .board-cards { display: flex; gap: 6px; justify-content: center; min-height: 64px; }
+  .card-x { width: 44px; height: 62px; background: #fff; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,.4);
+    display: inline-flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; color: #222; line-height: 1.1; }
+  .card-x.red { color: #d0312d; }
+  .card-x.back { background: repeating-linear-gradient(45deg, #b3412b 0 6px, #9a3622 6px 12px); border: 2px solid #fff; }
+  .card-x.ph { background: rgba(255,255,255,.08); box-shadow: none; border: 1px dashed rgba(255,255,255,.25); }
+  .card-x.sm { width: 34px; height: 48px; font-size: 14px; }
+  .card-x.hl { outline: 3px solid #ffd666; }
+  .seat { position: absolute; width: 132px; margin-left: -66px; text-align: center; color: #fff; }
+  .seat .box { background: rgba(10,20,16,.85); border: 2px solid #3d5a4c; border-radius: 10px; padding: 6px 8px; }
+  .seat.turn .box { border-color: #ffd666; box-shadow: 0 0 12px rgba(255,214,102,.6); }
+  .seat.win .box { border-color: #6fdc8c; box-shadow: 0 0 14px rgba(111,220,140,.7); }
+  .seat.fold { opacity: .45; }
+  .seat .nm { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seat .stk { font-size: 13px; color: #ffd666; }
+  .seat .st { font-size: 11px; color: #9fb5aa; min-height: 16px; }
+  .seat .hole { display: flex; gap: 3px; justify-content: center; margin-bottom: -10px; position: relative; z-index: 1; }
+  .seat .empty-seat { border: 2px dashed #4c6b5d; border-radius: 10px; padding: 14px 0; color: #8fb3a1; font-size: 13px; cursor: pointer; background: rgba(0,0,0,.15); }
+  .seat .empty-seat:hover { border-color: #ffd666; color: #ffd666; }
+  .chip-bet { position: absolute; background: #ffd666; color: #222; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 10px; }
+  .badge { display: inline-block; font-size: 10px; border-radius: 8px; padding: 0 5px; margin-left: 3px; vertical-align: middle; }
+  .badge.d { background: #fff; color: #222; } .badge.b { background: #4a90d9; color: #fff; }
+  .tbar { height: 4px; background: #3d5a4c; border-radius: 2px; margin-top: 4px; overflow: hidden; }
+  .tbar i { display: block; height: 100%; background: #ffd666; }
+  .actions-bar { background: #0f1a16; border-radius: 10px; padding: 12px 16px; display: flex; align-items: center; gap: 10px; color: #e8efe9; }
+  .actions-bar .btn { min-width: 96px; text-align: center; }
+  .actions-bar .btn.fold { background: #555; border-color: #555; color: #fff; }
+  .actions-bar input[type=range] { flex: 1; }
+  .side .panel { background: #26362f; color: #dfe8e3; border-radius: 8px; padding: 14px; margin-bottom: 12px; }
+  .side h4 { margin: 0 0 10px; font-size: 14px; color: #fff; }
+  .side .row { display: flex; justify-content: space-between; font-size: 13px; padding: 3px 0; }
+  .plog { max-height: 260px; overflow-y: auto; font-size: 12px; }
+  .plog div { padding: 4px 0; border-bottom: 1px dashed #3d5a4c; }
+  .plog .sys { color: #ffd666; }
+  .note { position: absolute; left: 50%; transform: translateX(-50%); top: 14px; background: rgba(255,214,102,.95); color: #3b2c00;
+    padding: 6px 14px; border-radius: 6px; font-size: 13px; white-space: nowrap; z-index: 5; }
+  .result-line { color: #6fdc8c; font-size: 13px; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div id="topbar"></div>
+
+<div class="room-head">
+  <h2>大白的房间 · 德州扑克</h2>
+  <span class="muted">无限注 · 盲注 5 / 10 <span class="tbd" title="R10 盲注数值">R10</span> · 每次行动限时 30 秒 · 第 <span id="hand-no">18</span> 手</span>
+  <span class="spacer"></span>
+  <a class="btn" href="javascript:leave()">离开牌桌</a>
+</div>
+
+<div class="wrap">
+  <div>
+    <div class="table-area" id="table">
+      <div class="felt"></div>
+      <div class="note" id="note" style="display:none"></div>
+      <div class="center">
+        <div class="pot" id="pot">底池 0</div>
+        <div class="board-cards" id="board"></div>
+        <div class="result-line" id="result"></div>
+      </div>
+    </div>
+    <div class="actions-bar" id="actions"></div>
+  </div>
+
+  <div class="side">
+    <div class="panel">
+      <h4>我的筹码</h4>
+      <div class="row"><span>桌上筹码</span><b id="my-stack" style="color:#ffd666">1,000</b></div>
+      <div class="row"><span>账号筹码余额</span><b id="my-bal" style="color:#ff8a80">-2,350</b></div>
+      <p class="small" style="color:#9fb5aa;margin:8px 0 0">每手结束后输赢计入账号余额；余额可以为负，不影响继续入座。</p>
+    </div>
+    <div class="panel">
+      <h4>牌局记录</h4>
+      <div class="plog" id="plog"></div>
+    </div>
+    <div class="panel small" style="color:#9fb5aa">
+      <h4>本桌规则</h4>
+      · 2～9 名真人玩家，没有电脑玩家<br>
+      · 入座带入 1000 筹码，全下最多押上桌上筹码<br>
+      · 至少 2 人入座自动开始，每手结束 5 秒后开始下一手 <span class="tbd" title="R11 开局条件与手间隔；中途入座等下一手">R11</span><br>
+      · 超时或掉线：能过牌自动过牌，否则自动弃牌<br>
+      · 桌上筹码输光，下一手自动补到 1000 <span class="tbd" title="R13 自动补码时余额是否另扣">R13</span>
+    </div>
+  </div>
+</div>
+
+<!-- 入座弹窗 -->
+<div class="mask" id="m-seat">
+  <div class="modal">
+    <h3>入座</h3>
+    <p>入座将带入 <b>1000</b> 筹码上桌。</p>
+    <div class="alert warn small">你的账号筹码余额为 <b class="neg">-2,350</b>。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。</div>
+    <p class="small muted">本手正在进行，你将从下一手开始参与，不需补盲注。 <span class="tbd" title="R11 中途入座等下一手，不需补盲">R11</span></p>
+    <div class="actions"><a class="btn" href="javascript:Proto.close('m-seat')">取消</a><a class="btn primary" href="poker.html?state=preflop">带入 1000 并入座</a></div>
+  </div>
+</div>
+
+<!-- 离开确认 -->
+<div class="mask" id="m-leave">
+  <div class="modal">
+    <h3>离开牌桌？</h3>
+    <p>你在本手中还没有弃牌。离开将视为<b>本手弃牌</b>，已下注的筹码计入本手输赢（结算到账号余额）。 <span class="tbd" title="R12 牌局中离座=本手弃牌">R12</span></p>
+    <div class="actions"><a class="btn" href="javascript:Proto.close('m-leave')">留下</a><a class="btn primary" href="lobby.html?game=pk">弃牌并离开</a></div>
+  </div>
+</div>
+
+<script src="proto.js"></script>
+<script src="poker.js"></script>
+</body>
+</html>

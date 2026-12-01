@@ -1,0 +1,20 @@
+# 德州三人桌：主池 / 边池 / 退回（AC10 LF-016 LF-013 三人标记），第 3 轮 /tmp/vt3/pk3.mjs
+第 2 手（三人）庄 4 小盲 7 大盲 1；桌上 {"1":995,"4":1005,"7":1000}；若庄、小盲弃牌，下一手起始 {"1":1000,"4":1005,"7":995}
+下一手预期 庄 7 小盲 1 大盲 4；牌序前 14 张: 7s Kc Ah 7d Qd Ac 2h As Ad 7h 3h 2c 4h 3d
+第 3 手实际：庄 7 小盲 1 大盲 4；起始桌上 {"1":1000,"4":1005,"7":995}；余额 {"v3c9cd4t44y36e6p":1000,"v3zv8pwjy4rx8gc6":1005,"v35qhj4ccsr4ftnh":995}
+v3c9cd4t44y36e6p 底牌 ["7s","7d"]
+v3zv8pwjy4rx8gc6 底牌 ["Kc","Qd"]
+v35qhj4ccsr4ftnh 底牌 ["Ah","Ac"]
+LF-013 三人桌 C 标记: [["座位 1","小盲",true,false,true],["座位 4","大盲",true,false,true],["座位 7","D",true,false,true]]
+LF-013 三人桌 D 标记: [["座位 1","小盲",true,false,true],["座位 4","大盲",true,false,true],["座位 7","D",true,false,true]]
+LF-013 三人桌 E 标记: [["座位 1","小盲",true,false,true],["座位 4","大盲",true,false,true],["座位 7","D",true,false,true]]
+v35qhj4ccsr4ftnh 全下 -> 200 
+v3c9cd4t44y36e6p 全下 -> 200 
+v3zv8pwjy4rx8gc6 全下 -> 200 
+结果 pots=[{"kind":"main","amount":2985,"winners":[{"seat":7,"username":"v35qhj4ccsr4ftnh","amount":2985,"handName":"四条 A"}]},{"kind":"side","amount":10,"winners":[{"seat":1,"username":"v3c9cd4t44y36e6p","amount":10,"handName":"葫芦 7 带 A"}]},{"kind":"refund","amount":5,"winners":[{"seat":4,"username":"v3zv8pwjy4rx8gc6","amount":5,"handName":"一对 A"}]}]
+预期：主池 2985 归 7 号（四条 A）；边池 10 归 1 号（葫芦）；退回 5 给 4 号
+C 桌面结果: 底池 2,995（主池 2,985 · 边池1 10） | 主池 2,985：v35qhj4ccsr4ftnh 以「四条 A」赢得；边池1 10：v3c9cd4t44y36e6p 以「葫芦 7 带 A」赢得；退回 v3zv8pwjy4rx8gc6 未被跟注的 5 | v35qhj4ccsr4ftnh 以「四条 A」赢得 2985 | v3c9cd4t44y36e6p 以「葫芦 7 带 A」赢得 10 | v3c9cd4t44y36e6p 赢得底池 15（其他人都已弃牌） | v3zv8pwjy4rx8gc6 赢得底池 15（其他人都已弃牌）；本手结果栏: 本手你 −990，账号筹码余额 1,000 → 10；含“平分”=false
+D 桌面结果: 底池 2,995（主池 2,985 · 边池1 10） | 主池 2,985：v35qhj4ccsr4ftnh 以「四条 A」赢得；边池1 10：v3c9cd4t44y36e6p 以「葫芦 7 带 A」赢得；退回 v3zv8pwjy4rx8gc6 未被跟注的 5 | v35qhj4ccsr4ftnh 以「四条 A」赢得 2985 | v3c9cd4t44y36e6p 以「葫芦 7 带 A」赢得 10 | v3c9cd4t44y36e6p 赢得底池 15（其他人都已弃牌） | v3zv8pwjy4rx8gc6 赢得底池 15（其他人都已弃牌）；本手结果栏: 本手你 −1,000，账号筹码余额 1,005 → 5；含“平分”=false
+E 桌面结果: 底池 2,995（主池 2,985 · 边池1 10） | 主池 2,985：v35qhj4ccsr4ftnh 以「四条 A」赢得；边池1 10：v3c9cd4t44y36e6p 以「葫芦 7 带 A」赢得；退回 v3zv8pwjy4rx8gc6 未被跟注的 5 | v35qhj4ccsr4ftnh 以「四条 A」赢得 2985 | v3c9cd4t44y36e6p 以「葫芦 7 带 A」赢得 10 | v3c9cd4t44y36e6p 赢得底池 15（其他人都已弃牌） | v3zv8pwjy4rx8gc6 赢得底池 15（其他人都已弃牌）；本手结果栏: 本手你 +1,990，账号筹码余额 995 → 2,985；含“平分”=false
+余额 {"v3c9cd4t44y36e6p":1000,"v3zv8pwjy4rx8gc6":1005,"v35qhj4ccsr4ftnh":995} → {"v3c9cd4t44y36e6p":10,"v3zv8pwjy4rx8gc6":5,"v35qhj4ccsr4ftnh":2985}；变化之和 0
+cleanup done

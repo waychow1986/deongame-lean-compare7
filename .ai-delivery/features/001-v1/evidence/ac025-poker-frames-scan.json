@@ -1,0 +1,84 @@
+{
+  "pk1": {
+    "frames": 78,
+    "violations": [],
+    "otherCardsShown": [
+      {
+        "hand": 1,
+        "stage": "showdown",
+        "of": "vt7e18zoh7r",
+        "status": "waiting",
+        "cards": "7c2d"
+      },
+      {
+        "hand": 2,
+        "stage": "showdown",
+        "of": "vt7e18zoh7r",
+        "status": "waiting",
+        "cards": "2c3d"
+      },
+      {
+        "hand": 3,
+        "stage": "showdown",
+        "of": "vt7e18zoh7r",
+        "status": "waiting",
+        "cards": "7c2d"
+      },
+      {
+        "hand": 4,
+        "stage": "showdown",
+        "of": "vt7e18zoh7r",
+        "status": "waiting",
+        "cards": "7c2d"
+      },
+      {
+        "hand": 1,
+        "stage": "showdown",
+        "of": "vtnoxd213oq",
+        "status": "waiting",
+        "cards": "AsAd"
+      },
+      {
+        "hand": 2,
+        "stage": "showdown",
+        "of": "vtnoxd213oq",
+        "status": "waiting",
+        "cards": "2h3c"
+      },
+      {
+        "hand": 3,
+        "stage": "showdown",
+        "of": "vtnoxd213oq",
+        "status": "waiting",
+        "cards": "AsAd"
+      },
+      {
+        "hand": 4,
+        "stage": "showdown",
+        "of": "vtnoxd213oq",
+        "status": "waiting",
+        "cards": "AsAd"
+      }
+    ]
+  },
+  "spectatorF": {
+    "frames": 12,
+    "violations": [],
+    "otherCardsShown": [
+      {
+        "hand": 2,
+        "stage": "showdown",
+        "of": "vtxkzporai8",
+        "status": "waiting",
+        "cards": "AsAh"
+      },
+      {
+        "hand": 2,
+        "stage": "showdown",
+        "of": "vtdyf5w0pd3",
+        "status": "waiting",
+        "cards": "KsKh"
+      }
+    ]
+  }
+}
