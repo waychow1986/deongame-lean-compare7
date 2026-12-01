@@ -487,7 +487,7 @@ type PokerView = {
 | `build` | `npm run build` | `tsc -p tsconfig.server.json` + 复制迁移 SQL + `vite build` | 约 40 秒 |
 | `developerTests` | `npm run test:unit` | `vitest run --project unit`：规则引擎、电脑对手、牌型、牌局、校验、计时（假时钟），不连库 | 约 20 秒 |
 | `integrationTests` | `npm run test:integration` | `vitest run --project integration`：进程内启动应用（随机端口），连接 dev 的 `game-db`，在临时 schema `it_<随机>` 中迁移与运行，结束时删除该 schema；经 HTTP 与 WebSocket（`ws` 客户端）验证接口契约、推送、结算与造数入口 | 约 1～2 分钟 |
-| `functionalTests` | `npm run test:e2e` | `playwright test`，对着 `AIDH_SERVICE_WEB_URL`（见 8.6） | 约 6～8 分钟（含真实等待 60 秒 / 30 秒的限时用例，4 个 worker 并行） |
+| `functionalTests` | `npm ci --no-audit --no-fund && npm run test:e2e`（平台执行 `functionalTests` 前不运行 `developerSetupCommands`，命令自带安装依赖） | `playwright test`，对着 `AIDH_SERVICE_WEB_URL`（见 8.6） | 约 6～8 分钟（含真实等待 60 秒 / 30 秒的限时用例，4 个 worker 并行） |
 
 集成测试必须能连上 dev 数据库（不设计无依赖模式）；连不上即失败。
 

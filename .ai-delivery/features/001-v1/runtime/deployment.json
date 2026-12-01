@@ -16,7 +16,7 @@
       "npm run test:integration"
     ],
     "functionalTests": [
-      "npm run test:e2e"
+      "npm ci --no-audit --no-fund && npm run test:e2e"
     ]
   }
 }

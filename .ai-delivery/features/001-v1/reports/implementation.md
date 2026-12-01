@@ -16,6 +16,7 @@
   - M8 德州牌局引擎（发牌、盲注、四轮下注、最小加注、边池、7 选 5 牌型比较与平分）。
   - M9 德州牌桌（入座带入 1000、自动开局与 5 秒间隔、每手结算到余额、补码、离开即弃牌、30 秒自动过牌 / 弃牌）与德州页面。
   - M10 造数入口与端到端用例全集（34 条）；对照原型逐页截图（`reports/screenshots/LF-001.png`～`LF-018.png`）。
+  - 退回修复（第 8 步 functionalTests[0] 退出码 127）：端到端运行命令改为自带安装依赖，见下文“退回修复：端到端运行命令”。
 - 正在做：无。
 - 剩余：无（容器镜像构建与测试环境部署由平台在准备测试环境时进行，本会话没有 Docker 守护进程，未构建镜像）。
 - 关键决定：见下文“实现中自定的事项”。
@@ -30,6 +31,9 @@
 | 单元测试 | `npm run test:unit` | 10 个文件、109 条通过 | 约 2 秒 |
 | 集成测试 | `npm run test:integration` | 4 个文件、27 条通过（连接 dev 的 `game-db`，临时 schema 用后删除） | 约 7 秒 |
 | 端到端 | `npm run test:e2e`（对着本机 `http://localhost:8080`，服务连 dev 数据库，造数令牌为本机临时生成） | 34 条全部通过，4 个 worker | 约 1.7 分钟 |
+| 退回修复：端到端运行命令（修改前） | 无 `node_modules` 时 `npm run test:e2e` | 失败，退出码 127，`playwright: not found`（与平台日志相同） | 约 1 秒 |
+| 退回修复：端到端运行命令（修改后） | 删除 `node_modules` 后执行新的 `functionalTests[0]`：`npm ci --no-audit --no-fund && npm run test:e2e`（对着本机服务） | 34 条全部通过，退出码 0；服务日志无 error/fatal | 约 2 分钟（含安装依赖） |
+| 退回修复：回归 | `npm ci`、`npm run lint`、`npm run build`、`npm run test:unit`、`npm run test:integration` | 全部通过（109 条单元、27 条集成） | 约 24 秒 |
 
 端到端运行期间服务日志中没有 `level=error/fatal` 的行。本地端到端用的造数令牌是本会话临时生成的随机值，不是项目机密；测试环境需由技术负责人按计划 8.4 提供 `E2E_HOOKS_TOKEN` 与其 SHA-256 摘要 `TEST_HOOKS_TOKEN_SHA256`。
 
@@ -62,6 +66,14 @@
 2. **德州牌桌提示条挡住上方座位**，无法点击 4、5、6 号等空座入座。端到端 `poker-chips` 首条用例在修改前因“note intercepts pointer events”失败；把提示条移到桌面内部并设为不拦截点击后通过。
 3. **全下后离开牌桌未视为弃牌**（FR-070）。先补单元测试“a forced fold of an all-in player forfeits…”，修改前失败（状态仍为 all-in），修改后通过；同时让全下的玩家离开时也弹出确认。
 4. 规则引擎初版让**盖着的仕第一步可以走出九宫**（d0→c1），与 FR-023“按位置类型的正常走法”不符；该引擎测试也按错误行为写成 46 种开局走法。已把该测试改为标准的 44 种并断言 d0→c1 被拒（修改前失败），再修正引擎。
+
+## 退回修复：端到端运行命令
+
+- 症状：准备测试环境时 `functionalTests[0]`（`npm run test:e2e`）退出码 127，`sh: 1: playwright: not found`，重跑一次仍失败。
+- 判断：用例本身无误，产品也无误；是运行命令的问题。平台执行 `functionalTests` 时是全新检出，不先运行 `developerSetupCommands`（`npm ci`），没有 `node_modules`，`playwright` 命令不存在。
+- 复现：在没有 `node_modules` 的工作区以 `bash -euo pipefail` 执行 `npm run test:e2e`，同样退出码 127、`playwright: not found`（修改前）。
+- 修改：`runtime/deployment.json` 的 `functionalTests` 改为 `npm ci --no-audit --no-fund && npm run test:e2e`；`plan.md` 第 8 节命令表同步更新（非实质偏离：依赖、用例与证明方式不变）。没有改任何用例。
+- 修改后：删除 `node_modules` 后执行新命令，结果见“本次实际运行的验证”中的退回修复一条。
 
 ## 实现中自定的事项
 
@@ -99,3 +111,7 @@
 ## 冒烟用例更新
 
 无（项目还没有冒烟集，本次是全新建设）。
+
+### 实现中自定的事项（退回修复：端到端运行命令）
+
+- 无。仅把 `functionalTests` 的命令改为先安装依赖再运行（`npm ci --no-audit --no-fund && npm run test:e2e`），没有改动任何用例、产品行为或数值。
