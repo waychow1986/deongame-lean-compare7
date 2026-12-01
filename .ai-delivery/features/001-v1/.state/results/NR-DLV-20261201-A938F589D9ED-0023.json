@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "stepId": "implement",
+  "result": "done",
+  "summary": "修复核验退回的三个缺陷，每个都先用测试复现了报告的症状。修改前：新增的 2 条单元测试和 4 条端到端用例全部失败，其中页面实际显示“平分底池：… 5（两对 A、K）、… 2,985（四条 A）、… 10（葫芦 7 带 A）”。修改后全部通过。根因与修改：(1) AC-024/LF-017 “我的名次”行原本和前 100 名放在同一个内部滚动列表里，只靠单元格 sticky 贴底，实际排在第 100 行之后；而且列表固定 560 px 高，在 1366×900 下底边落在窗口外。现在把它移到滚动区域之外的卡片底部，列表高度随窗口收缩。(2) LF-013 庄家与盲注标记和用户名、“（我）”在同一个会截断的容器里，现在标记单独一行显示。390 宽下等待提示原是绝对定位的浮层，现在移到中央区域、底池上方。(3) LF-016 结算原本只按玩家汇总，赢家多于一人就一律写“平分底池”，拿回未被跟注部分的玩家也算成赢家。现在牌局引擎给出逐个底池的归属，视图 lastResult 只增 pots 字段（main/side/refund），结果文字、赢家标记、牌局记录和结束后的底池标签都按底池分别说明。实际运行：lint 通过（约 7 秒）；build 通过（约 3 秒）；单元测试 116 条通过（约 2 秒）；集成测试 29 条通过（约 13 秒，连 dev game-db）；本次新写或改动的端到端 leaderboard、poker-table-display 以及 poker-hand 共 8 条，对着本机服务全部通过（约 15 秒）。截图 LF-013、LF-016、LF-017 已重拍，并查看了 390 宽画面。未运行：其余既有端到端用例（由平台执行）、容器镜像构建、测试环境验证。",
+  "asks": [],
+  "outputs": [
+    "web/src/pages/LeaderboardPage.tsx",
+    "web/src/pages/PokerPage.tsx",
+    "web/src/styles.css",
+    "server/src/contract.ts",
+    "server/src/poker/hand.ts",
+    "server/src/poker/table.ts",
+    "server/src/poker/result-text.ts",
+    "server/test/unit/poker-hand.test.ts",
+    "server/test/unit/poker-result-text.test.ts",
+    "server/test/integration/poker.test.ts",
+    "e2e/leaderboard.spec.ts",
+    "e2e/poker-table-display.spec.ts",
+    ".ai-delivery/features/001-v1/plan.md",
+    ".ai-delivery/features/001-v1/reports/implementation.md",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-013.png",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-016.png",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-017.png"
+  ]
+}

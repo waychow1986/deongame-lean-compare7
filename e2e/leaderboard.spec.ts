@@ -34,3 +34,36 @@ test.describe('积分排行榜（AC14、AC-024）', () => {
     await expect(loser.page.getByRole('region', { name: '我的名次' })).toContainText('-10');
   });
 });
+
+test.describe('排行榜“我的名次”固定在列表可见区域底部（AC-024、LF-017 核验退回）', () => {
+  test('玩家多于一屏时，打开排行榜不滚动即可看到“我的名次”行', async ({ makePlayer }) => {
+    // 造够一屏以上的玩家（列表可见约 12 行）
+    const others = [];
+    for (let i = 0; i < 14; i++) others.push(await makePlayer());
+    const me = await makePlayer();
+    await me.page.goto('/leaderboard');
+    const table = me.page.getByRole('table', { name: '积分排行榜' });
+    await expect(table.locator('tbody tr').nth(13)).toBeAttached();
+    const scroller = me.page.getByTestId('leaderboard-scroll');
+    const overflow = await scroller.evaluate((el) => el.scrollHeight > el.clientHeight + 10);
+    expect(overflow, '列表内容应多于可见区域').toBe(true);
+    const mine = me.page.getByRole('region', { name: '我的名次' });
+    await expect(mine).toContainText(`${me.username}（我）`);
+    await expect(mine).toBeInViewport({ ratio: 1 });
+    // 在列表卡片的可见范围之内（不被内部滚动裁掉）
+    const card = await me.page.getByTestId('leaderboard-card').boundingBox();
+    const box = await mine.boundingBox();
+    expect(box && card).toBeTruthy();
+    expect(box!.y).toBeGreaterThanOrEqual(card!.y - 1);
+    expect(box!.y + box!.height).toBeLessThanOrEqual(card!.y + card!.height + 1);
+    // 滚动列表后仍在底部可见
+    await scroller.evaluate((el) => el.scrollTo(0, el.scrollHeight / 2));
+    await expect(mine).toBeInViewport({ ratio: 1 });
+    // 手机宽 390：列表卡片滚到可见时，“我的名次”在卡片底部可见
+    await me.page.setViewportSize({ width: 390, height: 844 });
+    await me.page.reload();
+    await me.page.getByTestId('leaderboard-card').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+    await expect(me.page.getByRole('region', { name: '我的名次' })).toBeInViewport({ ratio: 1 });
+    void others;
+  });
+});

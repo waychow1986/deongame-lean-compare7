@@ -47,42 +47,62 @@ export function LeaderboardPage() {
               ) : null,
             )}
           </div>
-          <div className="card" style={{ padding: 0, maxHeight: 560, overflow: 'auto' }}>
-            <table className="list" aria-label="积分排行榜">
-              <thead>
-                <tr>
-                  <th className="rank">名次</th>
-                  <th>玩家</th>
-                  <th style={{ textAlign: 'right', paddingRight: 20 }}>象棋积分</th>
-                </tr>
-              </thead>
-              <tbody>
-                {data.top.map((r) => {
-                  const mine = r.username === data.me.username;
-                  return (
-                    <tr key={r.username} className={mine ? 'mine' : ''} aria-current={mine ? 'true' : undefined}>
-                      <td className="rank">{r.rank}</td>
-                      <td><b>{r.username}{mine ? '（我）' : ''}</b></td>
-                      <td style={{ textAlign: 'right', paddingRight: 20 }} className={r.score < 0 ? 'neg' : ''}><b>{r.score}</b></td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-              <tfoot role="region" aria-label="我的名次">
-                <tr className="mine sticky-me">
-                  <td className="rank">{data.me.rank}</td>
-                  <td>
-                    <b>{data.me.username}（我）</b>
-                    {!inTop && <span className="small muted"> · 未进入前 100 名</span>}
-                    {recent && rankDiff !== 0 && <span className={rankDiff > 0 ? 'up' : 'down'}> {rankDiff > 0 ? `↑${rankDiff}` : `↓${-rankDiff}`}</span>}
-                  </td>
-                  <td style={{ textAlign: 'right', paddingRight: 20 }} className={data.me.score < 0 ? 'neg' : ''}><b>{data.me.score}</b></td>
-                </tr>
-              </tfoot>
-            </table>
+          {/* 列表在卡片内滚动；“我的名次”在滚动区域之外，固定显示在列表可见区域底部（FR-080、LF-017） */}
+          <div className="card lb-card" data-testid="leaderboard-card">
+            <div className="lb-scroll" data-testid="leaderboard-scroll">
+              <table className="list lb-table" aria-label="积分排行榜">
+                <LbCols />
+                <thead>
+                  <tr>
+                    <th className="rank">名次</th>
+                    <th>玩家</th>
+                    <th className="score">象棋积分</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {data.top.map((r) => {
+                    const mine = r.username === data.me.username;
+                    return (
+                      <tr key={r.username} className={mine ? 'mine' : ''} aria-current={mine ? 'true' : undefined}>
+                        <td className="rank">{r.rank}</td>
+                        <td className="name"><b>{r.username}{mine ? '（我）' : ''}</b></td>
+                        <td className={`score ${r.score < 0 ? 'neg' : ''}`}><b>{r.score}</b></td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+            <div className="lb-me" role="region" aria-label="我的名次">
+              <table className="list lb-table">
+                <LbCols />
+                <tbody>
+                  <tr className="mine">
+                    <td className="rank">{data.me.rank}</td>
+                    <td className="name">
+                      <b>{data.me.username}（我）</b>
+                      {!inTop && <span className="small muted"> · 未进入前 100 名</span>}
+                      {recent && rankDiff !== 0 && <span className={rankDiff > 0 ? 'up' : 'down'}> {rankDiff > 0 ? `↑${rankDiff}` : `↓${-rankDiff}`}</span>}
+                    </td>
+                    <td className={`score ${data.me.score < 0 ? 'neg' : ''}`}><b>{data.me.score}</b></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </>
       )}
     </main>
+  );
+}
+
+/** 两张表共用列宽，使“我的名次”行与列表对齐。 */
+function LbCols() {
+  return (
+    <colgroup>
+      <col style={{ width: 60 }} />
+      <col />
+      <col style={{ width: 120 }} />
+    </colgroup>
   );
 }

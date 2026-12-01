@@ -239,7 +239,11 @@ body.pk-bg { background: #1d2b26; }
 .seat.turn .box { border-color: #ffd666; box-shadow: 0 0 12px rgba(255,214,102,.6); }
 .seat.win .box { border-color: #6fdc8c; box-shadow: 0 0 14px rgba(111,220,140,.7); }
 .seat.fold { opacity: .45; }
-.seat .nm { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.seat .nm { font-size: 13px; font-weight: 600; white-space: nowrap; display: flex; justify-content: center; min-width: 0; }
+.seat .nm-text { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.seat .nm-me { flex: none; }
+.seat .tags { display: flex; justify-content: center; gap: 3px; margin: 2px 0 1px; line-height: 14px; }
+.seat .tags .badge { margin-left: 0; }
 .seat .stk { font-size: 13px; color: #ffd666; }
 .seat .st { font-size: 11px; color: #9fb5aa; min-height: 16px; }
 .seat .st.hand { color: #6fdc8c; }
@@ -263,8 +267,8 @@ body.pk-bg { background: #1d2b26; }
 .plog { max-height: 260px; overflow-y: auto; font-size: 12px; margin: 0; padding: 0; list-style: none; }
 .plog li { padding: 4px 0; border-bottom: 1px dashed #3d5a4c; }
 .plog .sys { color: #ffd666; }
-.note { position: absolute; left: 50%; transform: translateX(-50%); top: 25%; pointer-events: none; background: rgba(255,214,102,.95); color: #3b2c00;
-  padding: 6px 14px; border-radius: 6px; font-size: 13px; max-width: 92%; text-align: center; z-index: 5; }
+.note { display: block; width: fit-content; margin: 0 auto 10px; pointer-events: none; background: rgba(255,214,102,.95); color: #3b2c00;
+  padding: 6px 14px; border-radius: 6px; font-size: 13px; max-width: 100%; text-align: center; }
 .result-line { color: #6fdc8c; font-size: 13px; margin-top: 6px; }
 
 /* ---------- 排行榜 / 我的 ---------- */
@@ -275,7 +279,15 @@ body.pk-bg { background: #1d2b26; }
 .podium .avatar { width: 48px; height: 48px; font-size: 20px; margin: 6px 0; }
 .podium .p b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 td.rank, th.rank { width: 60px; text-align: center; font-weight: 700; color: #999; }
-.sticky-me td { position: sticky; bottom: 0; background: #fff8ec; border-top: 2px solid #e0a100; }
+.lb-card { padding: 0; display: flex; flex-direction: column; overflow: hidden; }
+/* 列表可见高度随窗口收缩，使打开页面时“我的名次”行不必滚动即可看到 */
+.lb-scroll { max-height: clamp(220px, calc(100vh - 460px), 560px); overflow: auto; }
+.lb-table { table-layout: fixed; }
+.lb-table thead th { position: sticky; top: 0; background: #fff; z-index: 1; }
+.lb-table td.name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb-table th.score, .lb-table td.score { text-align: right; padding-right: 20px; }
+.lb-me { flex: none; }
+.lb-me td { background: #fff8ec; border-top: 2px solid #e0a100; border-bottom: 0; }
 .up { color: #2e8b57; font-size: 12px; } .down { color: #c0392b; font-size: 12px; }
 .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
 .stat-card { background: #faf7f0; border-radius: 8px; padding: 18px; }
@@ -323,6 +335,7 @@ td.rank, th.rank { width: 60px; text-align: center; font-weight: 700; color: #99
   .card-x { width: 30px; height: 44px; font-size: 13px; }
   .card-x.sm { width: 24px; height: 34px; font-size: 11px; }
   .center { width: 80%; }
+  .result-line { font-size: 11px; line-height: 1.35; margin-top: 4px; }
   .podium { gap: 6px; }
   .podium .p { padding: 10px 6px; }
   .stats { grid-template-columns: 1fr; }

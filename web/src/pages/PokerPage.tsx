@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import type { Card, PokerView } from '../../../server/src/contract';
 import { api, ApiFailure, fmt, signed } from '../api';
+import { describeHandResult } from '../../../server/src/poker/result-text';
 import { useAuth } from '../auth';
 import { useChannel, useCountdown } from '../ws';
 import { Dialog } from '../components/Dialog';
@@ -116,7 +117,8 @@ export function PokerPage() {
   const live = ['preflop', 'flop', 'turn', 'river'].includes(v.stage);
   const mine = mySeat ? v.seats[mySeat - 1] : null;
   const inHand = live && mine && (mine.status === 'active' || mine.status === 'all-in');
-  const winnerSeats = new Set(v.lastResult && !live ? v.lastResult.winners.map((w) => w.seat) : []);
+  // 只把真正赢得底池的座位标为赢家；只拿回未被跟注部分的不算（LF-016）
+  const winnerSeats = new Set(v.lastResult && !live ? v.lastResult.pots.filter((p) => p.kind !== 'refund').flatMap((p) => p.winners.map((w) => w.seat)) : []);
 
   async function action(type: string, amount?: number) {
     setBusy(true);
@@ -147,15 +149,11 @@ export function PokerPage() {
     nav('/lobby');
   }
 
-  const resultLine = (() => {
-    if (live || !v.lastResult) return '';
-    const ws = v.lastResult.winners;
-    if (ws.length === 1) {
-      const w = ws[0];
-      return w.handName ? `${w.username} 以「${w.handName}」赢得底池 ${fmt(w.amount)}` : `${w.username} 赢得底池 ${fmt(w.amount)}`;
-    }
-    return `平分底池：${ws.map((w) => `${w.username} ${fmt(w.amount)}${w.handName ? `（${w.handName}）` : ''}`).join('、')}`;
-  })();
+  const resultLine = live || !v.lastResult ? '' : describeHandResult(v.lastResult.pots);
+  // 一手结束后，退回的未被跟注部分不算作底池（与结果文字一致，LF-016）
+  const ended = (v.stage === 'showdown' || v.stage === 'between-hands') && v.lastResult !== null;
+  const potList = ended ? v.lastResult!.pots.filter((p) => p.kind !== 'refund') : v.pots;
+  const potTotal = ended ? potList.reduce((a, p) => a + p.amount, 0) : v.totalPot;
 
   const note = (() => {
     if (msg) return msg;
@@ -181,9 +179,10 @@ export function PokerPage() {
         <div>
           <div className="table-area">
             <div className="felt" />
-            {note && <div className="note" role={msg ? 'alert' : 'status'}>{note}</div>}
             <div className="center">
-              <div className="pot" role="status" aria-label="底池">底池 {fmt(v.totalPot)}{v.pots.length > 1 ? `（${v.pots.map((p, i) => `${i === 0 ? '主池' : `边池${i}`} ${fmt(p.amount)}`).join(' · ')}）` : ''}</div>
+              {/* 提示在中央区域的文档流中、位于底池上方，任何宽度下都不压住底池（LF-013） */}
+              {note && <div className="note" role={msg ? 'alert' : 'status'}>{note}</div>}
+              <div className="pot" role="status" aria-label="底池">底池 {fmt(potTotal)}{potList.length > 1 ? `（${potList.map((p, i) => `${i === 0 ? '主池' : `边池${i}`} ${fmt(p.amount)}`).join(' · ')}）` : ''}</div>
               <ul className="board-cards" aria-label="公共牌">
                 {[0, 1, 2, 3, 4].map((i) =>
                   v.board[i] ? (
@@ -235,14 +234,21 @@ export function PokerPage() {
                     {s.holeCards ? s.holeCards.map((c) => <CardView key={c} c={c} sm />) : showBacks ? (<><CardView c="back" sm /><CardView c="back" sm /></>) : null}
                   </div>
                   <div className="box">
-                    <div className="nm">
-                      {!s.connected && '⚠ '}
-                      {s.username}
-                      {s.seat === mySeat ? '（我）' : ''}
-                      {s.isDealer && <span className="badge d" title="庄家">D</span>}
-                      {s.isSmallBlind && <span className="badge b" title="小盲">小盲</span>}
-                      {s.isBigBlind && <span className="badge b" title="大盲">大盲</span>}
+                    <div className="nm" title={s.username}>
+                      <span className="nm-text">
+                        {!s.connected && '⚠ '}
+                        {s.username}
+                      </span>
+                      {s.seat === mySeat && <span className="nm-me">（我）</span>}
                     </div>
+                    {/* 庄家与盲注标记单独一行，不随长用户名被截断（LF-013、FR-072） */}
+                    {(s.isDealer || s.isSmallBlind || s.isBigBlind) && (
+                      <div className="tags">
+                        {s.isDealer && <span className="badge d" title="庄家">D</span>}
+                        {s.isSmallBlind && <span className="badge b" title="小盲">小盲</span>}
+                        {s.isBigBlind && <span className="badge b" title="大盲">大盲</span>}
+                      </div>
+                    )}
                     <div className="stk">{fmt(s.stack)}</div>
                     <div className={`st ${s.handName && !live ? 'hand' : ''}`}>{stText}</div>
                     {isTurn && v.actDeadline && <SeatTimer deadline={v.actDeadline} serverNow={v.serverNow} />}

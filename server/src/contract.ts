@@ -167,6 +167,8 @@ export type PokerView = {
   lastResult: null | {
     handNo: number;
     winners: Array<{ seat: number; username: string; amount: number; handName: string | null }>;
+    /** 逐个底池的归属（只增字段，LF-016）：main 主池、side 边池、refund 无人跟注而退回的部分 */
+    pots: Array<{ kind: 'main' | 'side' | 'refund'; amount: number; winners: Array<{ seat: number; username: string; amount: number; handName: string | null }> }>;
     myDelta: number | null;
     balanceBefore: number | null;
     balanceAfter: number | null;

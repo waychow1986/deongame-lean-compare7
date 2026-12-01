@@ -301,6 +301,8 @@ type PokerView = {
                seat: number|null; username: string|null; amount: number|null; text: string }>;   // 最近 50 条
   lastResult: null | { handNo: number;
     winners: Array<{ seat: number; username: string; amount: number; handName: string|null }>;
+    pots: Array<{ kind: 'main'|'side'|'refund'; amount: number;   // 实现中只增的展示字段：逐个底池的归属，refund = 无人跟注而退回
+                  winners: Array<{ seat: number; username: string; amount: number; handName: string|null }> }>;
     myDelta: number|null; balanceBefore: number|null; balanceAfter: number|null;
     refillNextHand: boolean;   // 我的桌上筹码为 0，下一手自动补到 1000
     nextHandAt: number|null };

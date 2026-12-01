@@ -163,3 +163,41 @@ describe('poker hand (AC10, AC11, AC-022, AC-025)', () => {
     expect((await c.req<Me>('GET', '/api/me')).body.chipBalance).toBe(1000);
   });
 });
+
+describe('poker per-pot result (LF-016 verify feedback)', () => {
+  it('a split pot lists both winners under the one main pot', async () => {
+    const t = await headsUp(deck(['2c', '3d', '4c', '5d', '8h', 'As', 'Ks', 'Qs', '9h', 'Js', '9d', 'Ts']));
+    await act(t.sb, t.id, 'call');
+    await act(t.bb, t.id, 'check');
+    for (let i = 0; i < 3; i++) {
+      await act(t.bb, t.id, 'check');
+      await act(t.sb, t.id, 'check');
+    }
+    await (h.app.ctx.registry.get(t.id) as PokerRoom).settled();
+    const v = await state(t.sb, t.id);
+    expect(v.lastResult!.pots).toHaveLength(1);
+    expect(v.lastResult!.pots[0]).toMatchObject({ kind: 'main', amount: 20 });
+    expect(v.lastResult!.pots[0].winners.map((w) => w.amount)).toEqual([10, 10]);
+  });
+
+  it('all-in with unequal table stacks: the uncalled excess is reported as a refund, not as a share of the pot', async () => {
+    const t = await headsUp();
+    await act(t.sb, t.id, 'fold'); // 第 1 手：sb 995，bb 1005
+    await new Promise((r) => setTimeout(r, 5300));
+    let v = await state(t.a, t.id);
+    expect(v.handNo).toBe(2);
+    const toAct = () => state(t.a, t.id).then((x) => x.toActSeat);
+    for (let i = 0; i < 2; i++) {
+      const seat = await toAct();
+      if (!seat) break;
+      const who = (await state(t.a, t.id)).seats[seat - 1].username === t.a.username ? t.a : t.b;
+      expect((await act(who, t.id, 'allin')).status).toBe(200);
+    }
+    await (h.app.ctx.registry.get(t.id) as PokerRoom).settled();
+    v = await state(t.a, t.id);
+    const pots = v.lastResult!.pots;
+    expect(pots.map((p) => [p.kind, p.amount])).toEqual([['main', 1990], ['refund', 10]]);
+    expect(pots[1].winners).toEqual([expect.objectContaining({ username: t.bb.username, amount: 10 })]);
+    expect(v.log.some((l) => l.kind === 'win' && l.text.includes(`退回 ${t.bb.username} 未被跟注的 10`))).toBe(true);
+  });
+});

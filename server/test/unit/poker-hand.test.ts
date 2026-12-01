@@ -469,3 +469,46 @@ describe('Hand: leaving while all-in (FR-070)', () => {
     expect(pr(h.result, 2).delta).toBe(100);
   });
 });
+
+describe('Hand: per-pot awards (LF-016 verify feedback)', () => {
+  it('three-way all-in: main pot, side pot and an uncalled refund are reported separately', () => {
+    // dealer 1: SB 2, BB 3, UTG 1. Seat 1 (990) quads A, seat 2 (1000) full house, seat 3 (1010) two pair
+    const deck = makeDeck([['7h', '7d'] /*2*/, ['Kh', 'Qd'] /*3*/, ['Ah', 'Ad'] /*1*/], ['As', 'Ac', '7s', 'Kc', '2d']);
+    const h = new Hand({ players: players([1, 990], [2, 1000], [3, 1010]), dealerSeat: 1, smallBlind: 5, bigBlind: 10, deck });
+    ok(h, 1, 'allin'); ok(h, 2, 'allin'); ok(h, 3, 'allin');
+    expect(h.stage).toBe('complete');
+    const r = h.result!;
+    expect(r.awards).toEqual([
+      { amount: 2970, refund: false, shares: [{ seat: 1, amount: 2970 }] },
+      { amount: 20, refund: false, shares: [{ seat: 2, amount: 20 }] },
+      { amount: 10, refund: true, shares: [{ seat: 3, amount: 10 }] },
+    ]);
+    expect(pr(r, 1).handName).toBe('四条 A');
+    expect(sumDelta(r)).toBe(0);
+  });
+
+  it('a real split reports both shares in the same pot; a folded caller makes the top layer a won pot, not a refund', () => {
+    const split = new Hand({
+      players: players([1, 1000], [2, 1000]),
+      dealerSeat: 1, smallBlind: 5, bigBlind: 10,
+      deck: makeDeck([['2c', '3d'], ['4c', '5d']], ['As', 'Ks', 'Qs', 'Js', 'Ts']),
+    });
+    ok(split, 1, 'call'); ok(split, 2, 'check');
+    for (let i = 0; i < 3; i++) { ok(split, 2, 'check'); ok(split, 1, 'check'); }
+    expect(split.result!.awards).toEqual([{ amount: 20, refund: false, shares: [{ seat: 2, amount: 10 }, { seat: 1, amount: 10 }] }]);
+
+    // seat 1 short all-in; seat 3 calls the flop bet, then folds to the turn bet: the top layer was contested, so it is won, not refunded
+    const deck = makeDeck([['Kh', 'Kd'] /*2*/, ['Qh', 'Qd'] /*3*/, ['Ah', 'Ad'] /*1*/], ['2s', '7c', '9d', 'Jh', '3c']);
+    const h = new Hand({ players: players([1, 100], [2, 1000], [3, 1000]), dealerSeat: 1, smallBlind: 5, bigBlind: 10, deck });
+    ok(h, 1, 'allin'); ok(h, 2, 'call'); ok(h, 3, 'call');
+    ok(h, 2, 'raise', 200); ok(h, 3, 'call');
+    ok(h, 2, 'raise', 300); ok(h, 3, 'fold');
+    expect(h.stage).toBe('complete');
+    const r = h.result!;
+    expect(r.awards).toEqual([
+      { amount: 300, refund: false, shares: [{ seat: 1, amount: 300 }] },
+      { amount: 700, refund: false, shares: [{ seat: 2, amount: 700 }] },
+    ]);
+    expect(sumDelta(r)).toBe(0);
+  });
+});

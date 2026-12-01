@@ -33,6 +33,7 @@ type Seat = {
 type LastResult = {
   handNo: number;
   winners: Array<{ seat: number; username: string; amount: number; handName: string | null }>;
+  pots: NonNullable<PokerView['lastResult']>['pots'];
   deltas: Map<number, { delta: number; before: number | null; after: number | null }>;
   showdown: boolean;
 };
@@ -342,15 +343,33 @@ export class PokerRoom implements GameRoom {
       const won = r.players.find((p) => p.seat === seat)?.won ?? 0;
       if (s && s.member.userId === m.userId) s.stack = h.stack(seat) + won;
     }
-    const winners = r.winners.map((w) => ({ seat: w.seat, username: this.handUsers.get(w.seat)?.username ?? '', amount: w.amount, handName: w.handName }));
+    const uname = (seat: number) => this.handUsers.get(seat)?.username ?? '';
+    const handNameOf = (seat: number) => r.players.find((p) => p.seat === seat)?.handName ?? null;
+    const winners = r.winners.map((w) => ({ seat: w.seat, username: uname(w.seat), amount: w.amount, handName: w.handName }));
+    // 逐个底池的归属；无人跟注而退回的部分单独标为 refund（LF-016）
+    let potNo = 0;
+    const pots: LastResult['pots'] = r.awards.map((a) => ({
+      kind: a.refund ? 'refund' : potNo++ === 0 ? 'main' : 'side',
+      amount: a.amount,
+      winners: a.shares.map((x) => ({ seat: x.seat, username: uname(x.seat), amount: x.amount, handName: handNameOf(x.seat) })),
+    }));
+    // 牌局记录：赢得的部分按玩家合计，退回的部分单独记一条
+    const wonBySeat = new Map<number, number>();
+    for (const p of pots) if (p.kind !== 'refund') for (const x of p.winners) wonBySeat.set(x.seat, (wonBySeat.get(x.seat) ?? 0) + x.amount);
     for (const w of winners) {
+      const amt = wonBySeat.get(w.seat);
+      if (!amt) continue;
       this.addLog(
         'win',
         w.seat,
         w.username,
-        w.amount,
-        w.handName ? `${w.username} 以「${w.handName}」赢得 ${w.amount}` : `${w.username} 赢得底池 ${w.amount}（其他人都已弃牌）`,
+        amt,
+        w.handName ? `${w.username} 以「${w.handName}」赢得 ${amt}` : `${w.username} 赢得底池 ${amt}（其他人都已弃牌）`,
       );
+    }
+    for (const p of pots) {
+      if (p.kind !== 'refund') continue;
+      for (const x of p.winners) this.addLog('win', x.seat, x.username, x.amount, `退回 ${x.username} 未被跟注的 ${x.amount}`);
     }
     const deltas = new Map<number, { delta: number; before: number | null; after: number | null }>();
     const toSettle: Array<{ userId: number; delta: number }> = [];
@@ -361,7 +380,7 @@ export class PokerRoom implements GameRoom {
       toSettle.push({ userId: m.userId, delta: p.delta });
     }
     const showdown = r.players.some((p) => p.showCards);
-    this.lastResult = { handNo: this.handNo, winners, deltas, showdown };
+    this.lastResult = { handNo: this.handNo, winners, pots, deltas, showdown };
     this.nextHandAt = this.ctx.now() + BETWEEN_HANDS_MS;
     this.nextHandTimer = setTimeout(() => this.startHand(), BETWEEN_HANDS_MS);
     const handId = this.handId!;
@@ -473,6 +492,7 @@ export class PokerRoom implements GameRoom {
         ? {
             handNo: lr.handNo,
             winners: lr.winners,
+            pots: lr.pots,
             myDelta: myD ? myD.delta : null,
             balanceBefore: myD ? myD.before : null,
             balanceAfter: myD ? myD.after : null,

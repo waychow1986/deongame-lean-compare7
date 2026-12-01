@@ -13,6 +13,8 @@ export type HandResult = {
   pots: Array<{ amount: number; eligibleSeats: number[]; winners: number[] }>;
   players: Array<{ seat: number; invested: number; won: number; delta: number; handName: string | null; showCards: boolean }>;
   winners: Array<{ seat: number; amount: number; handName: string | null }>;
+  /** per pot, in the same order as `pots`: who got how much; `refund` = only the receiver put chips into it (uncalled excess returned) */
+  awards: Array<{ amount: number; refund: boolean; shares: Array<{ seat: number; amount: number }> }>;
 };
 export type HandOptions = { canCheck: boolean; callAmount: number; minRaiseTo: number; maxRaiseTo: number; allInAmount: number };
 
@@ -112,7 +114,7 @@ export class Hand {
     return this.ps.reduce((s, p) => s + p.invested, 0);
   }
   pots(): Array<{ amount: number; eligibleSeats: number[] }> {
-    return this.layerPots();
+    return this.layerPots().map(({ amount, eligibleSeats }) => ({ amount, eligibleSeats }));
   }
 
   options(seat: number): HandOptions | null {
@@ -313,23 +315,29 @@ export class Hand {
    * Pot layering by total investment. Non-folded all-in players cap a layer at their investment;
    * active players are uncapped. Folded chips are included but folded players are never eligible.
    */
-  private layerPots(): Array<{ amount: number; eligibleSeats: number[] }> {
+  private layerPots(): Array<{ amount: number; eligibleSeats: number[]; contributors: number[] }> {
     const live = this.ps.filter((p) => p.status !== 'folded');
     const cap = (p: PlayerState) => (p.status === 'all-in' ? p.invested : Infinity);
     const levels = [...new Set(live.map(cap))].sort((a, b) => a - b);
-    const pots: Array<{ amount: number; eligibleSeats: number[] }> = [];
+    const pots: Array<{ amount: number; eligibleSeats: number[]; contributors: number[] }> = [];
     let prev = 0;
     for (const L of levels) {
       const amount = this.ps.reduce((s, p) => s + Math.min(p.invested, L) - Math.min(p.invested, prev), 0);
       const eligibleSeats = live.filter((p) => cap(p) >= L).map((p) => p.seat);
-      if (amount > 0) pots.push({ amount, eligibleSeats });
+      const contributors = this.ps.filter((p) => p.invested > prev).map((p) => p.seat);
+      if (amount > 0) pots.push({ amount, eligibleSeats, contributors });
       prev = L;
     }
     // chips above the highest live cap (only possible from folded players when no live player is uncapped)
     const leftover = this.totalPot() - pots.reduce((s, p) => s + p.amount, 0);
     if (leftover > 0) {
-      if (pots.length > 0) pots[pots.length - 1]!.amount += leftover;
-      else pots.push({ amount: leftover, eligibleSeats: live.map((p) => p.seat) });
+      const top = levels.length > 0 ? levels[levels.length - 1]! : 0;
+      const extra = this.ps.filter((p) => p.invested > top).map((p) => p.seat);
+      const last = pots[pots.length - 1];
+      if (last) {
+        last.amount += leftover;
+        last.contributors = [...new Set([...last.contributors, ...extra])];
+      } else pots.push({ amount: leftover, eligibleSeats: live.map((p) => p.seat), contributors: extra });
     }
     return pots;
   }
@@ -350,6 +358,7 @@ export class Hand {
     for (let k = 1; k <= n; k++) order.set(this.ps[(dIdx + k) % n]!.seat, k);
 
     const won = new Map<number, number>(this.ps.map((p) => [p.seat, 0]));
+    const awards: HandResult['awards'] = [];
     const pots = this.layerPots().map((pot) => {
       let winners: number[];
       if (!showdown) {
@@ -368,10 +377,15 @@ export class Hand {
       }
       const share = Math.floor(pot.amount / winners.length);
       let odd = pot.amount - share * winners.length;
+      const shares: Array<{ seat: number; amount: number }> = [];
       for (const s of [...winners].sort((a, b) => order.get(a)! - order.get(b)!)) {
-        won.set(s, won.get(s)! + share + (odd > 0 ? 1 : 0));
+        const amt = share + (odd > 0 ? 1 : 0);
+        won.set(s, won.get(s)! + amt);
+        shares.push({ seat: s, amount: amt });
         if (odd > 0) odd--;
       }
+      const refund = winners.length === 1 && pot.contributors.length === 1 && pot.contributors[0] === winners[0];
+      awards.push({ amount: pot.amount, refund, shares });
       return { amount: pot.amount, eligibleSeats: pot.eligibleSeats, winners };
     });
 
@@ -389,6 +403,7 @@ export class Hand {
       winners: this.ps
         .filter((p) => won.get(p.seat)! > 0)
         .map((p) => ({ seat: p.seat, amount: won.get(p.seat)!, handName: handName(p.seat) })),
+      awards,
     };
     this.stage = 'complete';
   }
