@@ -145,12 +145,15 @@ export class XiangqiRoom implements GameRoom {
   }
 
   async leave(userId: number): Promise<void> {
-    const idx = this.players.findIndex((p) => p.member?.userId === userId);
+    let idx = this.players.findIndex((p) => p.member?.userId === userId);
     if (idx < 0) throw new ApiError('NOT_IN_ROOM');
     if (this.status === 'playing') {
       this.finish(this.colorOf(userId) === 'red' ? 'black' : 'red', 'resign');
     }
     await this.settling;
+    // 等待结算期间其他人可能已离开、列表已变化：重新查找自己的位置，已不在房间中就直接返回
+    idx = this.players.findIndex((p) => p.member?.userId === userId);
+    if (idx < 0 || this.ctx.registry.get(this.id) !== this) return;
     const reg = this.ctx.registry;
     if (this.kind === 'computer') {
       reg.remove(this.id);
