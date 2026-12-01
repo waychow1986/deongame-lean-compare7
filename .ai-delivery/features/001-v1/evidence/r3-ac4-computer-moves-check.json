@@ -1,0 +1,981 @@
+{
+  "genVsServer": {
+    "compared": 80,
+    "mismatch": 0,
+    "examples": []
+  },
+  "computerMoves": [
+    {
+      "game": 1,
+      "n": 2,
+      "move": "b7-b0",
+      "piece": "cannon",
+      "revealed": "rook",
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 44
+    },
+    {
+      "game": 1,
+      "n": 4,
+      "move": "b0-c0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "rook",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 38
+    },
+    {
+      "game": 1,
+      "n": 6,
+      "move": "i9-h9",
+      "piece": "rook",
+      "revealed": "elephant",
+      "captured": {
+        "type": "horse",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 40
+    },
+    {
+      "game": 1,
+      "n": 8,
+      "move": "c0-c3",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 38
+    },
+    {
+      "game": 1,
+      "n": 10,
+      "move": "c3-e3",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "cannon",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 41
+    },
+    {
+      "game": 1,
+      "n": 12,
+      "move": "e3-a3",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 43
+    },
+    {
+      "game": 1,
+      "n": 14,
+      "move": "a3-g3",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "cannon",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 42
+    },
+    {
+      "game": 1,
+      "n": 16,
+      "move": "g3-g0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 44
+    },
+    {
+      "game": 1,
+      "n": 18,
+      "move": "g0-f0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 38
+    },
+    {
+      "game": 1,
+      "n": 20,
+      "move": "f0-d0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "rook",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 42
+    },
+    {
+      "game": 1,
+      "n": 22,
+      "move": "f9-e8",
+      "piece": "advisor",
+      "revealed": "pawn",
+      "captured": {
+        "type": "elephant",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 46
+    },
+    {
+      "game": 1,
+      "n": 24,
+      "move": "d0-e0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 45
+    },
+    {
+      "game": 1,
+      "n": 26,
+      "move": "e0-f0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 41
+    },
+    {
+      "game": 1,
+      "n": 28,
+      "move": "f0-e0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 46
+    },
+    {
+      "game": 1,
+      "n": 30,
+      "move": "e0-f0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 41
+    },
+    {
+      "game": 1,
+      "n": 32,
+      "move": "f0-e0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 46
+    },
+    {
+      "game": 1,
+      "n": 34,
+      "move": "e0-f0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 41
+    },
+    {
+      "game": 1,
+      "n": 36,
+      "move": "f0-i0",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 39
+    },
+    {
+      "game": 1,
+      "n": 38,
+      "move": "i0-i2",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 40
+    },
+    {
+      "game": 1,
+      "n": 40,
+      "move": "i2-g2",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "elephant",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 37
+    },
+    {
+      "game": 2,
+      "n": 3,
+      "move": "a3-a4",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": null,
+      "legal": true,
+      "candidates": 36
+    },
+    {
+      "game": 2,
+      "n": 5,
+      "move": "a4-a5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "rook",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 37
+    },
+    {
+      "game": 2,
+      "n": 7,
+      "move": "b9-c9",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "rook",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 39
+    },
+    {
+      "game": 2,
+      "n": 9,
+      "move": "c9-d9",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 38
+    },
+    {
+      "game": 2,
+      "n": 11,
+      "move": "h2-e2",
+      "piece": "cannon",
+      "revealed": "rook",
+      "captured": null,
+      "legal": true,
+      "candidates": 38
+    },
+    {
+      "game": 2,
+      "n": 13,
+      "move": "e2-g2",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 31
+    },
+    {
+      "game": 2,
+      "n": 15,
+      "move": "a0-a5",
+      "piece": "rook",
+      "revealed": "advisor",
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 32
+    },
+    {
+      "game": 2,
+      "n": 17,
+      "move": "g2-g3",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "cannon",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 29
+    },
+    {
+      "game": 2,
+      "n": 19,
+      "move": "g3-g6",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 2,
+      "n": 21,
+      "move": "g6-g7",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 32
+    },
+    {
+      "game": 2,
+      "n": 23,
+      "move": "e0-e1",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 31
+    },
+    {
+      "game": 2,
+      "n": 25,
+      "move": "g7-g9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 32
+    },
+    {
+      "game": 2,
+      "n": 27,
+      "move": "g9-f9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 32
+    },
+    {
+      "game": 2,
+      "n": 29,
+      "move": "f9-e9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 2,
+      "n": 31,
+      "move": "e1-f1",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 2,
+      "n": 33,
+      "move": "e9-e5",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "elephant",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 2,
+      "n": 35,
+      "move": "e5-e6",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 32
+    },
+    {
+      "game": 2,
+      "n": 37,
+      "move": "i3-i4",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": null,
+      "legal": true,
+      "candidates": 33
+    },
+    {
+      "game": 2,
+      "n": 39,
+      "move": "a5-b4",
+      "piece": "advisor",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 34
+    },
+    {
+      "game": 2,
+      "n": 41,
+      "move": "i4-i5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "cannon",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 35
+    },
+    {
+      "game": 2,
+      "n": 43,
+      "move": "e6-e7",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 37
+    },
+    {
+      "game": 2,
+      "n": 45,
+      "move": "e7-f7",
+      "piece": "rook",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 34
+    },
+    {
+      "game": 2,
+      "n": 47,
+      "move": "b0-c2",
+      "piece": "horse",
+      "revealed": "elephant",
+      "captured": null,
+      "legal": true,
+      "candidates": 39
+    },
+    {
+      "game": 2,
+      "n": 49,
+      "move": "d9-e9",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 41
+    },
+    {
+      "game": 2,
+      "n": 51,
+      "move": "i5-i6",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 41
+    },
+    {
+      "game": 2,
+      "n": 53,
+      "move": "i6-i7",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 42
+    },
+    {
+      "game": 2,
+      "n": 55,
+      "move": "f7-f9",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 42
+    },
+    {
+      "game": 2,
+      "n": 57,
+      "move": "f9-f8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 37
+    },
+    {
+      "game": 2,
+      "n": 59,
+      "move": "f8-e8",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 43
+    },
+    {
+      "game": 3,
+      "n": 3,
+      "move": "h2-h9",
+      "piece": "cannon",
+      "revealed": "pawn",
+      "captured": {
+        "type": "cannon",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 36
+    },
+    {
+      "game": 3,
+      "n": 5,
+      "move": "b9-b6",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 25
+    },
+    {
+      "game": 3,
+      "n": 7,
+      "move": "h9-g9",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "cannon",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 31
+    },
+    {
+      "game": 3,
+      "n": 9,
+      "move": "g9-f9",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "advisor",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 31
+    },
+    {
+      "game": 3,
+      "n": 11,
+      "move": "c3-c4",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 29
+    },
+    {
+      "game": 3,
+      "n": 13,
+      "move": "b6-g6",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": true
+      },
+      "legal": true,
+      "candidates": 29
+    },
+    {
+      "game": 3,
+      "n": 15,
+      "move": "a0-a3",
+      "piece": "rook",
+      "revealed": "pawn",
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 3,
+      "n": 17,
+      "move": "g6-g4",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 22
+    },
+    {
+      "game": 3,
+      "n": 19,
+      "move": "g3-g4",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": {
+        "type": "rook",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 18
+    },
+    {
+      "game": 3,
+      "n": 21,
+      "move": "c4-c5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 18
+    },
+    {
+      "game": 3,
+      "n": 23,
+      "move": "g4-g5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 20
+    },
+    {
+      "game": 3,
+      "n": 25,
+      "move": "a3-a4",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 22
+    },
+    {
+      "game": 3,
+      "n": 27,
+      "move": "a4-a5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 22
+    },
+    {
+      "game": 3,
+      "n": 29,
+      "move": "b0-c2",
+      "piece": "horse",
+      "revealed": "elephant",
+      "captured": null,
+      "legal": true,
+      "candidates": 23
+    },
+    {
+      "game": 3,
+      "n": 31,
+      "move": "c0-e2",
+      "piece": "elephant",
+      "revealed": "horse",
+      "captured": null,
+      "legal": true,
+      "candidates": 24
+    },
+    {
+      "game": 3,
+      "n": 33,
+      "move": "d0-e1",
+      "piece": "advisor",
+      "revealed": "pawn",
+      "captured": null,
+      "legal": true,
+      "candidates": 25
+    },
+    {
+      "game": 3,
+      "n": 35,
+      "move": "a5-a6",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 23
+    },
+    {
+      "game": 3,
+      "n": 37,
+      "move": "i0-i1",
+      "piece": "rook",
+      "revealed": "cannon",
+      "captured": null,
+      "legal": true,
+      "candidates": 23
+    },
+    {
+      "game": 3,
+      "n": 39,
+      "move": "i1-i5",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": {
+        "type": "elephant",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 3,
+      "n": 41,
+      "move": "g5-h5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "horse",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 26
+    },
+    {
+      "game": 3,
+      "n": 43,
+      "move": "e0-d0",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 25
+    },
+    {
+      "game": 3,
+      "n": 45,
+      "move": "d0-e0",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 3,
+      "n": 47,
+      "move": "e0-d0",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 25
+    },
+    {
+      "game": 3,
+      "n": 49,
+      "move": "d0-e0",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 27
+    },
+    {
+      "game": 3,
+      "n": 51,
+      "move": "e0-d0",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 25
+    },
+    {
+      "game": 3,
+      "n": 53,
+      "move": "i5-f5",
+      "piece": "cannon",
+      "revealed": null,
+      "captured": {
+        "type": "elephant",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 28
+    },
+    {
+      "game": 3,
+      "n": 55,
+      "move": "c5-d5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 30
+    },
+    {
+      "game": 3,
+      "n": 57,
+      "move": "d5-e5",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 32
+    },
+    {
+      "game": 3,
+      "n": 59,
+      "move": "d0-e0",
+      "piece": "king",
+      "revealed": null,
+      "captured": null,
+      "legal": true,
+      "candidates": 29
+    },
+    {
+      "game": 3,
+      "n": 61,
+      "move": "e5-e6",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": false
+      },
+      "legal": true,
+      "candidates": 27
+    }
+  ],
+  "games": [
+    {
+      "game": 1,
+      "id": "gIRcy3YLET",
+      "me": "red",
+      "computerMoves": 20,
+      "reveals": 3,
+      "captures": 13,
+      "result": {
+        "winner": "black",
+        "reason": "checkmate",
+        "scoreChanges": [
+          {
+            "username": "v3caxmig9gmy",
+            "before": 0,
+            "after": -10
+          }
+        ]
+      }
+    },
+    {
+      "game": 2,
+      "id": "gIRcy3YLET",
+      "me": "black",
+      "computerMoves": 29,
+      "reveals": 5,
+      "captures": 14,
+      "result": {
+        "winner": "red",
+        "reason": "stalemate",
+        "scoreChanges": [
+          {
+            "username": "v3caxmig9gmy",
+            "before": -10,
+            "after": -20
+          }
+        ]
+      }
+    },
+    {
+      "game": 3,
+      "id": "gIRcy3YLET",
+      "me": "black",
+      "computerMoves": 30,
+      "reveals": 8,
+      "captures": 14,
+      "result": {
+        "winner": "red",
+        "reason": "resign",
+        "scoreChanges": [
+          {
+            "username": "v3caxmig9gmy",
+            "before": -20,
+            "after": -30
+          }
+        ]
+      }
+    }
+  ]
+}

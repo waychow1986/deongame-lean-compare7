@@ -1,0 +1,51 @@
+# 德州两人桌：AC10 AC11 AC-022 LF-013 LF-014 LF-015 LF-016 AC-025（第 3 轮，/tmp/vt3/pk1.mjs）
+玩家 A=v3jxq4qbuhjdx5hh（16 字符） B=v3bbf369wk63bdhk（16 字符） F=v3pf38k9e7za 旁观者 S=v3psp8a4s27f
+新账号 /api/me: {"id":771,"username":"v3bbf369wk63bdhk","score":0,"chipBalance":1000,"rank":1,"currentRoom":null}
+A 等待开局画面: DeonGame对战游戏大厅 / 大厅排行榜我的 / 象棋积分0 / 德州筹码1,000 / v / v3jxq4qbuhjdx5hh / ▾ / v3jxq4qbuhjdx5hh的房间 · 德州扑克 / 无限注 · 盲注 5 / 10 · 每次行动限时 30 秒 · 第 0 手 / 离开牌桌 / 等待其他玩家入座，至少 2 人入座自动开始 / 底池 0 / v3jxq4qbuhjdx5hh / （我） / 1,000 / 等待开局 / 空座 / 空座 / 空座 / 空座 / 空座 / 空座 / 空座 / 空座 / 等待其他玩家入座… / 我的筹码 / 桌上筹码 / 1,000 / 账号筹码余
+390 等待提示与底池: {"waitText":"等待其他玩家入座，至少 2 人入座自动开始","waitRect":[349.9375,381.4375],"potRect":[391.4375,420.4375],"overlaps":false,"scrollWidth":390}
+B 旁观（未入座）操作栏: 点击任意空座位入座，带入 1000 筹码
+B 入座弹窗: 入座 / 入座 5 号座，将带入 1000 筹码上桌。 / 你的账号筹码余额为 1,000。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 / 取消 / 确认入座（带入 1000）
+B 确认入座后 52ms 第 1 手开始：stage=preflop smallBlind=5 bigBlind=10
+第 1 手 庄 1 小盲 1 大盲 5；底池 15；A 视图底牌 [[1,["3c","Qd"]],[5,null]]；B 视图底牌 [[1,null],[5,["4c","5s"]]]
+B 入座后 桌上 990 余额 1000
+LF-013 A 1440 标记: [["座位 1","D",true,false,true],["座位 1","小盲",true,false,true],["座位 5","大盲",true,false,true]]
+LF-013 B 1440 标记: [["座位 1","D",true,false,true],["座位 1","小盲",true,false,true],["座位 5","大盲",true,false,true]]
+LF-013 A 390 标记: [["座位 1","D",true,false,true],["座位 1","小盲",true,false,true],["座位 5","大盲",true,false,true]] scrollWidth=390
+LF-013 B 390 标记: [["座位 1","D",true,false,true],["座位 1","小盲",true,false,true],["座位 5","大盲",true,false,true]] scrollWidth=390
+LF-014 小盲 A 操作栏按钮: ["v\nv3jxq4qbuhjdx5hh\n▾","离开牌桌","弃牌","跟注 5","加注","全下 995"]；倒计时 ⏱ 26 秒
+大盲抢先行动 -> 409 {"code":"NOT_YOUR_TURN","message":"还没轮到你","details":{}}
+小盲翻牌前过牌 -> 422 {"code":"ILLEGAL_ACTION","message":"现在不能过牌，需要跟注或弃牌","details":{"reason":"cannot-check"}}
+旁观者 S 视图底牌: [[1,null],[5,null]]
+第 1 手 小盲点“弃牌”：winners=[{"seat":5,"username":"v3bbf369wk63bdhk","amount":15,"handName":null}]；余额 A=995 B=1005
+第 1 手结束到第 2 手开始 4973ms（含轮询）
+第 2 手 小盲 B 弃牌；余额 A=1000 B=1000
+第 3 手（造数牌序）小盲 A 大盲 B；小盲底牌 ["As","Ad"] 大盲底牌 ["7c","2d"]
+F 手中入座弹窗: 入座 / 入座 8 号座，将带入 1000 筹码上桌。 / 你的账号筹码余额为 1,000。余额为 0 或负数也可以照常入座、照常带入 1000；输掉的筹码会继续从余额中扣除。 / 本手正在进行，你将从下一手开始参与，不需补盲注。 / 取消 / 确认入座（带入 1000）
+F 入座后：status=sitting-out-until-next-hand holeCards=null bet=0
+翻牌 ["Kh","9s","4c"]，轮到 5（大盲 5）
+大盲面对加注时按钮: ["v\nv3bbf369wk63bdhk\n▾","离开牌桌","弃牌","跟注 20","加注","全下 990"]
+turn board=["Kh","9s","4c","3h"]
+river board=["Kh","9s","4c","3h","Jd"]
+第 3 手结果: winners=[{"seat":1,"username":"v3jxq4qbuhjdx5hh","amount":60,"handName":"一对 A"}] pots=[{"kind":"main","amount":60,"winners":[{"seat":1,"username":"v3jxq4qbuhjdx5hh","amount":60,"handName":"一对 A"}]}]
+小盲 A 本手结果栏: 本手你 +30，账号筹码余额 1,000 → 1,030
+大盲 B 本手结果栏: 本手你 −30，账号筹码余额 1,000 → 970
+桌面结果文字（小盲视角）: v3jxq4qbuhjdx5hh 以「一对 A」赢得底池 60
+余额 A 1000→1030 B 1000→970
+第 3 手摊牌后大盲视图各座位: [{"seat":1,"u":"v3jxq4qbuhjdx5hh","hole":["As","Ad"],"handName":"一对 A","status":"waiting"},{"seat":5,"u":"v3bbf369wk63bdhk","hole":["7c","2d"],"handName":"高牌 K","status":"waiting"},{"seat":8,"u":"v3pf38k9e7za","hole":null,"handName":null,"status":"sitting-out-until-next-hand"}]
+第 4 手：在座 [1,5,8] 庄 5 小盲 8 大盲 1；F status=active bet=5 isSB=true isBB=false
+第 4 手结束 winners=[{"seat":5,"username":"v3bbf369wk63bdhk","amount":30,"handName":"一对 4"}]
+F 手与手之间离开：余额 990→990
+第 6 手（平分）board=["Ts","Js","Qs","Ks","As"] winners=[{"seat":1,"username":"v3jxq4qbuhjdx5hh","amount":10,"handName":"皇家同花顺"},{"seat":5,"username":"v3bbf369wk63bdhk","amount":10,"handName":"皇家同花顺"}]；桌面结果=平分底池：v3jxq4qbuhjdx5hh 10（皇家同花顺）、v3bbf369wk63bdhk 10（皇家同花顺）；余额 A 1015→1015 B 995→995
+A 本手结果栏: 本手你 0，账号筹码余额 1,015 → 1,015
+第 7 手开始桌上（含盲注）A=1015 B=995
+第 8 手：小盲 B 大盲 A；桌上（含盲注）{"A":1010,"B":1000}；筹码少的一方 B 全下、多的一方拿 AA
+全下方操作选项 allInAmount=995（桌上 995）
+对方跟注额 callAmount=990
+第 8 手结果 winners=[{"seat":1,"username":"v3jxq4qbuhjdx5hh","amount":2000,"handName":"一对 A"}] pots=[{"kind":"main","amount":2000,"winners":[{"seat":1,"username":"v3jxq4qbuhjdx5hh","amount":2000,"handName":"一对 A"}]}] 输方 refillNextHand=true
+输方 B 本手结果栏: 本手你 −1,000，账号筹码余额 1,000 → 0。下一手自动带入 1000，余额不另扣
+余额 A 1010→2010 B 1000→0
+桌面结果文字: v3jxq4qbuhjdx5hh 以「一对 A」赢得底池 2,000
+第 9 手开始：输光方桌上 1000（含盲注 10），余额 0；记录 ["v3bbf369wk63bdhk 桌上筹码输光，自动带入 1000（余额不另扣）"]
+页头: DeonGame对战游戏大厅 / 大厅排行榜我的 / 象棋积分0 / 德州筹码2,010 / v / v3jxq4qbuhjdx5hh / ▾ / v3jxq4qbuhjdx5hh的房间 · 德州扑克
+AC-025 德州推送扫描: {"frames":185,"otherHoleCardsShown":42,"violations":0,"holeCardsOfOthersInFoldedHands1and2":false,"spectatorFramesWithAnyHoleCards":0}
+cleanup done

@@ -1,0 +1,65 @@
+{
+  "loginOk": {
+    "status": 200,
+    "data": {
+      "id": 676,
+      "username": "v3a4ayzmtrg3",
+      "score": 0,
+      "chipBalance": 1000,
+      "rank": 3,
+      "currentRoom": null
+    }
+  },
+  "loginWrong": {
+    "status": 401,
+    "data": {
+      "error": {
+        "code": "INVALID_CREDENTIALS",
+        "message": "用户名或密码错误",
+        "details": {}
+      }
+    }
+  },
+  "loginNoUser": {
+    "status": 401,
+    "data": {
+      "error": {
+        "code": "INVALID_CREDENTIALS",
+        "message": "用户名或密码错误",
+        "details": {}
+      }
+    }
+  },
+  "registerDuplicate": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "USERNAME_TAKEN",
+        "message": "该用户名已被注册",
+        "details": {
+          "fields": {
+            "username": "该用户名已被注册"
+          }
+        }
+      }
+    }
+  },
+  "meAfterDuplicate": {
+    "id": 676,
+    "username": "v3a4ayzmtrg3",
+    "score": 0,
+    "chipBalance": 1000,
+    "rank": 3,
+    "currentRoom": null
+  },
+  "meUnauth": {
+    "status": 401,
+    "data": {
+      "error": {
+        "code": "UNAUTHENTICATED",
+        "message": "请先登录",
+        "details": {}
+      }
+    }
+  }
+}

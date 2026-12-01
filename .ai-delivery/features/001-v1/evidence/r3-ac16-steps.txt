@@ -1,0 +1,12 @@
+# AC16 德州超时 / 掉线自动过牌、自动弃牌（第 3 轮，/tmp/vt3/pktimer.mjs，真实时间等待）
+第 1 手：小盲 1 号 v3tazr89ze5v，大盲 5 号 v3tbg2ma8vjf
+小盲跟注后轮到大盲：toActSeat=5 canCheck=true actDeadline-serverNow=29997ms
+大盲页面倒计时（第 5 秒）: ⏱ 25 秒；小盲页面看到的轮到者倒计时: ⏱ 25 秒
+30.1 秒后 stage=flop；大盲 lastAction={"type":"check","amount":0,"auto":true}；记录=["系统自动：v3tbg2ma8vjf 超时，自动过牌"]
+牌局记录（大盲页面）: 系统自动：v3tbg2ma8vjf 超时，自动过牌 | 翻牌：梅花J 红桃3 黑桃J | v3tazr89ze5v 跟注 5 | v3tbg2ma8vjf 下大盲 10 | v3tazr89ze5v 下小盲 5 | 第 1 手开始，庄家 1 号座 | v3tbg2ma8vjf 入座 5 号座，带入 1000 | v3tazr89ze5v 入座 1 号座，带入 1000
+第 2 手：双方关闭页面，connected=[[1,false],[5,false]]；轮到 5 号（小盲 5），小盲 canCheck=false
+30.0 秒后：stage=between-hands lastResult=[{"seat":1,"username":"v3tazr89ze5v","amount":15,"handName":null}]；记录=["auto-fold:系统自动：v3tbg2ma8vjf 超时，自动弃牌","win:v3tazr89ze5v 赢得底池 15（其他人都已弃牌）"]
+再过 4.9 秒第 3 手开始 handNo=3 stage=preflop
+A 重新打开页面后牌局记录: v3tbg2ma8vjf 下大盲 10 | v3tazr89ze5v 下小盲 5 | 第 3 手开始，庄家 1 号座 | v3tazr89ze5v 赢得底池 15（其他人都已弃牌） | 系统自动：v3tbg2ma8vjf 超时，自动弃牌 | v3tazr89ze5v 下大盲 10 | v3tbg2ma8vjf 下小盲 5 | 第 2 手开始，庄家 5 号座 | v3tbg2ma8vjf 以「两对 J、6」赢得 20 | 摊牌 | v3tazr89ze5v 过牌 | v3tbg2ma8vjf 过牌 | 河牌：方块6 | v3tazr89ze5v 过牌 | v3tbg2ma8vjf 过牌 | 转牌：红桃6 | v3tazr89ze5v 过牌 | v3tbg2ma8vjf 过牌 | 系统自动：v3tbg2ma8vjf 超时，自动过牌 | 翻牌：梅花J 红桃3 黑桃J | v3tazr89ze5v 跟注 5 | v3tbg2ma8vjf 下大盲 10 | v3tazr89ze5v 下小盲 5 | 第 1 手开始，庄家 1 号座 | v3tbg2ma8vjf 入座 5 号座，带入 1000 | 
+B 座位显示: ⚠ v3tbg2ma8vjf / 大盲 / 995 / 掉线中 / 10
+cleanup done

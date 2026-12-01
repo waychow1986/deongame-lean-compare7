@@ -1,0 +1,413 @@
+{
+  "roomId": "5FW97oIxf4",
+  "game": "poker",
+  "name": "v3tazr89ze5v的房间",
+  "version": 21,
+  "serverNow": 1796117641312,
+  "smallBlind": 5,
+  "bigBlind": 10,
+  "actionSeconds": 30,
+  "handNo": 3,
+  "stage": "preflop",
+  "seats": [
+    {
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "stack": 990,
+      "bet": 5,
+      "status": "active",
+      "connected": false,
+      "isDealer": true,
+      "isSmallBlind": true,
+      "isBigBlind": false,
+      "holeCards": [
+        "4h",
+        "Kc"
+      ],
+      "handName": null,
+      "lastAction": {
+        "type": "blind",
+        "amount": 5,
+        "auto": false
+      }
+    },
+    {
+      "seat": 2,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 3,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 4,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "stack": 995,
+      "bet": 10,
+      "status": "active",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": true,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": {
+        "type": "blind",
+        "amount": 10,
+        "auto": false
+      }
+    },
+    {
+      "seat": 6,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 7,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 8,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    },
+    {
+      "seat": 9,
+      "username": null,
+      "stack": 0,
+      "bet": 0,
+      "status": "empty",
+      "connected": false,
+      "isDealer": false,
+      "isSmallBlind": false,
+      "isBigBlind": false,
+      "holeCards": null,
+      "handName": null,
+      "lastAction": null
+    }
+  ],
+  "board": [],
+  "pots": [
+    {
+      "amount": 15,
+      "eligibleSeats": [
+        1,
+        5
+      ]
+    }
+  ],
+  "totalPot": 15,
+  "toActSeat": 1,
+  "actDeadline": 1796117671294,
+  "me": {
+    "seat": 1,
+    "stack": 990,
+    "chipBalance": 995,
+    "options": {
+      "canCheck": false,
+      "callAmount": 5,
+      "minRaiseTo": 20,
+      "maxRaiseTo": 995,
+      "allInAmount": 990
+    }
+  },
+  "log": [
+    {
+      "at": 1796117567977,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 1000,
+      "text": "v3tazr89ze5v 入座 1 号座，带入 1000"
+    },
+    {
+      "at": 1796117569738,
+      "handNo": 0,
+      "kind": "join",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 1000,
+      "text": "v3tbg2ma8vjf 入座 5 号座，带入 1000"
+    },
+    {
+      "at": 1796117569739,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 1 手开始，庄家 1 号座"
+    },
+    {
+      "at": 1796117569739,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 5,
+      "text": "v3tazr89ze5v 下小盲 5"
+    },
+    {
+      "at": 1796117569739,
+      "handNo": 1,
+      "kind": "blind",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 10,
+      "text": "v3tbg2ma8vjf 下大盲 10"
+    },
+    {
+      "at": 1796117569748,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 5,
+      "text": "v3tazr89ze5v 跟注 5"
+    },
+    {
+      "at": 1796117599748,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "翻牌：梅花J 红桃3 黑桃J"
+    },
+    {
+      "at": 1796117599748,
+      "handNo": 1,
+      "kind": "auto-check",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": null,
+      "text": "系统自动：v3tbg2ma8vjf 超时，自动过牌"
+    },
+    {
+      "at": 1796117600761,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 0,
+      "text": "v3tbg2ma8vjf 过牌"
+    },
+    {
+      "at": 1796117600868,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 0,
+      "text": "v3tazr89ze5v 过牌"
+    },
+    {
+      "at": 1796117600868,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "转牌：红桃6"
+    },
+    {
+      "at": 1796117600974,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 0,
+      "text": "v3tbg2ma8vjf 过牌"
+    },
+    {
+      "at": 1796117601080,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 0,
+      "text": "v3tazr89ze5v 过牌"
+    },
+    {
+      "at": 1796117601080,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "河牌：方块6"
+    },
+    {
+      "at": 1796117601187,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 0,
+      "text": "v3tbg2ma8vjf 过牌"
+    },
+    {
+      "at": 1796117601293,
+      "handNo": 1,
+      "kind": "action",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 0,
+      "text": "v3tazr89ze5v 过牌"
+    },
+    {
+      "at": 1796117601293,
+      "handNo": 1,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "摊牌"
+    },
+    {
+      "at": 1796117601293,
+      "handNo": 1,
+      "kind": "win",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 20,
+      "text": "v3tbg2ma8vjf 以「两对 J、6」赢得 20"
+    },
+    {
+      "at": 1796117606293,
+      "handNo": 2,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 2 手开始，庄家 5 号座"
+    },
+    {
+      "at": 1796117606293,
+      "handNo": 2,
+      "kind": "blind",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 5,
+      "text": "v3tbg2ma8vjf 下小盲 5"
+    },
+    {
+      "at": 1796117606293,
+      "handNo": 2,
+      "kind": "blind",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 10,
+      "text": "v3tazr89ze5v 下大盲 10"
+    },
+    {
+      "at": 1796117636293,
+      "handNo": 2,
+      "kind": "auto-fold",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": null,
+      "text": "系统自动：v3tbg2ma8vjf 超时，自动弃牌"
+    },
+    {
+      "at": 1796117636293,
+      "handNo": 2,
+      "kind": "win",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 15,
+      "text": "v3tazr89ze5v 赢得底池 15（其他人都已弃牌）"
+    },
+    {
+      "at": 1796117641294,
+      "handNo": 3,
+      "kind": "stage",
+      "seat": null,
+      "username": null,
+      "amount": null,
+      "text": "第 3 手开始，庄家 1 号座"
+    },
+    {
+      "at": 1796117641294,
+      "handNo": 3,
+      "kind": "blind",
+      "seat": 1,
+      "username": "v3tazr89ze5v",
+      "amount": 5,
+      "text": "v3tazr89ze5v 下小盲 5"
+    },
+    {
+      "at": 1796117641294,
+      "handNo": 3,
+      "kind": "blind",
+      "seat": 5,
+      "username": "v3tbg2ma8vjf",
+      "amount": 10,
+      "text": "v3tbg2ma8vjf 下大盲 10"
+    }
+  ],
+  "lastResult": null
+}

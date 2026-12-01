@@ -1,0 +1,11 @@
+# 象棋：困毙重放（AC9）、多局随机（AC5）、推送扫描（AC-025）第 3 轮，/tmp/vt3/xq3.mjs
+困毙重放：双方标准排列（造数），红=v3sacsthf4fs 黑=v3sbdpwfhb8r；按第 1 轮离线搜索得到的 75 步逐步提交
+重放 75 步，失败 0；终局 status=ended result={"winner":"red","reason":"stalemate","scoreChanges":[{"username":"v3sacsthf4fs","before":0,"after":10},{"username":"v3sbdpwfhb8r","before":0,"after":-10}]} inCheck=null 黑方棋子=[{"at":"e9","color":"black","covered":false,"type":"king","positionType":null}] 黑方合法走法数=0
+黑方结果面板: 失败 / 黑方无子可走（困毙） / 积分 0 → -10（−10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+红方结果面板: 胜利 / 黑方无子可走（困毙） / 积分 0 → 10（+10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+AC5 第 1 局 开局盖子 type 非 null=0；红方兵位翻开 cannon(red)、cannon(red)、pawn(red)、pawn(red)；黑方卒位翻开 pawn(black)、horse(black)、pawn(black)、rook(black)
+AC5 第 2 局 开局盖子 type 非 null=0；红方兵位翻开 cannon(red)、pawn(red)、pawn(red)、elephant(red)；黑方卒位翻开 horse(black)、advisor(black)、horse(black)、pawn(black)
+AC5 第 3 局 开局盖子 type 非 null=0；红方兵位翻开 advisor(red)、rook(red)、cannon(red)、rook(red)；黑方卒位翻开 pawn(black)、horse(black)、pawn(black)、pawn(black)
+AC5 三局翻开序列互不相同=true
+AC-025 两名玩家页面收到的 room 推送扫描: {"frames":83,"coveredPieceEntries":1888,"coveredWithNonNullType":0,"coveredWithExtraKeys":0}
+cleanup done

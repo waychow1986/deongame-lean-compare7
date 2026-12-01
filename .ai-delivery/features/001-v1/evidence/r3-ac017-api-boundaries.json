@@ -1,0 +1,175 @@
+[
+  {
+    "label": "用户名 1 字符",
+    "username": "x",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "用户名 2 字符",
+    "username": "vi",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "用户名 16 字符",
+    "username": "v32aidn7kgn0d4dh",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "用户名 17 字符",
+    "username": "v3rvrzi880xoohbox",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "中文用户名",
+    "username": "测试fy9c",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "16 个汉字",
+    "username": "测测测测测测测测测测测测测测测试",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "17 个汉字",
+    "username": "测测测测测测测测测测测测测测测测测",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "下划线",
+    "username": "v3_fbrbgc",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "连字符",
+    "username": "v3-7457qv",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "空格",
+    "username": "v3 8payui",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "emoji",
+    "username": "v3😀p9xce9",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "全角字母",
+    "username": "v3ａｂlx5fcm",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "username": "用户名需为 2～16 位，只能包含中文、英文字母、数字和下划线"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "密码 5 位",
+    "username": "v3p59l4oxm",
+    "passwordLen": 5,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "password": "密码需为 6～20 位"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "密码 6 位",
+    "username": "v3p647hwk0",
+    "passwordLen": 6,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "密码 20 位",
+    "username": "v3p20ix7aeb",
+    "passwordLen": 20,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "密码 21 位",
+    "username": "v3p21m2hi5o",
+    "passwordLen": 21,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "password": "密码需为 6～20 位"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "确认密码不一致",
+    "username": "v3cf0lkdxr",
+    "passwordLen": 8,
+    "status": 400,
+    "code": "VALIDATION_FAILED",
+    "fields": {
+      "confirmPassword": "两次输入的密码不一致"
+    },
+    "loginAfter": 401
+  },
+  {
+    "label": "大小写 原",
+    "username": "v3Casedq6bd0",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  },
+  {
+    "label": "大小写 只差大小写（A-01）",
+    "username": "v3casedq6bd0",
+    "passwordLen": 8,
+    "status": 201,
+    "loginAfter": 200
+  }
+]

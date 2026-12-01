@@ -1,0 +1,146 @@
+[
+  {
+    "game": 1,
+    "red": [
+      {
+        "at": "a3",
+        "revealed": "cannon",
+        "color": "red"
+      },
+      {
+        "at": "c3",
+        "revealed": "cannon",
+        "color": "red"
+      },
+      {
+        "at": "g3",
+        "revealed": "pawn",
+        "color": "red"
+      },
+      {
+        "at": "i3",
+        "revealed": "pawn",
+        "color": "red"
+      }
+    ],
+    "black": [
+      {
+        "at": "a6",
+        "revealed": "pawn",
+        "color": "black"
+      },
+      {
+        "at": "c6",
+        "revealed": "horse",
+        "color": "black"
+      },
+      {
+        "at": "g6",
+        "revealed": "pawn",
+        "color": "black"
+      },
+      {
+        "at": "i6",
+        "revealed": "rook",
+        "color": "black"
+      }
+    ],
+    "coveredNonNullAtStart": 0
+  },
+  {
+    "game": 2,
+    "red": [
+      {
+        "at": "a3",
+        "revealed": "cannon",
+        "color": "red"
+      },
+      {
+        "at": "c3",
+        "revealed": "pawn",
+        "color": "red"
+      },
+      {
+        "at": "g3",
+        "revealed": "pawn",
+        "color": "red"
+      },
+      {
+        "at": "i3",
+        "revealed": "elephant",
+        "color": "red"
+      }
+    ],
+    "black": [
+      {
+        "at": "a6",
+        "revealed": "horse",
+        "color": "black"
+      },
+      {
+        "at": "c6",
+        "revealed": "advisor",
+        "color": "black"
+      },
+      {
+        "at": "g6",
+        "revealed": "horse",
+        "color": "black"
+      },
+      {
+        "at": "i6",
+        "revealed": "pawn",
+        "color": "black"
+      }
+    ],
+    "coveredNonNullAtStart": 0
+  },
+  {
+    "game": 3,
+    "red": [
+      {
+        "at": "a3",
+        "revealed": "advisor",
+        "color": "red"
+      },
+      {
+        "at": "c3",
+        "revealed": "rook",
+        "color": "red"
+      },
+      {
+        "at": "g3",
+        "revealed": "cannon",
+        "color": "red"
+      },
+      {
+        "at": "i3",
+        "revealed": "rook",
+        "color": "red"
+      }
+    ],
+    "black": [
+      {
+        "at": "a6",
+        "revealed": "pawn",
+        "color": "black"
+      },
+      {
+        "at": "c6",
+        "revealed": "horse",
+        "color": "black"
+      },
+      {
+        "at": "g6",
+        "revealed": "pawn",
+        "color": "black"
+      },
+      {
+        "at": "i6",
+        "revealed": "pawn",
+        "color": "black"
+      }
+    ],
+    "coveredNonNullAtStart": 0
+  }
+]

@@ -1,0 +1,24 @@
+# AC15 象棋超时 / 掉线判负（第 3 轮，脚本 /tmp/vt3/ac15.mjs，真实时间等待）
+T2 room ej980qYG2a black v3t2b5p4t8nt closed page at t=0
+T1 room q0aqwKbpAM red=v3t1b7kjzbq8 black=v3t1a4vbg9wa status=playing turn=red turnDeadline-serverNow=59996ms
+T4 computer game HPeo4fEkie player v3t4cgs6vr2p closed page
+T3 room GlxkAn04LA black closed page; t=3s black connected=false
+T2 t=5s black connected=false disconnectDeadline-serverNow=54997ms
+T2 red page 对手连接状态: ● 已掉线，60 秒内未回来判负 55
+T3 t=25s black reopened: status=playing connected=true disconnectDeadline=null
+T3 black hint: 轮到你走棋
+T3 black moves a6-a5 -> 200
+T2 t=25s red moves a0-a1 -> 200; black turnDeadline-serverNow=59999ms
+T1 t=30s red page 我的步时="30秒" status=playing
+T1 t=57s status=playing
+T2 t=58s status=playing
+T2 t=63s status=ended result={"winner":"red","reason":"disconnect","scoreChanges":[{"username":"v3t2a3ispryc","before":0,"after":10},{"username":"v3t2b5p4t8nt","before":0,"after":-10}]}
+T1 t=63s status=ended result={"winner":"black","reason":"timeout","scoreChanges":[{"username":"v3t1b7kjzbq8","before":0,"after":-10},{"username":"v3t1a4vbg9wa","before":0,"after":10}]}
+T2 red dialog: 胜利 /  / 黑方掉线超过 60 秒未回来，判负 /  / 积分 0 → 10（+10） /  / 排行榜名次已同步更新 /  / 返回大厅 / 查看棋盘 / 再来一局
+T2 /api/me red=10 black=-10
+T1 red dialog: 失败 /  / 红方超过 60 秒未走棋，超时判负 /  / 积分 0 → -10（−10） /  / 排行榜名次已同步更新 /  / 返回大厅 / 查看棋盘 / 再来一局
+T1 black dialog: 胜利 /  / 红方超过 60 秒未走棋，超时判负 /  / 积分 0 → 10（+10） /  / 排行榜名次已同步更新 /  / 返回大厅 / 查看棋盘 / 再来一局
+T1 /api/me red=-10 black=10
+T4 t=66s status=ended result={"winner":"black","reason":"timeout","scoreChanges":[{"username":"v3t4cgs6vr2p","before":0,"after":-10}]} me.score=-10
+T3 t=85s after disconnect: status=playing result=null
+cleanup done

@@ -1,0 +1,7 @@
+# AC-025 / SEC-005 补充：非房间成员读取房间状态、公开接口返回的字段（第 3 轮，/tmp/vt3/ac25.mjs）
+非成员读象棋房间状态 -> 403 {"error":{"code":"NOT_IN_ROOM","message":"你不在这个房间中","details":{}}}
+非成员读德州房间状态 -> 403 {"error":{"code":"NOT_IN_ROOM","message":"你不在这个房间中","details":{}}}
+未登录读房间状态 -> 401 {"error":{"code":"UNAUTHENTICATED","message":"请先登录","details":{}}}
+房间列表 RoomSummary 字段 ["id","game","kind","name","host","players","capacity","status","joinable","createdAt"]，host 字段 ["username","score"]
+排行榜行字段 ["rank","username","score"]
+德州翻牌前 C 自己的视图底牌 [{"seat":1,"u":"v3zoe8bp8p38","hole":null},{"seat":2,"u":"v3zcxxe2fvbr","hole":["Tc","5h"]}]

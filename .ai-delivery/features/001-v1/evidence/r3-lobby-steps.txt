@@ -1,0 +1,41 @@
+# AC2 / AC-018 / AC-019 / LF-004～LF-007 / LF-010（部分）第 3 轮，脚本 /tmp/vt3/lobby.mjs
+当前房间数 象棋=0 德州=0
+象棋空列表: 
+德州空列表 body 片段: 0 桌对局中 / ♜ 中国象棋 · 盲棋 / 除将帅外棋子随机盖上，走一步翻一枚；翻开的象、士可以过河。每步限时 60 秒。 / 开房间和电脑下一局 / 0 桌进行中 / ♠ 德州扑克 / 无限注，2～9 人一桌。每次入座带入 1000 筹码，余额可以为负，随时可继续玩。每次行动限时 30 秒。 / 开房间 / 德州扑克 · 房间列表 / 全部只看可加入 / 列表自动刷新 · 按创建时间从新到旧 / ♠ / 现在还没有房间 / 开一个房间 / 我的信息 / v / v3lphn3uxfm6 / 排行榜第 1 名 / 象棋积分 / 0 / 德州筹码余额 / 1,000 / 积分排行榜 / 全部 › / 1 / w / waychow / 0 / 1 / e / e2eahh3pdffq / 0 / 1 / e / e2eft2zhgoev / 0 / 1 / e / e2eraksp3y1l / 0 / 1 / e / e2es01lyhvt6 / 0 / 1 / v / v3lphn3uxfm6（我） / 0
+390 lobby hscroll {"scrollWidth":390,"clientWidth":390}
+开房弹窗（象棋）: 开一个象棋盲棋房间 / 游戏 /  中国象棋 · 盲棋（2 人） 德州扑克（2～9 人） / 房间名称 / 自动生成，不需填写 / 开房后等待另一位玩家加入；两人都点「准备」后开局，执红执黑随机决定。 / 取消 / 开房间
+弹窗中的游戏选项: [" 中国象棋 · 盲棋（2 人）"," 德州扑克（2～9 人）"]
+开房弹窗（切到德州）: 开一个德州扑克房间 / 游戏 /  中国象棋 · 盲棋（2 人） 德州扑克（2～9 人） / 房间名称 / 自动生成，不需填写 / 开房后你自动入座并带入 1000 筹码；盲注 小盲 5 / 大盲 10；至少 2 人入座即自动开始。 / 取消 / 开房间
+P 开房 -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/mCVNy5CwIo
+Q 大厅未刷新，66ms 内出现该房间行: true; 行文本=v3lphn3uxfm6的房间 v3lphn3uxfm6 (0) 1 / 2 等待对手 加入
+LF-010 P 等待对手画面: 等待对手加入… / 黑方被吃的棋子 / 暂无 / 带「盖」的是被吃时还盖着的棋子，吃掉后双方都能看到真实身份。 / 盲棋规则 / · 将帅明放，其余 15 枚随机打乱后盖上 / · 盖着的棋子按所在位置原本的棋子走第一步，走完即翻开 / · 翻开后按真实身份走，象、士可以过河 / · 每步限时 60 秒，超时或掉线 60 秒未回判负 / · 赢 +10，输 −10，和棋 0 / 楚　河 / 汉　界 / 等待对手加入… / 房间已出现在大厅列表中，其他玩家可以加入。 / 开房者离开时房间解散 / 等待对手加入 / v / v3lphn3uxfm6（我） / 积分 0 / 60秒 · 等待 / 红方被吃的棋子 / 暂无 / 走棋记录 / 还没有走棋
+Q 点“加入” -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/mCVNy5CwIo 同一房间=true
+C 大厅（未刷新）该行: v3lphn3uxfm6的房间 v3lphn3uxfm6 (0) 2 / 2 已满 已满；按钮 disabled=true
+C 切到“只看可加入”后该行数量: 0
+C 经接口加入满员房间 -> 409 {"error":{"code":"ROOM_FULL","message":"该房间刚刚满员，无法加入","details":{}}}
+LF-010 对手到齐后 P 画面: v / v3lqchm3irw4 / 积分 0 / 60秒 · 等待 / 黑方被吃的棋子 / 暂无 / 带「盖」的是被吃时还盖着的棋子，吃掉后双方都能看到真实身份。 / 盲棋规则 / · 将帅明放，其余 15 枚随机打乱后盖上 / · 盖着的棋子按所在位置原本的棋子走第一步，走完即翻开 / · 翻开后按真实身份走，象、士可以过河 / · 每步限时 60 秒，超时或掉线 60 秒未回判负 / · 赢 +10，输 −10，和棋 0 / 楚　河 / 汉　界 / 对手已到齐：v3lphn3uxfm6 vs v3lqchm3irw4 / 双方都点「准备」后开局，执红执黑随机决定，红方先走。 / 我 未准备v3lqchm3irw4 未准备 / 准备 / 等待双方准备 / v / v3lphn3uxfm6（我） / 积分 0 / 60秒 · 等待 / 红方被吃的棋子 / 暂无 / 走棋记录 / 还没有走
+只有 P 准备: status=ready ready=[true,false] turn=null
+Q 画面（P 已准备）: v / v3lphn3uxfm6 / 积分 0 / 60秒 · 等待 / 黑方被吃的棋子 / 暂无 / 带「盖」的是被吃时还盖着的棋子，吃掉后双方都能看到真实身份。 / 盲棋规则 / · 将帅明放，其余 15 枚随机打乱后盖上 / · 盖着的棋子按所在位置原本的棋子走第一步，走完即翻开 / · 翻开后按真实身份走，象、士可以过河 / · 每步限时 60 秒，超时或掉线 60 秒未回判负 / · 赢 +10，输 −10，和棋 0 / 楚　河 / 汉　界 / 对手已到齐：v3lphn3uxfm6 vs v3lqchm3irw4 / 双方都点「准备」后开局，执红执黑随机决定，红方先走。 / v3lp
+房间摘要（一方准备）: {"id":"mCVNy5CwIo","game":"xiangqi","kind":"online","name":"v3lphn3uxfm6的房间","host":{"username":"v3lphn3uxfm6","score":0},"players":2,"capacity":2,"status":"ready","joinable":false,"createdAt":1796116850764}
+双方准备: status=playing colors=["v3lphn3uxfm6:black","v3lqchm3irw4:red"] turn=red
+C 大厅该行（开局后）: v3lphn3uxfm6的房间 v3lphn3uxfm6 (0) 2 / 2 对局中 已满
+Q（对局中）打开大厅，提示条: ["你正在「v3lphn3uxfm6的房间」（中国象棋 · 盲棋）中，同一时间只能在一个房间。回到对局"]
+Q 点“和电脑下一局” -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby 提示条=["你正在「v3lphn3uxfm6的房间」（中国象棋 · 盲棋）中，同一时间只能在一个房间回到对局"]
+Q 开德州房 -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby 提示条=["你正在「v3lphn3uxfm6的房间」中，同一时间只能在一个房间。回到对局"]
+Q 点“回到对局” -> https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/xiangqi/mCVNy5CwIo
+F 页面停收大厅推送后，E 已加入；F 仍显示: v3ldpu4za98f的房间 v3ldpu4za98f (0) 1 / 2 等待对手 加入
+F 点“加入” -> url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby 提示条=["该房间刚刚满员，无法加入。请选择其他房间或自己开一个。"]
+G 等待对手时离开: 离开前列表中=true leave=204 离开后列表中=false
+A-02 两人到齐未开局、开房者离开 204: 列表中=false I.url=https://cand-a938f589d9ed.eastus2.cloudapp.azure.com/lobby I.currentRoom=null 提示=["房主已离开，房间已解散"]
+LF-004 卡片: 1 桌对局中 / ♜ 中国象棋 · 盲棋 / 除将帅外棋子随机盖上，走一步翻一枚；翻开的象、士可以过河。每步限时 60 秒。 / 开房间和电脑下一局 || 0 桌进行中 / ♠ 德州扑克 / 无限注，2～9 人一桌。每次入座带入 1000 筹码，余额可以为负，随时可继续玩。每次行动限时 30 秒。 / 开房间
+LF-005 象棋表格: 房间	房主（积分）	人数	状态	 / v3ldpu4za98f的房间	v3ldpu4za98f (0)	2 / 2	已满	已满 / v3lphn3uxfm6的房间	v3lphn3uxfm6 (0)	2 / 2	对局中	已满
+LF-005 德州表格: 房间	房主	人数	状态	 / v3lk62qvfcmf的房间	v3lk62qvfcmf	1 / 9	等待开局	加入
+390 hscroll {"scrollWidth":390,"clientWidth":390}
+接口房间顺序（createdAt 降序？）[["v3ldpu4za98f的房间","ready",1796116862183],["v3lphn3uxfm6的房间","playing",1796116850764]]
+8 人在座: {"id":"QGmXw8mLLn","game":"poker","kind":"online","name":"v3n0279brwnt的房间","host":{"username":"v3n0279brwnt","score":0},"players":8,"capacity":9,"status":"poker-playing","joinable":true,"createdAt":1796116875591}
+9 人在座: {"id":"QGmXw8mLLn","game":"poker","kind":"online","name":"v3n0279brwnt的房间","host":{"username":"v3n0279brwnt","score":0},"players":9,"capacity":9,"status":"full","joinable":false,"createdAt":1796116875591}
+第 10 人加入 -> 409 {"error":{"code":"ROOM_FULL","message":"该房间刚刚满员，无法加入","details":{}}}
+座位: [[1,"v3n0279brwnt","active"],[2,"v3n1285bjddn","active"],[3,"v3n2irbnnbig","sitting-out-until-next-hand"],[4,"v3n3tb994qke","sitting-out-until-next-hand"],[5,"v3n4i9jmmyp2","sitting-out-until-next-hand"],[6,"v3n5wijhgph2","sitting-out-until-next-hand"],[7,"v3n6b76uggru","sitting-out-until-next-hand"],[8,"v3n74egaiyj5","sitting-out-until-next-hand"],[9,"v3n8mfv2mq89","sitting-out-until-next-hand"]]
+第 10 人大厅该行: v3n0279brwnt的房间 v3n0279brwnt 9 / 9 已满 已满 按钮 disabled=true
+9 人全部离开后德州房间仍在列表: false
+cleanup done

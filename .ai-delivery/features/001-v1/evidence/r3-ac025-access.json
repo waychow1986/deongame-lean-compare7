@@ -1,0 +1,92 @@
+{
+  "outsiderXiangqiState": {
+    "status": 403,
+    "data": {
+      "error": {
+        "code": "NOT_IN_ROOM",
+        "message": "你不在这个房间中",
+        "details": {}
+      }
+    }
+  },
+  "outsiderPokerState": {
+    "status": 403,
+    "data": {
+      "error": {
+        "code": "NOT_IN_ROOM",
+        "message": "你不在这个房间中",
+        "details": {}
+      }
+    }
+  },
+  "roomListXiangqi": {
+    "rooms": [
+      {
+        "id": "KjUGYK7U0d",
+        "game": "xiangqi",
+        "kind": "online",
+        "name": "v3zairf7gsn4的房间",
+        "host": {
+          "username": "v3zairf7gsn4",
+          "score": 0
+        },
+        "players": 2,
+        "capacity": 2,
+        "status": "playing",
+        "joinable": false,
+        "createdAt": 1796118019054
+      }
+    ]
+  },
+  "leaderboardRowKeys": [
+    "rank",
+    "username",
+    "score"
+  ],
+  "pokerOwnView": [
+    {
+      "seat": 1,
+      "u": "v3zoe8bp8p38",
+      "hole": null
+    },
+    {
+      "seat": 2,
+      "u": "v3zcxxe2fvbr",
+      "hole": [
+        "Tc",
+        "5h"
+      ]
+    }
+  ],
+  "pokerStateKeys": [
+    "roomId",
+    "game",
+    "name",
+    "version",
+    "serverNow",
+    "smallBlind",
+    "bigBlind",
+    "actionSeconds",
+    "handNo",
+    "stage",
+    "seats",
+    "board",
+    "pots",
+    "totalPot",
+    "toActSeat",
+    "actDeadline",
+    "me",
+    "log",
+    "lastResult"
+  ],
+  "unauthState": {
+    "status": 401,
+    "data": {
+      "error": {
+        "code": "UNAUTHENTICATED",
+        "message": "请先登录",
+        "details": {}
+      }
+    }
+  }
+}

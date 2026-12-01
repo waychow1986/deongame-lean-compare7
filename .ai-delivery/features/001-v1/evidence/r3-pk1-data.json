@@ -1,0 +1,393 @@
+{
+  "hand1Views": {
+    "A": [
+      {
+        "seat": 1,
+        "u": "v3jxq4qbuhjdx5hh",
+        "hole": [
+          "3c",
+          "Qd"
+        ],
+        "stack": 995,
+        "bet": 5,
+        "d": true,
+        "sb": true,
+        "bb": false
+      },
+      {
+        "seat": 2,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      },
+      {
+        "seat": 3,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      },
+      {
+        "seat": 4,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      },
+      {
+        "seat": 5,
+        "u": "v3bbf369wk63bdhk",
+        "hole": null,
+        "stack": 990,
+        "bet": 10,
+        "d": false,
+        "sb": false,
+        "bb": true
+      },
+      {
+        "seat": 6,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      },
+      {
+        "seat": 7,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      },
+      {
+        "seat": 8,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      },
+      {
+        "seat": 9,
+        "u": null,
+        "hole": null,
+        "stack": 0,
+        "bet": 0,
+        "d": false,
+        "sb": false,
+        "bb": false
+      }
+    ],
+    "B": [
+      {
+        "seat": 1,
+        "u": "v3jxq4qbuhjdx5hh",
+        "hole": null
+      },
+      {
+        "seat": 2,
+        "u": null,
+        "hole": null
+      },
+      {
+        "seat": 3,
+        "u": null,
+        "hole": null
+      },
+      {
+        "seat": 4,
+        "u": null,
+        "hole": null
+      },
+      {
+        "seat": 5,
+        "u": "v3bbf369wk63bdhk",
+        "hole": [
+          "4c",
+          "5s"
+        ]
+      },
+      {
+        "seat": 6,
+        "u": null,
+        "hole": null
+      },
+      {
+        "seat": 7,
+        "u": null,
+        "hole": null
+      },
+      {
+        "seat": 8,
+        "u": null,
+        "hole": null
+      },
+      {
+        "seat": 9,
+        "u": null,
+        "hole": null
+      }
+    ]
+  },
+  "badges1440A": [
+    {
+      "seat": "座位 1",
+      "badge": "D",
+      "rect": [
+        547,
+        597,
+        17,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "梅花3 / 方块Q / v3jxq4qbuhjdx5hh / （我） / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 1",
+      "badge": "小盲",
+      "rect": [
+        567,
+        597,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "梅花3 / 方块Q / v3jxq4qbuhjdx5hh / （我） / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 5",
+      "badge": "大盲",
+      "rect": [
+        470,
+        187,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "v3bbf369wk63bdhk / 大盲 / 990 / 盲注 10 / 10"
+    }
+  ],
+  "badges1440B": [
+    {
+      "seat": "座位 1",
+      "badge": "D",
+      "rect": [
+        634,
+        187,
+        17,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "v3jxq4qbuhjdx5hh / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 1",
+      "badge": "小盲",
+      "rect": [
+        654,
+        187,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "v3jxq4qbuhjdx5hh / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 5",
+      "badge": "大盲",
+      "rect": [
+        557,
+        597,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "梅花4 / 黑桃5 / v3bbf369wk63bdhk / （我） / 大盲 / 990 / 盲注 10 / 10"
+    }
+  ],
+  "badges390A": [
+    {
+      "seat": "座位 1",
+      "badge": "D",
+      "rect": [
+        170,
+        603,
+        17,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "梅花3 / 方块Q / v3jxq4qbuhjdx5hh / （我） / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 1",
+      "badge": "小盲",
+      "rect": [
+        190,
+        603,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "梅花3 / 方块Q / v3jxq4qbuhjdx5hh / （我） / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 5",
+      "badge": "大盲",
+      "rect": [
+        144,
+        259,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "v3bbf369wk63bdhk / 大盲 / 990 / 盲注 10 / 10"
+    }
+  ],
+  "badges390B": [
+    {
+      "seat": "座位 1",
+      "badge": "D",
+      "rect": [
+        206,
+        259,
+        17,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "v3jxq4qbuhjdx5hh / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 1",
+      "badge": "小盲",
+      "rect": [
+        226,
+        259,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "v3jxq4qbuhjdx5hh / D / 小盲 / 995 / 盲注 5 / 5"
+    },
+    {
+      "seat": "座位 5",
+      "badge": "大盲",
+      "rect": [
+        180,
+        603,
+        30,
+        14
+      ],
+      "inViewport": true,
+      "clipped": false,
+      "hitOk": true,
+      "seatText": "梅花4 / 黑桃5 / v3bbf369wk63bdhk / （我） / 大盲 / 990 / 盲注 10 / 10"
+    }
+  ],
+  "bbActsEarly": {
+    "status": 409,
+    "data": {
+      "error": {
+        "code": "NOT_YOUR_TURN",
+        "message": "还没轮到你",
+        "details": {}
+      }
+    }
+  },
+  "sbCheckIllegal": {
+    "status": 422,
+    "data": {
+      "error": {
+        "code": "ILLEGAL_ACTION",
+        "message": "现在不能过牌，需要跟注或弃牌",
+        "details": {
+          "reason": "cannot-check"
+        }
+      }
+    }
+  },
+  "spectatorView": [
+    [
+      1,
+      null
+    ],
+    [
+      5,
+      null
+    ]
+  ],
+  "hand3Showdown": [
+    {
+      "seat": 1,
+      "u": "v3jxq4qbuhjdx5hh",
+      "hole": [
+        "As",
+        "Ad"
+      ],
+      "handName": "一对 A",
+      "status": "waiting"
+    },
+    {
+      "seat": 5,
+      "u": "v3bbf369wk63bdhk",
+      "hole": [
+        "7c",
+        "2d"
+      ],
+      "handName": "高牌 K",
+      "status": "waiting"
+    },
+    {
+      "seat": 8,
+      "u": "v3pf38k9e7za",
+      "hole": null,
+      "handName": null,
+      "status": "sitting-out-until-next-hand"
+    }
+  ],
+  "frameScan": {
+    "frames": 185,
+    "otherHoleCardsShown": 42,
+    "violations": 0,
+    "holeCardsOfOthersInFoldedHands1and2": false,
+    "spectatorFramesWithAnyHoleCards": 0
+  }
+}

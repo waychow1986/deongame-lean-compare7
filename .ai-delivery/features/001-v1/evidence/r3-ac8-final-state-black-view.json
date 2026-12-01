@@ -1,0 +1,593 @@
+{
+  "roomId": "HPzXShdb3I",
+  "game": "xiangqi",
+  "kind": "online",
+  "name": "v3xpnkbqmatk的房间",
+  "version": 20,
+  "serverNow": 1796117079997,
+  "status": "playing",
+  "me": {
+    "color": "black",
+    "drawOffersLeft": 3
+  },
+  "players": [
+    {
+      "username": "v3xpnkbqmatk",
+      "isComputer": false,
+      "score": 0,
+      "color": "black",
+      "ready": false,
+      "connected": true,
+      "disconnectDeadline": null
+    },
+    {
+      "username": "v3xqes2pxmg2",
+      "isComputer": false,
+      "score": 0,
+      "color": "red",
+      "ready": false,
+      "connected": true,
+      "disconnectDeadline": null
+    }
+  ],
+  "board": [
+    {
+      "at": "a0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    },
+    {
+      "at": "b0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "c0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "d0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "e0",
+      "color": "red",
+      "covered": false,
+      "type": "king",
+      "positionType": null
+    },
+    {
+      "at": "f0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "g0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "h0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "i0",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    },
+    {
+      "at": "h2",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "c3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "g3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "i3",
+      "color": "red",
+      "covered": true,
+      "type": null,
+      "positionType": "pawn"
+    },
+    {
+      "at": "g4",
+      "color": "black",
+      "covered": false,
+      "type": "pawn",
+      "positionType": null
+    },
+    {
+      "at": "i4",
+      "color": "black",
+      "covered": false,
+      "type": "pawn",
+      "positionType": null
+    },
+    {
+      "at": "e5",
+      "color": "black",
+      "covered": false,
+      "type": "pawn",
+      "positionType": null
+    },
+    {
+      "at": "a6",
+      "color": "red",
+      "covered": false,
+      "type": "horse",
+      "positionType": null
+    },
+    {
+      "at": "c6",
+      "color": "red",
+      "covered": false,
+      "type": "advisor",
+      "positionType": null
+    },
+    {
+      "at": "a7",
+      "color": "black",
+      "covered": false,
+      "type": "rook",
+      "positionType": null
+    },
+    {
+      "at": "b7",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "h7",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "cannon"
+    },
+    {
+      "at": "e8",
+      "color": "red",
+      "covered": false,
+      "type": "elephant",
+      "positionType": null
+    },
+    {
+      "at": "b9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "c9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "d9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "e9",
+      "color": "black",
+      "covered": false,
+      "type": "king",
+      "positionType": null
+    },
+    {
+      "at": "f9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "advisor"
+    },
+    {
+      "at": "g9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "elephant"
+    },
+    {
+      "at": "h9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "horse"
+    },
+    {
+      "at": "i9",
+      "color": "black",
+      "covered": true,
+      "type": null,
+      "positionType": "rook"
+    }
+  ],
+  "turn": "black",
+  "turnDeadline": 1796117139072,
+  "inCheck": null,
+  "legalMoves": [
+    {
+      "from": "g4",
+      "to": "g3"
+    },
+    {
+      "from": "g4",
+      "to": "h4"
+    },
+    {
+      "from": "g4",
+      "to": "f4"
+    },
+    {
+      "from": "i4",
+      "to": "i3"
+    },
+    {
+      "from": "i4",
+      "to": "h4"
+    },
+    {
+      "from": "e5",
+      "to": "e4"
+    },
+    {
+      "from": "a7",
+      "to": "a6"
+    },
+    {
+      "from": "a7",
+      "to": "a8"
+    },
+    {
+      "from": "a7",
+      "to": "a9"
+    },
+    {
+      "from": "b7",
+      "to": "b1"
+    },
+    {
+      "from": "b7",
+      "to": "b2"
+    },
+    {
+      "from": "b7",
+      "to": "b3"
+    },
+    {
+      "from": "b7",
+      "to": "b4"
+    },
+    {
+      "from": "b7",
+      "to": "b5"
+    },
+    {
+      "from": "b7",
+      "to": "b6"
+    },
+    {
+      "from": "b7",
+      "to": "b8"
+    },
+    {
+      "from": "b7",
+      "to": "c7"
+    },
+    {
+      "from": "b7",
+      "to": "d7"
+    },
+    {
+      "from": "b7",
+      "to": "e7"
+    },
+    {
+      "from": "b7",
+      "to": "f7"
+    },
+    {
+      "from": "b7",
+      "to": "g7"
+    },
+    {
+      "from": "h7",
+      "to": "h0"
+    },
+    {
+      "from": "h7",
+      "to": "h3"
+    },
+    {
+      "from": "h7",
+      "to": "h4"
+    },
+    {
+      "from": "h7",
+      "to": "h5"
+    },
+    {
+      "from": "h7",
+      "to": "h6"
+    },
+    {
+      "from": "h7",
+      "to": "h8"
+    },
+    {
+      "from": "h7",
+      "to": "c7"
+    },
+    {
+      "from": "h7",
+      "to": "d7"
+    },
+    {
+      "from": "h7",
+      "to": "e7"
+    },
+    {
+      "from": "h7",
+      "to": "f7"
+    },
+    {
+      "from": "h7",
+      "to": "g7"
+    },
+    {
+      "from": "h7",
+      "to": "i7"
+    },
+    {
+      "from": "b9",
+      "to": "c7"
+    },
+    {
+      "from": "c9",
+      "to": "e7"
+    },
+    {
+      "from": "d9",
+      "to": "e8"
+    },
+    {
+      "from": "e9",
+      "to": "e8"
+    },
+    {
+      "from": "f9",
+      "to": "e8"
+    },
+    {
+      "from": "g9",
+      "to": "i7"
+    },
+    {
+      "from": "g9",
+      "to": "e7"
+    },
+    {
+      "from": "h9",
+      "to": "g7"
+    },
+    {
+      "from": "h9",
+      "to": "i7"
+    },
+    {
+      "from": "i9",
+      "to": "i5"
+    },
+    {
+      "from": "i9",
+      "to": "i6"
+    },
+    {
+      "from": "i9",
+      "to": "i7"
+    },
+    {
+      "from": "i9",
+      "to": "i8"
+    }
+  ],
+  "captured": {
+    "red": [],
+    "black": [
+      {
+        "type": "pawn",
+        "wasCovered": true
+      },
+      {
+        "type": "elephant",
+        "wasCovered": true
+      }
+    ]
+  },
+  "moves": [
+    {
+      "n": 1,
+      "color": "red",
+      "from": "b2",
+      "to": "b4",
+      "piece": "cannon",
+      "revealed": "horse",
+      "captured": null
+    },
+    {
+      "n": 2,
+      "color": "black",
+      "from": "g6",
+      "to": "g5",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": null
+    },
+    {
+      "n": 3,
+      "color": "red",
+      "from": "b4",
+      "to": "a6",
+      "piece": "horse",
+      "revealed": null,
+      "captured": {
+        "type": "pawn",
+        "wasCovered": true
+      }
+    },
+    {
+      "n": 4,
+      "color": "black",
+      "from": "i6",
+      "to": "i5",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": null
+    },
+    {
+      "n": 5,
+      "color": "red",
+      "from": "a3",
+      "to": "a4",
+      "piece": "pawn",
+      "revealed": "elephant",
+      "captured": null
+    },
+    {
+      "n": 6,
+      "color": "black",
+      "from": "e6",
+      "to": "e5",
+      "piece": "pawn",
+      "revealed": "pawn",
+      "captured": null
+    },
+    {
+      "n": 7,
+      "color": "red",
+      "from": "a4",
+      "to": "c6",
+      "piece": "elephant",
+      "revealed": null,
+      "captured": {
+        "type": "elephant",
+        "wasCovered": true
+      }
+    },
+    {
+      "n": 8,
+      "color": "black",
+      "from": "g5",
+      "to": "g4",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null
+    },
+    {
+      "n": 9,
+      "color": "red",
+      "from": "c6",
+      "to": "e8",
+      "piece": "elephant",
+      "revealed": null,
+      "captured": null
+    },
+    {
+      "n": 10,
+      "color": "black",
+      "from": "i5",
+      "to": "i4",
+      "piece": "pawn",
+      "revealed": null,
+      "captured": null
+    },
+    {
+      "n": 11,
+      "color": "red",
+      "from": "e3",
+      "to": "e4",
+      "piece": "pawn",
+      "revealed": "advisor",
+      "captured": null
+    },
+    {
+      "n": 12,
+      "color": "black",
+      "from": "a9",
+      "to": "a8",
+      "piece": "rook",
+      "revealed": "rook",
+      "captured": null
+    },
+    {
+      "n": 13,
+      "color": "red",
+      "from": "e4",
+      "to": "d5",
+      "piece": "advisor",
+      "revealed": null,
+      "captured": null
+    },
+    {
+      "n": 14,
+      "color": "black",
+      "from": "a8",
+      "to": "a7",
+      "piece": "rook",
+      "revealed": null,
+      "captured": null
+    },
+    {
+      "n": 15,
+      "color": "red",
+      "from": "d5",
+      "to": "c6",
+      "piece": "advisor",
+      "revealed": null,
+      "captured": null
+    }
+  ],
+  "drawOffer": null,
+  "lastDrawRejectedBy": null,
+  "result": null
+}

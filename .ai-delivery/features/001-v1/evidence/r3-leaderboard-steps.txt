@@ -1,0 +1,22 @@
+# 排行榜：AC14 AC-024 LF-017（第 3 轮，/tmp/vt3/lb.mjs）
+接口 top 行数=100；按积分降序=true；名次 = 1 + 积分更高人数=true；W 的 me={"rank":116,"username":"v3lbwrki4s3h","score":-20}；前 3=[{"rank":1,"username":"v3mx2gydw398","score":10},{"rank":1,"username":"v3mbiskpeqga","score":10},{"rank":1,"username":"v3mheuh4wdth","score":10}]；分数分布=[["0",88],["10",12]]
+W 1440 打开: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[823,871],"viewportH":900,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":0,"scrollH":4635,"rows":100,"scrollWidth":1440}
+W 1440 列表滚到中部: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[823,871],"viewportH":900,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":2318,"scrollH":4635,"rows":100,"scrollWidth":1440}
+W 1440 列表滚到末尾: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[823,871],"viewportH":900,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":4195,"scrollH":4635,"rows":100,"scrollWidth":1440}
+页面文字（前 300 字）: 积分排行榜 · 中国象棋（盲棋） / 按象棋积分从高到低排列，每局结算后实时更新。显示前 100 名；积分相同名次并列。 / 🥈 / v / v3mbiskpeqga / 10 / 第 1 名 / 🥇 / v / v3mx2gydw398 / 10 / 第 1 名 / 🥉 / v / v3mheuh4wdth / 10 / 第 1 名 / 名次	玩家	象棋积分 / 1	v3mx2gydw398	10 / 1	v3mbiskpeqga	10 / 1	v3mheuh4wdth	10 / 1	v3mbfixgjzw5	10 / 1	v3m8ugpurpxd	10 / 1	v3mxdngksky
+表格列: ["名次","玩家","象棋积分"]
+W 1366 打开: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[691,739],"viewportH":768,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":0,"scrollH":4635,"rows":100,"scrollWidth":1366}
+W 1366 列表滚到中部: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[691,739],"viewportH":768,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":2318,"scrollH":4635,"rows":100,"scrollWidth":1366}
+W 1366 列表滚到末尾: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[691,739],"viewportH":768,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":4327,"scrollH":4635,"rows":100,"scrollWidth":1366}
+W 390 打开: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[788,828],"viewportH":844,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":0,"scrollH":3835,"rows":100,"scrollWidth":390}
+W 390 列表滚到中部: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[788,828],"viewportH":844,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":1918,"scrollH":3835,"rows":100,"scrollWidth":390}
+W 390 列表滚到末尾: {"myRankText":"116\tv3lbwrki4s3h（我） · 未进入前 100 名\t-20","rect":[788,828],"viewportH":844,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":3451,"scrollH":3835,"rows":100,"scrollWidth":390}
+P 结算前：me={"rank":13,"username":"v3lbppajp6a4","score":0} /api/me rank=13
+P 结果面板: 胜利 / 黑方认输 / 积分 0 → 10（+10） / 排行榜名次已同步更新 / 返回大厅 / 查看棋盘 / 再来一局
+P 结算后：me={"rank":1,"username":"v3lbppajp6a4","score":10}；Q me={"rank":103,"username":"v3lbqyvs47yb","score":-10}
+P 排行榜页上方: 积分排行榜 · 中国象棋（盲棋） /  / 按象棋积分从高到低排列，每局结算后实时更新。显示前 100 名；积分相同名次并列。 /  / 你刚赢了一局：积分 0 → 10，名次 第 13 名 → 第 1 名 ↑12 / 🥈
+P 我的名次: {"myRankText":"1\tv3lbppajp6a4（我） ↑12\t10","rect":[880,928],"viewportH":900,"fullyVisible":false,"hitInside":false,"inScrollArea":false,"scrollTop":0,"scrollH":4635,"rows":100,"scrollWidth":1440}
+P 高亮行: ["1\tv3lbppajp6a4（我）\t10"]
+P 390: {"myRankText":"1\tv3lbppajp6a4（我）\t10","rect":[788,828],"viewportH":844,"fullyVisible":true,"hitInside":true,"inScrollArea":false,"scrollTop":0,"scrollH":3835,"rows":100,"scrollWidth":390} hscroll {"scrollWidth":390,"clientWidth":390}
+W 页面表格行数=100 前 5=["1 v3lbppajp6a4 10","1 v3mx2gydw398 10","1 v3mbiskpeqga 10","1 v3mheuh4wdth 10","1 v3mbfixgjzw5 10"] 末 3=["14 v3mnpzxng36c 0","14 v3mpd9m6f3ib 0","14 v3merw75ss9t 0"]
+cleanup done
