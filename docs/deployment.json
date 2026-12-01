@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "web",
+      "description": "DeonGame 单体服务：网页前端静态文件、REST 接口 /api/*、实时推送 WebSocket /api/ws；房间与进行中的对局在本进程内存中（单实例）。",
+      "build": { "context": ".", "file": "Dockerfile" },
+      "port": 8080,
+      "healthPath": "/healthz",
+      "exposed": true
+    }
+  ],
+  "testIdentities": [
+    {
+      "name": "E2E_HOOKS_TOKEN",
+      "purpose": "端到端用例与独立核验调用测试环境造数入口（指定下一局盲棋的盖子排列、指定下一手德州的牌序、删除测试自己注册的账号）时放在请求头 X-Test-Hooks-Token 中的令牌；服务端用应用机密 TEST_HOOKS_TOKEN_SHA256 校验。测试账号由用例经公开注册接口自行创建，不需要预置账号。"
+    }
+  ],
+  "operations": {
+    "errorLogRules": [
+      {
+        "name": "app-error-log",
+        "kind": "structured",
+        "field": "level",
+        "values": [ "error", "fatal" ],
+        "messageField": "msg",
+        "severity": "high"
+      },
+      {
+        "name": "uncaught-crash-output",
+        "kind": "pattern",
+        "pattern": "^(?<message>[A-Za-z]*Error: .*)$",
+        "severity": "high"
+      }
+    ]
+  }
+}
