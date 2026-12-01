@@ -1,0 +1,20 @@
+{
+  "schemaVersion" : 2,
+  "cases" : [ {
+    "id" : "SMK-001",
+    "title" : "账号注册、登录、错误密码与重复用户名（AC1、AC-017）",
+    "command" : "npm ci --no-audit --no-fund && npx playwright test e2e/auth.spec.ts",
+    "source" : {
+      "deliveryId" : "DLV-20261201-A938F589D9ED"
+    },
+    "lastSeconds" : null
+  }, {
+    "id" : "SMK-002",
+    "title" : "象棋盲棋联机对局主路径：开房、加入、准备、走棋同步、翻开（AC3、AC5～AC7、AC-019）",
+    "command" : "npm ci --no-audit --no-fund && npx playwright test e2e/xiangqi-online.spec.ts",
+    "source" : {
+      "deliveryId" : "DLV-20261201-A938F589D9ED"
+    },
+    "lastSeconds" : null
+  } ]
+}
